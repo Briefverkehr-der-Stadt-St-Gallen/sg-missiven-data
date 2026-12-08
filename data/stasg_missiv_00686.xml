@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00686">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 686</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_686_1643/1644</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Christoph Metzler, Bischof von Konstanz und Herr der Reichenau, fordert Bürgermeister und Rat zu St. Gallen dazu auf, sie sollen den St. Galler Bürger und Spitalmeister Jakob Christoph Krum dazu veranlassen, endlich Auskunft über die Verwaltung, die Einnahmen und Ausgaben sowie die Restanzen aus seinem Amt als Vogt des Konstanzer Stiftes zu Arbon geben. Krum solle keine weiteren Ausreden machen, sondern an einer Zusammenkunft mit dem jetzigen Stiftsvogt zu Arbon Rechenschaft ablegen. Sollte das nicht geschehen, würden weitere Massnahmen ergriffen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+<keywords>
+    <term ref="stadtasg-keywords-188">Bischof</term>
+    <term ref="stadtasg-keywords-637">Stift</term>
+    <term ref="stadtasg-keywords-263">Vogt</term>
+    <term ref="stadtasg-keywords-627">Vogtei</term>
+    <term ref="stadtasg-keywords-244">Amt</term>
+    <term ref="stadtasg-keywords-432">Verwaltung</term>
+    <term ref="stadtasg-keywords-371">Spitalmeister</term>
+    <term ref="stadtasg-keywords-112">Bürgerrecht</term>
+    <term ref="stadtasg-keywords-174">Rechnung</term>
+    <term ref="stadtasg-keywords-13">Schulden</term>
+    <term ref="stadtasg-keywords-200">Versprechen</term>
+    <term ref="stadtasg-keywords-29">Mahnung</term>
+    <term ref="stadtasg-keywords-149">Rechtstag</term>
+    <term ref="stadtasg-keywords-24">Klage</term>
+    <term ref="stadtasg-keywords-123">Untertan</term>
+    <term ref="stadtasg-keywords-93">Mündlich</term>
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1373">Christoph Metzler</persName><placeName ref="stadtasg-places-243">Meersburg</placeName>                    <date>1549-12-15</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-05-12</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_686_1643.JPG" n="1"/>
+<p>
+<lb n="1"/><persName ref="stadtasg-actors-1373" role="issuer">Christoff</persName> vonn gotts gnaden bischove zuo
+<lb n="2"/><placeName ref="stadtasg-places-7">Costannz</placeName> und herr der <placeName ref="stadtasg-places-183">Reichenaw</placeName> etc.
+<lb n="3"/>Unnsern günstigen gruos und gannz genaigten willen zuovor ersame unnd weise besonder liebe freunde. Es ist <persName ref="stadtasg-actors-1375">Jacob Cristoff Krum</persName>, burger und spitalmaister bey euch, verschiener
+<lb n="4"/>iarn unnsers stiffts bestellter vogt zuo <placeName ref="stadtasg-places-5">Arbon</placeName> gewesenn, innhallt der bestallung und ains
+<lb n="5"/>über sich gegebnen reverßbrieffs die austruckennlich vermögen, das er oder seine erben unserm
+<lb n="6"/>domals regierenden vorfarn unnd seinen nachkomen umb all sein verwaltung einnemen
+<lb n="7"/>unnd ausgeben erbare unnd guote rechnung zuogebenn unnd bezalung zuothun schuldig.
+<lb n="8"/>Nachdem er sich aber nun vor ettlich verschinenn iarn sollicher unnser vogtey <placeName ref="stadtasg-places-5">Arbon</placeName> enteüssert
+<lb n="9"/>und mit dem verrechnen und anderm der bestallung unnd seinem reverß nit allerding
+<lb n="10"/>gemeß gelept hatt, da haben unser nechster vorfar seliger gedechtnus und volgents wir
+<lb n="11"/>sollichenn seinen gelassenen mangel, was er innhallt der bestallung und reverß umb sein
+<lb n="12"/>bestimpte und entpfangne besoldung zuothun schuldig nit zum nechsten suochen, sonnder zuo
+<lb n="13"/>vilbestimpten unnd durch die unnsern angenante unnd besuochte täg, die gnedige mittel
+<lb n="14"/>mit ime fürnemen und gebrauchen wollen, das er unns allain die restanzen, so bey
+<lb n="15"/>seiner vogteyverwaltung ufferlauffenn, richtig unnd geng machenn helffen sollte.
+<lb n="16"/>Es habenn aber gedachter unnser vorfar seliger unnd wir inne biß daheer nie darzuo bringen
+<lb n="17"/>kunen, sonnder hatt er sich allwegen mit verdechtlichenn, unnottwendigen geschäfften
+<lb n="18"/>und ursachen entschuldigt, welches ietzt offtmalls unnsern verordneten vögten und under
+<lb break="no" n="19"/>thonen nit allain mühe, verseümnus unnd costen, sonnder uns (wie ir leichtlich zuo erwegen)
+<lb n="20"/>spöttliche verclainerung bracht, wie ir dann des merern unnd auch gruntlichen bericht
+<lb n="21"/>von gegenwurtigem unnserm iezigen vogt zuo <placeName ref="stadtasg-places-5">Arbon</placeName> unnd lieben getreueen <persName ref="stadtasg-actors-1374">Casparn
+<lb n="22"/>Plarern von Wartennsee</persName> müntlich zuovernemen. Dieweil wir in dem von gedachtem
+<lb n="23"/><persName ref="stadtasg-actors-1375">Krumen</persName> allain das ie billich begern, was er uns innhallt seins reverß zuo thun schuldig,
+<lb n="24"/>so ist unnser ganntz güetlichs ansinnen, ir wellent inne mit ernnst dahin hallten, das er one
+<lb n="25"/>ainichen lengern verzug und ußflucht mit gedachtem unnserm <persName ref="stadtasg-actors-1374">vogt</persName> zuo <placeName ref="stadtasg-places-5">Arbon</placeName> ain tag ver
+<lb break="no" n="26"/>gleichenn, auch denselbenn gewißlich besuochen unnd die restanzen bey seiner vogteyver
+<lb break="no" n="27"/>walltung aufferlouffen richtig machen welle. Dann wo es nit beschechen, sonnder wir
+<lb n="28"/>oder unnsere verordente unnd underthonen von ime hinfürter wie bisheer mit costenn
+<lb n="29"/>unnd verklainerung umbgetribenn unnd aufgehallten, würden wir trungenlich
+<lb n="30"/>geursacht sein, besigelltenn reverß an gebürenden orthenn zuoerscheinen unnd daruff,
+<lb n="31"/>was sich gebürt unnd die notturfft ervordert, zuohandeln, welches wir doch one das vil lieber
+<lb n="32"/>unnderlassen unnd eüch auch ime genannten willenn zuo beweisen genaigt sein wellten.
+<lb n="33"/>Datum <origPlace ref="stadtasg-places-243">Mörspurg</origPlace> <origDate when="1549-12-15">sonntags den XVden decembris anno etc. XLVIIII</origDate>.
+<pb facs="StadtASG_Missive_686_1644.JPG" n="2"/>
+<lb n="34"/>Den ersamenn unnd weisenn unnsern besonndern
+<lb n="35"/>liebenn freünden <orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd rathe
+<lb n="36"/>der statt sanndt Gallenn</orgName>.
+</p>
+        </body>
+    </text>
+</TEI>

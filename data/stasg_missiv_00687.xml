@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00687">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 687</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+                <date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Entwurf aus der Hand des Stadtschreibers Thomas Fechter. Kontext: Die Stadt St. Gallen war seit dem Friedensvertrag zwischen der Eidgenossenschaft und Frankreich von 1516, dem sogenannten Ewigen Frieden, unter die französischen Pensionenempfänger gegangen. Fünf Jahre danach, 1521, wurde die französische «Vereinigung» in Luzern abgeschlossen, die für drei Jahrhunderte die Grundlage der gegenseitigen Beziehungen bilden sollte. In diesem Soldbündnis erhielt der französische König gegen die Zahlung von Jahr- oder Ehrgeldern und zollpolitische Vergünstigungen das Recht, 6000 bis 16000 Söldner im Gebiet der Eidgenossenschaft anzuwerben. Dieses Bündnis wurde im Vertrag von Compiègne am 11. Oktober 1549 erneut bestätigt. Dabei gelang es dem St. Galler Ratsboten Junker Lienhard Keller, die im offiziellen Vertrag unterschlagenen Handels- und Zollprivilegien nachträglich ratifizieren zu lassen. Für den St. Galler Textilexport, der über Lyon abgewickelt wurde, war das von entscheidender Bedeutung.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_687_1645/1652</idno>
+                        <!--<idno type="archival">StadtASG/1/6/687</idno>-->
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Entwurf von Bürgermeister und Rat zu St. Gallen an König Heinrich II. von Frankreich mit der Bitte, die im Vertrag von Compiègne abgemachte jährliche Geldzahlung von 400 Franken zu quittieren. Als Argument werden die Vorverträge von 1516 und 1521 erwähnt, die bereits eine analoge Regelung enthielten. Ausserdem, so betonen die St. Galler, hätten sie auch die Zusage des französischen Botschafters in Solothurn, Guillaume du Plessis. Jacques Mesnage und Jean Merveilleux unterstützen ihr Anliegen ebenfalls.</p>            </abstract>
+            <langUsage>
+                <language ident='deu'>Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+   <term ref="stadtasg-keywords-281">Entwurf</term>
+<term ref="stadtasg-keywords-39">Vertrag</term>
+<term ref="stadtasg-keywords-12">Gesandter</term>
+<term ref="stadtasg-keywords-265">Quittung</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-520">Bündnis</term>
+<term ref="stadtasg-keywords-91">Handel</term>
+<term ref="stadtasg-keywords-129">Zoll</term>
+<term ref="stadtasg-keywords-344">Solddienst</term>
+<term ref="stadtasg-keywords-183">König</term>
+<term ref="stadtasg-keywords-347">Majestät</term>
+<term ref="stadtasg-keywords-527">Vater</term>
+<term ref="stadtasg-keywords-217">Antwort</term>
+<term ref="stadtasg-keywords-368">Schultheiss</term>
+<term ref="stadtasg-keywords-159">Stadtschreiber</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- Absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName>                    <date>1550-05-31</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="stadtasg-actors-752">Heinrich II.</persName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName> <persName>Stefan Sonderegger</persName>                 <date>2026-11-23</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-25</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_687_1645.JPG" n="1" />
+<p>
+<lb n="1" />Missif an künigkliche maiestät in <placeName ref="stadtasg-places-131">Franck
+<lb break="no" n="2" />reich</placeName> der 400 francken eerengabs
+<lb n="3" />halb.
+<pb facs="StadtASG_Missive_687_1646.JPG" n="2" />
+<pb facs="StadtASG_Missive_687_1647.JPG" n="3" />
+<lb n="4" />Durchlüchtigester und cristenlichister
+<lb n="5" />künig<note>Gemeint ist der französische König <persName ref="stadtasg-actors-752" role="recipient">Heinrich II.</persName>.</note> allergnedigister herr ewer
+<lb n="6" />künigkliche maiestät syend unser ganz willig
+<lb n="7" />und underthennig dienst alzit berait
+<lb n="8" />zuvor. Allergnedigester herr ewer
+<lb n="9" />kunigklichen maiestät ist unverborgen, wie
+<lb n="10" />wyr mit und nebent unsern guten
+<lb n="11" />fründen und getrüwen lieben <orgName ref="stadtasg-actors-1123">aidt
+<lb break="no" n="12" />gnossen von den ailiff orthen</orgName> und an
+<lb break="no" n="13" />deren puntsgnossen und zugewandten
+<lb n="14" />gesandten ratsbottschafften unsern
+<lb n="15" />getrüwen lieben burger <persName ref="stadtasg-actors-1368">Lienharten
+<lb n="16" />Keller</persName> der besiglung halb in <placeName ref="stadtasg-places-131">Franck
+<lb break="no" n="17" />reich</placeName> zerytten und zu ewer künigklichen maiestät
+<lb n="18" />zuverfügen abgefertiget und in
+<lb n="19" />bevelch geben habenn, ewer künigkliche maiestät
+<lb n="20" />underthennigklich zubegnügen und
+<lb n="21" />pittlich anhalten, das ewer maiestät uns
+<lb n="22" />des vereerung gelts halben, so vor
+<lb break="no" n="23" />naher in unser reth erlegt und
+<lb n="24" />verordnet ist, dermassen halten
+<lb n="25" />und darüber quittieren lassen
+<lb n="26" />welle, wie wyr vor iharen by
+<lb n="27" />hochloblicher und seliger gedechtnus
+<lb n="28" />künig <persName ref="stadtasg-actors-490">Franciscen</persName> ewer majestät vatter selgen
+<pb facs="StadtASG_Missive_687_1648.JPG" n="4" />
+<lb n="29" />gehalten worden sind. Wie dann das
+<lb break="no" n="30" />selbig alles gemelter unser rats
+<lb break="no" n="31" />fründ und sandtbott von ewer maiestät geordnete rethen zu
+<lb n="32" /><placeName ref="stadtasg-places-530">Compiegne</placeName> persönlich und och durch
+<lb n="33" />für mundung des <persName ref="stadtasg-actors-1546">herren von Mena
+<lb break="no" n="34" />schy</persName> und herrn <persName ref="stadtasg-actors-1366">Hansen Wunder
+<lb break="no" n="35" />lichs</persName> gehandlet und geübt und
+<lb n="36" />iez gedachten ewer maiestät rethen haitter angezaigt hatt,
+<lb n="37" />das hochgedachter unser aller
+<lb break="no" n="38" />gnedigester herr künig <persName ref="stadtasg-actors-490">Francist</persName> selig
+<lb n="39" />in anfang siner verainigung mitt den aidtnossen zu
+<lb n="40" /><placeName ref="stadtasg-places-69">Lucern</placeName> uffgericht, uns als der
+<lb n="41" />oberkait gemainer unser statt
+<lb n="42" />zu <placeName ref="stadtasg-places-38">sant Gallen</placeName> über und usserhalb
+<lb n="43" />des fridgelts <note>Fridgelt = jährliche Pension von 2000 Franken gemäss Ewigem Frieden 1516.</note> und verainigung
+<lb n="44" />gelts<note>Gemeint sind jährliche Bundessubsidien.</note> noch 400 francken iherlichs
+<lb n="45" />zu empfahen und siner maiestät zu nuz
+<lb n="46" />und gutem der massen zuverord
+<lb break="no" n="47" />nen, das sy am basten angelegt
+<lb n="48" />sin mügind, zugesagt und verwillget. Und hatt gemelte ir
+<lb n="49" />maiestät sich anderst nit denn mit ainer
+<lb n="50" />gmainen quittierung
+<lb n="51" />von uns als der
+<lb n="52" />oberkait gestelt und mit gemai
+<lb break="no" n="53" />ner unser statt secret insigell
+<lb n="54" />bewart, wol vernügen lassen,
+<lb n="55" />wellicher quittanz wyr ewer maiestät hiemit ain
+<pb facs="StadtASG_Missive_687_1649.JPG" n="5" />
+<lb n="56" />schrifft in dissen unserm brief inge
+<lb break="no" n="57" />schlossen ubersendend und wie um solichs
+<lb n="58" />alles gemelter unser ratsbott zu
+<lb n="59" /><placeName ref="stadtasg-places-530">Compiegne</placeName> gehandelt und anpracht
+<lb n="60" />hatt im ewer kunigkliche maiestät ain gnedig
+<lb n="61" />antwurt zukommen lassen, des inn
+<lb break="no" n="62" />halts, das ain statt zu <placeName ref="stadtasg-places-38">sant Gallen</placeName>
+<lb n="63" />och des eerengelts halben in maß und
+<lb n="64" />gstalt gehalten werden sölle, wie 
+<lb n="65" />sy in angang der lucernischen ver
+<lb break="no" n="66" />ainigung gehalten worden sye,
+<lb n="67" />welichs wyr zu sonderm hohem und
+<lb n="68" />underthennigem danck angenomen. Und
+<lb n="69" />dieweil aber der edell und vest
+<lb n="70" />unser günstiger herr, herr <persName ref="stadtasg-actors-">Wil
+<lb break="no" n="71" />helm von Leancourt</persName> ewer kunigklicher maiestät
+<lb n="72" />legat und ambasiator in der
+<lb n="73" /><orgName ref="stadtasg-actors-750">Aidtgnoschafft</orgName>, säliger kunigklicher maiestät gne
+<lb break="no" n="74" />diger verwillgung besonders des quittierens halb bisharr nit
+<lb n="75" />grüntlich wissen tragen wellen, so
+<lb n="76" />langt an ewer kunigkliche maiestät als unsern allergnedigesten herren unser gar
+<lb n="77" />underthennig fleissig pitt und beger,
+<lb n="78" />sy welle gedachten irn legaten
+<lb n="79" />und ambasiatorn kunigklicher maiestät gnedig
+<lb n="80" />zusag schrifftlich und onverzug der
+<lb n="81" />massen eroffnen lassen, das wyr
+<lb n="82" />daby blyben und uns darüber
+<lb n="83" />gehalten werden müge, wie eß
+<pb facs="StadtASG_Missive_687_1650.JPG" n="6" />
+<lb n="84" />dann solichs an ettlichen orthen der <orgName ref="stadtasg-actors-750">Aidt
+<lb break="no" n="85" />gnoschafft</orgName> mer zugesagt und
+<lb n="86" />durch gedachten herren ambasia
+<lb break="no" n="87" />tor schon zugelassen und verwill
+<lb break="no" n="88" />get worden ist, so sind wyr urbut
+<lb break="no" n="89" />tig, ewer künigklicher maiestät alles das trülich
+<lb n="90" />zehalten, das in iüngst uffgerich
+<lb break="no" n="91" />ter verainigung von artikell zu
+<lb n="92" />artikell zugsait und versprochen
+<lb n="93" />worden ist. Wo aber uns uf ewer maiestät
+<lb n="94" />gnedig zusag nit gehalten werden
+<lb n="95" />sölte, so würdenn wyr och unserm
+<lb n="96" />beduncken nach ainich zusag zuhalten
+<lb n="97" />gar nit schuldig sin, des wyr aber
+<lb n="98" />gar nit gesinnen, sonder uns ge
+<lb break="no" n="99" />wüßlich versehen, das ewer künigkliche maiestät
+<lb n="100" />irem zuosagen nach gemeltem
+<lb n="101" />herrn <persName ref="stadtasg-actors-1547">Vilhelmen</persName> gnedige ver
+<lb break="no" n="102" />willgung und das er sich gewonlicher unser harinn verschlossner form des quittierens vermügen lassen welle etc. zukommen lassen werde.
+<lb n="103" />Das begern umb ewer künigkliche maiestät
+<lb n="104" />wyr und gemaine unser statt
+<lb n="105" />alzeit underthennigklich zube
+<lb break="no" n="106" />schulden.
+<pb facs="StadtASG_Missive_687_1651.JPG" n="7" />
+<lb n="107" />Uns also hiemit ewer künigklicher
+<lb n="108" />maiestät als unsern gnedigesten
+<lb n="109" />herren alzit underthennigklich
+<lb n="110" />bevolhen haben wellen. Datum <origDate when="1550-05-31">den
+<lb n="111" />letsten tag martii anno 1550</origDate>.
+<lb n="112" />Ewer kunigklicher maiestät
+<lb n="113" />underthenigeste
+<lb n="114" /><orgName ref="stadtasg-actors-148" role="issuer">burgermaister und
+<lb n="115" />die rethe der statt
+<lb n="116" />zu sant Gallen</orgName>.
+<pb facs="StadtASG_Missive_687_1652.JPG" n="8" />
+<lb n="117" />Dann wie wyr von herrn <orgName ref="stadtasg-actors-944">schulthaissen
+<lb n="118" />von Soloturn</orgName> und dem stattschreiber
+<lb n="119" />daselbsts die verainigung zubesiglen
+<lb n="120" />inn unserm rath zu <placeName ref="stadtasg-places-38">sant Gallen</placeName> begrüßt
+<lb n="121" />worden sind und wyr von denselbigen
+<lb n="122" />ain wissen haben wellen, ob von uns
+<lb n="123" />dermassen wie wyr hochloblicher
+<lb n="124" />gedachten küng <persName ref="stadtasg-actors-490">Franciscen</persName> seligen gehalten
+<lb n="125" />etc. gleichermaß halten welle und werde,
+<lb n="126" />haben gedachte sandtbotten uns zu
+<lb break="no" n="127" />gesagt, das wyr in zwiflen fällen,
+<lb n="128" />dann dz ewer kunigkliche maiestät in siner verai
+<lb break="no" n="129" />nug der bezalungen und aller sachen
+<lb n="130" />halben uns nit anderst halten werde, dann
+<lb n="131" />wie man uns in der lucernischen
+<lb n="132" />verainigung gehalten habe, des wyr
+<lb n="133" />uns nit uf ewer kungiklicher maiestät zusagen
+<lb n="134" />wol gewaisten und wellend es etc.
+</p>
+        </body>
+    </text>
+</TEI>

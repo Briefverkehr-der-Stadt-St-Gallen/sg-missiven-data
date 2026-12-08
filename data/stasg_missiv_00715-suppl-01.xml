@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00715-suppl-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 715 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Beilage zur Missive Nr. <ref target="stasg_missiv_00715">715</ref>.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_715_1767/1768</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Theodor Brand, Bürgermeister und Rat zu Basel, berichtet über Truppenkonzentrationen entlang des Rheins zwischen Basel und Strassburg.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-147">Kaiser</term>
+<term ref="stadtasg-keywords-347">Majestät</term>
+<term ref="stadtasg-keywords-224">Schiff</term>
+<term ref="stadtasg-keywords-409">Markgraf</term>
+<term ref="stadtasg-keywords-419">Landgraf</term> 
+<term ref="stadtasg-keywords-277">Herzog</term>
+<term ref="stadtasg-keywords-348">Kurfürst</term>
+<term ref="stadtasg-keywords-598">Rheinbrücke</term>
+<term ref="stadtasg-keywords-487">Bericht</term>
+<term ref="stadtasg-keywords-214">Krieg</term>
+<term ref="stadtasg-keywords-254">Söldner</term>
+<term ref="stadtasg-keywords-303">Teuerung</term>
+<term ref="stadtasg-keywords-604">Beilage</term>                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-530">Bürgermeister und Rat zu Basel</orgName>   <persName ref="stadtasg-actors-1263">Theodor Brand</persName>                 <date>1552-09-17</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName>           </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-20</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_715_1767.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser frünntlich willig dienst sampt was wir eeren
+<lb n="2"/>liebs unnd guots vermögen zuovor fromm fürsichtig
+<lb n="3"/>eersam wys innsonders guot fründ unnd gethrüw
+<lb n="4"/>lieb eydtgnossen. Inn diser stunnd sinnd wir
+<lb n="5"/>warhafftig bericht, das die keyserliche maiestät<note>Gemeint ist Kaiser <persName ref="stadtasg-actors-1229">Karl V.</persName>.</note> am ufher
+<lb n="6"/>ziechen gen <placeName ref="stadtasg-places-483">Prettenn</placeName> inn die <placeName ref="stadtasg-places-143">Pfallz</placeName> kommen unnd
+<lb n="7"/>zuo <placeName ref="stadtasg-places-111">Spyr</placeName> uberfaaren wellennt, aber us manngel
+<lb n="8"/>der schiff, so marggraaf <persName ref="stadtasg-actors-1405">Albrächts</persName> volgk gar
+<lb n="9"/>verhergt<note>fnhd. verhergen = verheeren, zerstören, überfallen</note> mit irem herzüg nit wol überkommen
+<lb n="10"/>mögen, habe sy sich gewenndet unnd uff
+<lb n="11"/><placeName ref="stadtasg-places-484">Rattstatt</placeName> zuogezogenn unnd zuo <placeName ref="stadtasg-places-112">Straßburg</placeName>
+<lb n="12"/>die brugken an die hannd genommen, allso
+<lb n="13"/>sind uff <date when="1552-09-15">donnstag nechstverschinen</date> zwey
+<lb n="14"/>regiment ires kryegsvolgks, nammlich Nassow<note>Gemeint ist ein Kriegsvolk-Regiment, benannt nach seinem Anführer aus dem Haus Nassau, unklar welche Person.</note>
+<lb n="15"/>unnd <persName ref="stadtasg-actors-1407">Claus von Hattstatt</persName>, über die rynbrugk
+<lb n="16"/>vor dem thor der statt hingezogen unnd ist die
+<lb n="17"/><persName ref="stadtasg-actors-1229">keyserliche maiestät</persName> desselbigen tags mit zwey oder drii
+<lb n="18"/>gschwanden riiter uff den abent zuo 4 uren zuo
+<lb n="19"/><placeName ref="stadtasg-places-112">Straßburg</placeName> ingritten, da ir maiestät, wie man
+<lb n="20"/>sagt, ettliche tag ruowen unnd das kriegsvolgk
+<lb n="21"/>aller gmach ist fürziechen lassen wirdett, und
+<lb n="22"/>syg enntlich die red, das ir maiestät iren hertzug
+<lb n="23"/>uff <placeName ref="stadtasg-places-485">Lottringen</placeName> zuo nemmen werde. Unnd soll
+<lb n="24"/>des allt lanndtgraaf<note>Gemeint ist <persName ref="stadtasg-actors-1163">Philipp I. von Hessen</persName>.</note> ledig werden und
+<lb n="25"/>dem allten hertzog <persName ref="stadtasg-actors-1162">Hanns Friderichen</persName>, churfürsten
+<lb n="26"/>zuo <placeName ref="stadtasg-places-399">Sachsen</placeName>, von irer maiestät anheimbsch zeziechen
+<lb n="27"/>erlouptt syn. Das haben wir üch unnsern
+<lb n="28"/>innsonders guoten fründen und gethrüwen
+<lb n="29"/>lieben eydtgnossen guot gethrüwer meynung
+<lb n="30"/>nit verhallten wellen, ob villicht üch gefellig
+<lb n="31"/>syn wollte, das gmeynn eydtgnossen by disen
+<lb n="32"/>schweren loüffen, so es mit fuogen geschech,
+<lb n="33"/>zuosammen kommen. Unnd ob sich das kriegs
+<lb break="no" n="34"/>folgk zuo lanng da harumb hallten, das
+<lb n="35"/>unns allen zuo groser thüre reychen würde,
+<pb facs="StadtASG_Missive_715_1768.JPG" n="2"/>
+<lb n="36"/>wie sich harunden zehallten, rathschlagen möcht,
+<lb n="37"/>unns unnd uch hiemit gott den allmechtigen
+<lb n="38"/>bevelchende. Datum <origDate when="1552-09-17">sambstags den
+<lb n="39"/>17. septembris anno etc. LII</origDate>.
+<lb n="40"/><persName ref="stadtasg-actors-1263" role="issuer">Theodor Brannd</persName> <orgName ref="stadtasg-actors-530" role="issuer">bürgermeyster
+<lb n="41"/>unnd rath der statt Basel</orgName>.
+<lb n="42"/>Den frommen fürsichtigen ersammen wysen
+<lb n="43"/><orgName ref="stadtasg-actors-503" role="recipient">burgermeyster unnd rath der statt Zürich</orgName>
+<lb n="44"/>unnsern insonders guoten frünnden unnd
+<lb n="45"/>gethrüwen lieben eydtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

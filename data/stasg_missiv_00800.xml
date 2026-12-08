@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00800">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 800</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_800_2147/2150</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Stadtammann und Rat zu Feldkirch erkundigen sich bei Bürgermeister und Rat zu St. Gallen über die Verhältnisse eines Almosenempfängers, der sich Hans Müller nennt und laut seinen Angaben aus St. Gallen stammt. Nun habe sich herausgestellt, dass Hans Müller der Sohn des Christoph Müller, ehemals Baderknecht, und der Elsa Sumger sei. Die Feldkircher bitten die St. Galler um Überprüfung der Angaben zur Person Müllers, die sie dem Zeiger dieses Briefes mitteilen sollen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-534">Almosen</term>
+<term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-210">Gefangenschaft</term>
+<term ref="stadtasg-keywords-175">Sohn</term>
+<term ref="stadtasg-keywords-585">Mutter</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-63">Stadtammann und Rat zu Feldkirch</orgName>                    <date>1559-06-28</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-23</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_800_2147.jpg" n="1"/>
+<p>
+<lb n="1"/>Vest fürsichtig ersam und weyß sonnders lieb herren
+<lb n="2"/>freündt und guotten nachparn euer fürsichtig ersam weyshait sein
+<lb n="3"/>unnser nachparlich guottwillig diennst yeder zeit zuvor.
+<lb n="4"/><date when="1559-06-27">Gestrigs tags</date> hatt sich begeben, das ain mann, der
+<lb n="5"/>sich <persName ref="stadtasg-actors-1540">Hanns Müller</persName> von <placeName ref="stadtasg-places-38">sannt Gallen</placeName> nennet,
+<lb n="6"/>alhie vor unnser statt auf der straß gesessen,
+<lb n="7"/>das hailig allmosen gewartet und empfanngen.
+<lb n="8"/>Alls aber under anderem iro zwen, die alls wir schier
+<lb n="9"/>bericht worden, doch nit grundtlich auch von <placeName ref="stadtasg-places-38">sannt
+<lb n="10"/>Gallen</placeName> sein sollen, fürgeritten, mit demselben
+<lb n="11"/>armen mann geredt und sovil argkhweniger reden
+<lb n="12"/>getriben, das alls sy fürgeritten unser burger
+<lb n="13"/>zwen, die unversehenliche auffmerckher bestellt
+<lb n="14"/>gewesen, inen ain wenig nachgehenngt und sy ange
+<lb break="no" n="15"/>sprochen mit begern, ob diser arm mann ain sollich
+<lb n="16"/>argkhwenig unnd verlaimbdte person sey, inen
+<lb n="17"/>anzezaigen, damit sy unns solliches fürpringen
+<lb n="18"/>oder ires bevelchs hallten khennden, darauff sy
+<lb n="19"/>geantwurt, unnser burger haben wol verstanden,
+<lb n="20"/>was sy mit dem mann geredt, darbei lassen
+<lb n="21"/>sy es beleiben, aber wann er geen <placeName ref="stadtasg-places-38">sannt Gallen</placeName>
+<lb n="22"/>khomen, wurde menigklich wol sehen, was er für
+<lb n="23"/>ain gesell wäre, und allso fürgeritten. Alls
+<lb n="24"/>unns nun unnsere burger dasselbig innhallt
+<lb n="25"/>irer schuld angezaigt, haben wir in betracht vor augen
+<lb n="26"/>schwebender sorgkhlichen lauffen, auch nach gestallt
+<lb break="no" n="27"/>sam und ansehen aller sachen nit umbgeen khenden
+<lb n="28"/>unnd ine vengkhlich annemen lassen und bei
+<lb n="29"/>ime befunden, das er nit burger zu <placeName ref="stadtasg-places-38">sannt Gallen</placeName>,
+<lb n="30"/>sonnder <persName ref="stadtasg-actors-1541">Stoffell Müllers</persName>, so ain baderknecht zu <placeName ref="stadtasg-places-38">sant
+<lb n="31"/>Gallen</placeName> gewesen, son sey, unnd haiß sein muttter
+<lb n="32"/><persName ref="stadtasg-actors-1542">Elsa Sumgerin</persName>, sig haußwesenlich zu <placeName ref="stadtasg-places-38">sannt
+<lb n="33"/>Gallen</placeName> in der gassen <placeName ref="stadtasg-places-522">Hopßgermoß</placeName> genannt,
+<pb facs="StadtASG_Missive_800_2148.jpg" n="2"/>
+<lb n="34"/>die hab auch nach seins vatters absterben ain andern
+<lb n="35"/>mann gehapt mit namen der <persName ref="stadtasg-actors-1543">Roth Reutin</persName>, welcher
+<lb n="36"/>thodtengreber zu <placeName ref="stadtasg-places-38">sannt Gallen</placeName> gewesen. Wie
+<lb n="37"/>wol wir nun argkhwons halben fuog und ursach
+<lb n="38"/>hetten, ine gleich güettlich oder peinlich zu erfragen,
+<lb n="39"/>haben wir doch nit allso eylen wellen, derhalben
+<lb n="40"/>ist an euer fürsichtig ersam weyshait unnser nachpärlich und hochvleissigs
+<lb n="41"/>pitte, die wellen uns, was bemelter <persName ref="stadtasg-actors-1540">Hans Müller</persName>
+<lb n="42"/>für ain mann, seins hallten, thain, lassens unnd
+<lb n="43"/>abschaidens gewesst sey unnd wie die sachen seinethalben
+<lb n="44"/>geschaffen, bei zaigern diz in schrifft berichten, unns
+<lb n="45"/>der gepeur nach wissen zuhallten. Das begern
+<lb n="46"/>wir in dergleichen und mererm gannz nachpärlich
+<lb n="47"/>zuverdienen, dann euer fürsichtig ersam weyshait alle guotte
+<lb n="48"/>freündt und nachparschafft zuerschainen sein
+<lb n="49"/>wir berait und guottwillig. Datum den <origDate when="1559-06-28">28sten
+<lb n="50"/>tag iuny anno etc. 59</origDate>.
+<lb n="51"/><orgName ref="stadtasg-actors-63" role="issuer">Stattaman und rath
+<lb n="52"/>zuo Veldkürch</orgName>.
+<pb facs="StadtASG_Missive_800_2149.jpg" n="3"/>
+<pb facs="StadtASG_Missive_800_2150.jpg" n="4"/>
+<lb n="53"/>Den vessten fürsichtigen ersamen unnd
+<lb n="54"/>weysen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd rathe
+<lb n="55"/>der statt sannt Gallen</orgName> unnsern
+<lb n="56"/>sonnders lieben herren freündenn
+<lb n="57"/>unnd guotten nachparn.
+</p>
+        </body>
+    </text>
+</TEI>

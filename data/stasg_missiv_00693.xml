@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00693">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 693</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_693_1677/1680</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Zürich informieren Bürgermeister und Rat zu St. Gallen, dass der französische königliche Gesandte aus Basel geschrieben habe, dass der königliche Schatzmeister in Lyon angekommen sei. Dieser erwarte die eidgenössischen Anwälte und Gesandten zur Auszahlung des Friedensgelds und der Pensionen. Die Stadt Zürich wird ihren Vertreter auf den Sonntag, 8. März nach Lyon entsenden, um ihren Anteil zu empfangen. Ausserdem wird auf das gleiche Datum eine eidgenössische Tagsatzung in Baden angekündigt.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-530">Friedensgeld</term>
+<term ref="stadtasg-keywords-12">Gesandter</term>
+<term ref="stadtasg-keywords-342">Pension</term>
+<term ref="stadtasg-keywords-364">Tagsatzung</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-314">Anwalt</term>
+<term ref="stadtasg-keywords-183">König</term>
+<term ref="stadtasg-keywords-347">Majestät</term>
+    <term ref="stadtasg-keywords-30">Zahlung</term>
+    <term ref="stadtasg-keywords-231">Gesandtschaft</term>
+    <term ref="stadtasg-keywords-344">Solddienst</term>
+    <term ref="stadtasg-keywords-528">Friedensverhandlung</term>
+    <term ref="stadtasg-keywords-487">Bericht</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName>                    <date>1551-02-14</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-06-10</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_693_1677.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig diennst sampt was wir
+<lb n="2"/>eerenn liebs unnd guts vermogent zuvor from
+<lb n="3"/>fürsichtig wyß innsonnders gut fründ unnd
+<lb n="4"/>gethrüw lieb eydtgnossen. Der <persName ref="stadtasg-actors-1382">her
+<lb n="5"/>von Morlet</persName>, küniglicher maiestät<note>Gemeint ist König <persName ref="stadtasg-actors-752">Heinrich II.</persName>.</note> uss <placeName ref="stadtasg-places-131">Frannckrych</placeName> gesandter,
+<lb n="6"/>hat unns uss <placeName ref="stadtasg-places-133">Basel</placeName> zu geschribenn, wie sines
+<lb n="7"/>gnedigisten herrenn des <persName ref="stadtasg-actors-752">künigs</persName> tresorier <note>Schatzmeister.</note> gen
+<lb n="8"/><placeName ref="stadtasg-places-196">Lyon</placeName> ankomen sige unnd der <orgName ref="stadtasg-actors-750">Eydtgnosschafft</orgName>
+<lb n="9"/>anwältenn unnd gesanndten warte, die be
+<lb break="no" n="10"/>zalungen des fridgelts unnd pensionen zethund
+<lb n="11"/>unnd abzerichtenn, des er unns verstenndigen
+<lb n="12"/>welte, damit wir üch unnd gemein eydtgnossen
+<lb n="13"/>des berichtenn kündten, die botten so bald
+<lb n="14"/>moglich abzuvertigenn wüssen. Daruf wir
+<lb n="15"/>unnsern raths anwalt unnsern gepürennden
+<lb n="16"/>teyl zu empfachenn verordnet, also das er
+<lb n="17"/>uff den <date when="1551-03-08">sonntag letare, genant mitvasten, wirt
+<lb n="18"/>der VIII tag künfftigs monats mertzenns</date>,
+<lb n="19"/>zu <placeName ref="stadtasg-places-196">Lyon</placeName> gewüsßlich sin sölle. Dar
+<lb break="no" n="20"/>nebent fügen wir üch ouch zu vernemen,
+<lb n="21"/>das wir von wegen ettwas zu fallennder sachen
+<lb n="22"/>uff obbemelten <date when="1551-03-08">sonntag letare, mitvasten</date>, ein
+<lb n="23"/>gemeinen eydtgnössischen tag gen <placeName ref="stadtasg-places-53">Badenn</placeName>
+<lb n="24"/>inn <placeName ref="stadtasg-places-266">Ergöw</placeName> bestimpt unnd angesetzt. Wolten
+<lb n="25"/>wir üch nit bärgenn, üch darnach zu halten
+<lb n="26"/>wüssen. Datum <origDate when="1551-02-14">sambstags den
+<lb n="27"/>XIIII februarii anno etc. LI</origDate>.
+<lb n="28"/><orgName ref="stadtasg-actors-503" role="issuer">Burgermeyster unnd rath
+<lb n="29"/>der statt Zürich</orgName>.
+<pb facs="StadtASG_Missive_693_1678.JPG" n="2"/>
+<pb facs="StadtASG_Missive_693_1679.JPG" n="3"/>
+<pb facs="StadtASG_Missive_693_1680.JPG" n="4"/>
+<lb n="30"/>Den fromen fürsichtigenn wysenn
+<lb n="31"/><orgName ref="stadtasg-actors-148" role="recipient">burgermeyster unnd rath der statt
+<lb n="32"/>zu sannt Gallen</orgName> unnsern innsond
+<lb break="no" n="33"/>ers guten fründen unnd gethrüwen
+<lb n="34"/>lieben eydtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

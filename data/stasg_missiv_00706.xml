@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00706">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 706</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+             <notesStmt><note><p>Wohl Beilage zu nicht mehr vorhandener Missive. Die Auszeichnung wurde zurückgestellt.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_706_1731/1732</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Zeugenaussagen in einer Kundschaft einen Prädikanten zu Lindau betreffend, der in Begleitung einer Gruppe von Männern mit Stich- und Feuerwaffen durch Rorschach zog.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-337">Zeugenaussage</term>
+<term ref="stadtasg-keywords-602">Prädikant</term>
+<term ref="stadtasg-keywords-327">Waffe</term>
+<term ref="stadtasg-keywords-213">Unruhe</term>
+<term ref="stadtasg-keywords-187">Kundschaft</term>
+<term ref="stadtasg-keywords-326">Büchse</term>
+<term ref="stadtasg-keywords-2">Geleit</term>
+<term ref="stadtasg-keywords-154">Ammann</term>
+<term ref="stadtasg-keywords-316">Obrigkeit</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-603">NN</persName>                    <date cert="medium">1552</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="stadtasg-actors-603">NN</persName>
+                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="open">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-07-21</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_706_1731.JPG" n="1"/>
+<p>
+<lb n="1"/>Kundtschafft den predicanten zuo
+<lb n="2"/><placeName ref="stadtasg-places-24">Lindow</placeName> betreffendt.
+<lb n="3"/>Jacob Alther sagt, wie das der predicant durch <placeName ref="stadtasg-places-87">Roschach</placeName> be
+<lb break="no" n="4"/>leitet worden, haben die gleits lüt büchsen, schwynspieß
+<lb n="5"/>und andere waffen mit tragen, namlich ettlich iro spieß an
+<lb n="6"/>der hand, ettlich über die achslen und den predicanten zwüschen
+<lb n="7"/>und damitten under inen gon lassen.
+<lb n="8"/>Zust Bachmann zeigt an, wie der predicant durch <placeName ref="stadtasg-places-87">Roschach</placeName> beleit
+<lb n="9"/>worden, syend der gleits menner ungevarlich acht oder nün
+<lb n="10"/>gewesen, welche all büchsen, schwynspieß und andere waffen
+<lb n="11"/>getragen, die er selbs gesechen.
+<lb n="12"/>Curli Bertschi, ammann zuo <placeName ref="stadtasg-places-87">Roschach</placeName>, sagt, zuo der zyt, so der predicant
+<lb n="13"/>durch <placeName ref="stadtasg-places-87">Roschach</placeName> beleittet worden, sy er by dem tisch gesessen und
+<lb n="14"/>nit sonderlich achtung gehept, was sy für waffen gefürt, dann
+<lb n="15"/>das er gesechen, das iro ettlich haben büchsen, wüsse aber nit,
+<lb n="16"/>wievil der selbigen gsin tragen, doch syen der personen un
+<lb break="no" n="17"/>gevar ein tisch voll gewesen.
+<lb n="18"/>Uolin Visch zeigt an, habe ungefar zwen oder dry gesechen, so büchsen
+<lb n="19"/>getragen, aber sölcher ding er sich nit sonnders beladt noch nach
+<lb break="no" n="20"/>frag habe.
+<lb n="21"/>Caspar Broger glych wie Zist Bachmann anzeigt, die gleits lüt
+<lb n="22"/>haben offternenntten predicanten mit weerhaffter hand beleyttet,
+<lb n="23"/>syen ouch der personen ettlich gewesen, aber wievil khünde
+<lb n="24"/>er nit gründtlich anzeigen.
+<lb n="25"/>Hans Stör glycher gstalt underrichtung geben, das die gleits lüt
+<lb n="26"/>büchsen und ander gewär by inen gehapt, daruff er züg sagt,
+<lb n="27"/>so by ime gestanden, das solt ein oberkeit nit lyden, das
+<lb n="28"/>sölich lüt sich understunden, also mit gwalt und waffneter
+<lb n="29"/>hand durch unnser land ze ziechen.
+<pb facs="StadtASG_Missive_706_1732.JPG" n="2"/>
+<lb n="30"/>Lienhart Wenig wie Hans Stör glychformig angeben, die gleitslüt
+<lb n="31"/>haben spieß, feür und zilbüchsen ouch andere wär und rüstung
+<lb n="32"/>getragen, deßglychen nit anderst dann wie kriegslüt sich inn
+<lb n="33"/>blossen hosen und wammes erzeigt, deß er ouch beredt und ver
+<lb break="no" n="34"/>meint, ein oberkeit deßhalb ein insechen zethuon. Sy haben ouch den
+<lb n="35"/>predicanten nit von inen lassen wellen, sunder stätigs damitten
+<lb n="36"/>under inen gefürt.
+<lb n="37"/>Jacob Fäsler sagt, wie ers gesechen, haben sy spieß, zil und feürbüchsen
+<lb n="38"/>by inen gehept. Der predicant sye mitten under inen ganngen.
+<lb n="39"/>Deßglychen haben ettlich nur hosen und wammes unnd denn ett
+<lb break="no" n="40"/>lich männttel angetragen.
+<lb n="41"/>Michel Karer sagt auch, sy haben ettlich büchsen, hellepartten
+<lb n="42"/>und andere geweer gehept. Unnd sye der bredicant mitten under
+<lb n="43"/>inen und nie uß der ordnung gangen, diewyl ers gesechen.
+<lb n="44"/>B.
+</p>
+        </body>
+    </text>
+</TEI>

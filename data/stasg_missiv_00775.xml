@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00775">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 775</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Die erwähnte <ref target="stasg_missiv_00775-suppl-01">Beilage</ref> ist vorhanden.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_775_2051/2058</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                 <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_775_2051/2058</idno><altIdentifier type="filename"><idno>stasg_missiv_00775-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc> 
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Überlingen senden an Bürgermeister und Rat zu St. Gallen in einer Beilage einen Bericht betreffend die Münzverschlechterungen und die Massnahmen dagegen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-422">Münzverschlechterung</term>
+<term ref="stadtasg-keywords-552">Qualitätskontrolle</term>
+<term ref="stadtasg-keywords-423">Böser Pfennig</term>
+<term ref="stadtasg-keywords-454">Kopie</term>
+<term ref="stadtasg-keywords-604">Beilage</term> 
+<term ref="stadtasg-keywords-181">Verbot</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-68">Bürgermeister und Rat zu Überlingen</orgName>                    <date>1558-03-18</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_775_2051.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freundtlich willig diennst unnd was wir eeren
+<lb n="2"/>liebs unnd guts vermögen zuvor ersamen unnd weysen
+<lb n="3"/>besonnder lieben und guten freund. Wir
+<lb n="4"/>haben euer ersam weyshait schreiben unns ettlicher verrueffter
+<lb n="5"/>müntzen halben gethan emphanngen unnd vernomen,
+<lb n="6"/>ubersennden demnach euer ersam weyshait abschrifft sölliches
+<lb n="7"/>unnsers ausgeganngnen verpotts hiemit zu. Wie
+<lb n="8"/>euer ersam weyshait ab innligennder copi vernemen werden
+<lb n="9"/>unnd wiewol sonnst noch anndere mer böse münntzen
+<lb n="10"/>hin unnd wider hauffennd einreisen wöllen, so
+<lb n="11"/>sein wir bedacht, zu gelegner zeit darynnen auch ge
+<lb break="no" n="12"/>pürlichs einsehen zuthun. Das alles
+<lb n="13"/>wolten wir euer ersam weyshait zu begerter wideranntwurt nit
+<lb n="14"/>pergen. Dann euer ersam weyshait alls
+<lb n="15"/>unnsern besonndern lieben unnd guten freunden
+<lb n="16"/>nachparliche unnd freundtliche diennst zuerzaigen
+<lb n="17"/>unnd zubeweysen, erpieten wir unns yederzeit gut
+<lb break="no" n="18"/>willig unnd wol genaigt. Datum den
+<lb n="19"/><origDate when="1558-03-18">18 tag marty anno etc. 58</origDate>.
+<lb n="20"/><orgName ref="stadtasg-actors-68" role="issuer">Burgermaister unnd
+<lb n="21"/>rath der statt Überlingen</orgName>.
+<pb facs="StadtASG_Missive_775_2052.JPG" n="2"/>
+<pb facs="StadtASG_Missive_775_2058.JPG" n="3"/>
+<lb n="22"/>Den frommen fursichtigen ersammen unnd
+<lb n="23"/>weysen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd rath der statt
+<lb n="24"/>zu sannt Gallen</orgName> unnsern besonndern lieben
+<lb n="25"/>unnd guten freunden.
+</p>
+        </body>
+    </text>
+</TEI>

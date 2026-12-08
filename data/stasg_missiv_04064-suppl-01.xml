@@ -41,10 +41,10 @@
             <correspDesc>
                 <correspAction type="sent">
                     <!-- Absender kann natuerlich auch mit orgName getaggt sein -->
-                    <persName ref="stadtasg-actors-834">Bartholomäus Anhorn</persName><placeName ref="stadtasg-places-288">Mosbach</placeName>                    <date>1650-10-23</date>
+                    <persName ref="stadtasg-actors-834">Bartholomäus Anhorn</persName>            <date>1650-10-23</date>
                 </correspAction>
                 <correspAction type="received">
-                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+                    <orgName ref="stadtasg-actors-148" evidence="external">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38" evidence="external">St. Gallen</placeName>                </correspAction>
             </correspDesc>
         </profileDesc>
         <revisionDesc>
@@ -66,7 +66,7 @@
         
 <pb facs="StadtASG_Missive_4064_16417.jpg" n="1"/>
 <p>
-<lb n="1"/>Zu wüßen, das von herren <persName ref="stadtasg-actors-834">Barthlome Anhornn</persName>
+<lb n="1"/>Zu wüßen, das von herren <persName ref="stadtasg-actors-834" role="issuer">Barthlome Anhornn</persName>
 <lb n="2"/>noch zwey sandtschreiben an meine heren
 <lb n="3"/>in der canzley ligen, sider er in der <placeName ref="stadtasg-places-143">Pfaltz</placeName>
 <lb n="4"/>ist, vom <date when="1649">1649</date> jar, die sind zu finden under 

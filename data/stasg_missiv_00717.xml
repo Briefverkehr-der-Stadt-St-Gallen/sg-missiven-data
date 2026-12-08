@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00717">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 717</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Wohl Beilage zu nicht mehr vorhandener Missive. Die erwähnte <ref target="stasg_missiv_00717-suppl-01">Beilage</ref> (Zusammenstellung der Ausgaben) ist vorhanden. Der Empfänger erschliesst sich aus dem Kontext. Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00718">718</ref> und <ref target="stasg_missiv_00728">728</ref>. </p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_717_1779/1784</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+      <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_717_1779/1784</idno><altIdentifier type="filename"><idno>stasg_missiv_00717-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc>
+
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Der Tübinger Student Sebastian Uriel Appenzeller bittet darum, dass ihm auch weiterhin Unterstützung für seinen Studienaufenthalt gewährt werde. Hierfür hat er eine detaillierte Ausgabenliste beigelegt.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-603">Supplikation</term>
+<term ref="stadtasg-keywords-437">Kostenverzeichnis</term>
+<term ref="stadtasg-keywords-434">Student</term>
+<term ref="stadtasg-keywords-435">Studium</term>
+<term ref="stadtasg-keywords-436">Universität</term>
+<term ref="stadtasg-keywords-433">Stipendium</term>                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1415">Sebastian Uriel Appenzeller</persName>                    <date>1553</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="stadtasg-actors-1288">Ambrosius Eigen</persName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-21</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_717_1779.JPG" n="1"/>
+<p>
+<lb n="1"/>Frommen ehernvestenn fürsichtigen ersammen günstigen
+<lb n="2"/>gnaedigen weisenn herenn. Mir zwifflett nit, euer ersam wyshait sige
+<lb n="3"/>wol zuwüssen, wie ich nechermalen vor der selbigen erscheinen,
+<lb n="4"/>ouch daselbst euwer wyshait begeren, willen unnd meinung gentzlich
+<lb n="5"/>verstanden, iedoch meich dz selbig, wie ich ouch anfengklich ange
+<lb break="no" n="6"/>zeigt unnd erklagt, gantz beschwerlich unnd onmüglich gewesen,
+<lb n="7"/>hatt mir sollichs euwer ersam wyshait anzuzeigen gezimpt, ouch für guott
+<lb n="8"/>angesechenn, damit sy nit gedenncken möchte, meich uff wel
+<lb break="no" n="9"/>chen so lange zeitt grosser kosten gelouffen, erst ietzunder zu
+<lb break="no" n="10"/>ligen begertte, on angesechen der dienste, so mir von euwer ersam wyshait
+<lb n="11"/>uffgelegt, damit vorgender kost, muey unnd arbeitt, so an mich
+<lb n="12"/>gewendt, soltte verglichen werden zue letst widersetzen weltte.
+<lb n="13"/>Ist sollichs gnaedige wyse herenn min will unnd meinnung nit,
+<lb n="14"/>sonnder vilmer dz selbig, wie ich ouch alwegen versprochen, ouch
+<lb n="15"/>uss natürlicher pflicht ietz schuldig erbotten hab unnd den selbigen
+<lb n="16"/>noch gekommen unnd zuleisten, entpütt ich mich ganntz
+<lb n="17"/>unnderthenigklichen noch zu allen zeitten. Doch in sollichen
+<lb n="18"/>sachen, in welchen ich etwz nutz unnd frommen schaffenn
+<lb n="19"/>möchte, dan iez soltte einer underston oder doch verschwigen,
+<lb n="20"/>in welchem er sich gantz untugenlich unnd ungeschickt befund,
+<lb n="21"/>welliches doch mer einer vermeissenheitt dan einer bescheiden
+<lb break="no" n="22"/>heitt möchte zugerechnett werden. Diewil aber, als ich gedenck,
+<lb n="23"/>kein ander bestellung oder dienst, so mir muglicher dann diser
+<lb n="24"/>zuvertretten möchte fundenn werden, ouch ich nitt weitter uff
+<lb n="25"/>euwer wyshait kostung ligenn muesste, ist mein underthenig begerenn,
+<lb n="26"/>dz mir von euwer ersam wyshait möchte zugelassenn werden, noch ein zeitt
+<lb n="27"/>lang von wegen erfarung unnd erlerung hinweg zuziechen
+<lb n="28"/>unnd dz selbig on euwer wyshait kosten unnd schaden, so sonnst bishar gnuog
+<lb n="29"/>uff mich erlouffen, doch mit der vorbehalttung gegen euer ersam wyshait
+<lb n="30"/>mich usserthalb gegen keinem anderem herenn versprechenn
+<lb n="31"/>oder anhenken welle, dan so bald mir von euer wyshait ein dienst ge
+<lb break="no" n="32"/>gebenn oder uffgelegt, also dz ich beschribenn oder heimzuziechen
+<pb facs="StadtASG_Missive_717_1780.JPG" n="2"/>
+<lb n="33"/>vermantt wurde, diewil ich alwegen, wo und bei wem ich mich
+<lb n="34"/>enthieltte, zuoschreibenn würde ganntz dienstbarlichenn gehor
+<lb break="no" n="35"/>sammen wellte. Sollichs hab ich demütigklich an euwer ersam wyshait
+<lb n="36"/>wellen langenn lassen, doch wie obstatt mit der vorbehal
+<lb break="no" n="37"/>tung, so ich ietz dienst von euwer wyshait haben möchte, mich ganntz
+<lb n="38"/>gehorsam unnd allem fleiss zuerzeigenn begere. Der
+<lb n="39"/>almechtig gott welle euer ersam wyshait lannge gesundtheit unnd
+<lb n="40"/>verstannd verlichenn etc.
+<lb n="41"/>Euer ersam wyshait
+<lb n="42"/><persName ref="stadtasg-actors-1415" role="issuer">Sebastian Uriel Appenzeller</persName>
+<lb n="43"/>undertheniger unnd
+<lb n="44"/>gehorsammer.
+<pb facs="StadtASG_Missive_717_1783.JPG" n="3"/>
+<pb facs="StadtASG_Missive_717_1784.JPG" n="4"/>
+<lb n="45"/>Suplication.<note>Kanzleivermerk.</note>
+</p>
+        </body>
+    </text>
+</TEI>

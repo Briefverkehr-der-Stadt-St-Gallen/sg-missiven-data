@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00797">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 797</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_797_2135/2136</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Vogt und Rat zu Bischofszell bitten Bürgermeister und Rat zu St. Gallen, ihnen ihren Scharfrichter auszuleihen, da sie jemanden gefangen genommen haben.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+     <term ref="stadtasg-keywords-210">Gefangenschaft</term>
+ <term ref="stadtasg-keywords-663">Scharfrichter</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-263">Vogt</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-532">Vogt und Rat zu Bischofszell</orgName>                    <date>1559-04-28</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-09</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_797_2135.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser fründtliche dienst bevor fürsichtigen ersammen
+<lb n="2"/>unnd wysen günstigen lieben herren und getrüwen
+<lb n="3"/>nachpuren. Wir haben dis tagen ainen armen menschen
+<lb n="4"/>by unns fängklichen annemmen lassen, darumben
+<lb n="5"/>wir aines nachrichters<note>nachrichter = Scharfrichter, Henker.</note> bedörfftig. Langt derhalben
+<lb n="6"/>an euch unnser fründtlichs pitten, sovern der nach
+<lb break="no" n="7"/>richter by euch nit mit geschefften beladen, wellen
+<lb n="8"/>inn, das er uff den abend oder <date when="1559-04-29">morgen</date> by früer tagzeit
+<lb n="9"/>allhie seie, uff unsern costen verordnen unnd
+<lb n="10"/>auch hier innen nachbürlichen erzaigen, als wir unns
+<lb n="11"/>dann (wo es iendert satt haben mag) zu euch ainiches
+<lb n="12"/>abschlags getrösten, stat unns umb euch fründtlichen
+<lb n="13"/>in anders weg zugedienen. Datum den <origDate when="1559-04-28">28isten
+<lb n="14"/>tag apprellen anno etc. 59</origDate>.
+<lb n="15"/><orgName ref="stadtasg-actors-532" role="issuer">Vogt unnd räthe der
+<lb n="16"/>statt Bischoffzell</orgName>.
+<pb facs="StadtASG_Missive_797_2136.JPG" n="2"/>
+<lb n="17"/>Den fürsichtigen ersamen und wysen
+<lb n="18"/><orgName ref="stadtasg-actors-148" role="recipient">burgermaistern unnd rhat der statt
+<lb n="19"/>sant Gallen</orgName> unsern günstigen herrn
+<lb n="20"/>unnd getrüwen lieben nachburenn.
+</p>
+        </body>
+    </text>
+</TEI>

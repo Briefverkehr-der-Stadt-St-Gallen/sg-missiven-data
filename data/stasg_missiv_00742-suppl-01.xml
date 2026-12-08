@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00742-suppl-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 742 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Beilage zur Missive Nr. <ref target="stasg_missiv_00742">742</ref>. Die Auszeichnung wurde zurückgestellt.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_742_1889/1892</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Zeugenaussage des Kupferschmieds Hans Ebner, aufgenommen am 5. März 1555 vor Stadtammann und Rat zu Bregenz in der Streitsache Jakob Kummerer gegen Jakob Preisig, beide Bürger zu St. Gallen. Ebner schildert seine Besuche in St. Gallen am 28. Dezember 1554, unter anderem im Haus des Zunftmeisters Hieronymus Girtanner, verneint aber, die ehrenrührige Bezeichnung als „Krätzenwäscher", auf die sich der Rechtsstreit offenbar bezieht, gehört zu haben.
+            </p></abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-337">Zeugenaussagen</term>
+                    <term ref="stadtasg-keywords-387">Zunftmeister</term>
+                    <term ref="stadtasg-keywords-22">Konflikt</term>
+                    <term ref="stadtasg-keywords-24">Klage</term>
+                    <term ref="stadtasg-keywords-444">Kläger</term>
+                    <term ref="stadtasg-keywords-557">Sekretsiegel</term>
+                    <term ref="stadtasg-keywords-27">Eid</term>
+                    <term ref="stadtasg-keywords-388">Pfarrei</term>
+                    <term ref="stadtasg-keywords-604">Beilage</term>
+                    <term ref="stadtasg-keywords-351">Handwerk</term>
+                    <term ref="stadtasg-keywords-93">Mündlich</term>
+                    <term ref="stadtasg-keywords-105">Wein</term>
+                    <term ref="stadtasg-keywords-175">Sohn</term>
+                    <term ref="stadtasg-keywords-298">Tochter</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1472">Hans Ebner</persName>                 <date>1555-03-05</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-521">Ammann und Rat zu Bregenz</orgName>              </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="open">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-18</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+<p>
+<pb facs="StadtASG_Missive_742_1889.JPG" n="1"/>
+<lb n="1"/>Jacoben Khommrers zeugen sag
+<lb n="2"/>contra
+<lb n="3"/>Jacoben Preysinng, bayd burger zuo sannt Gallen,
+<lb n="4"/>durch stattamman unnd rathe zuo Bregenntz
+<lb n="5"/>verhört zinnstags nach dem sonntag invocavit
+<lb n="6"/>anno domini 1555 etc.
+<lb n="7"/>Hanns Ebner der ihung, khupfferschmidt an der Lewblach in der
+<lb n="8"/>pharr Bregenntz gesessen, sagt auff fürlesung deß compaßbriefs
+<lb n="9"/>unnd waitter mündtlich für gewenndte hanndlung auff seinen ge
+<lb break="no" n="10"/>schwornen aydt. Es habe sich begeben, das er an der
+<lb n="11"/>unschuldigen kindlin tag in zunfftmaister Jheronimussen
+<lb n="12"/>Geyrtanners zu sannt Gallen hauß ain morgen suppen geessen,
+<lb n="13"/>hatte zunfftmaister in den rhat geen müessen, sye er zeug von
+<lb n="14"/>dannen inn Hannsen Ruermanns, genannt Sautter, hauß
+<lb n="15"/>ganngen, habe daselbst wellen gnaden, seye er zu gasst
+<lb n="16"/>geladen worden, in dem sye er zeug in Hannsen
+<lb n="17"/>Khommerers hauß geganngen, etlich gelt daselbst zu empfahen.
+<lb n="18"/>Nachdem sey er ungefar umb VIIII uhrn vor mittag in des
+<lb n="19"/>Jacoben Preisinngs hauß kummen, sey derselb allain in der stuben
+<lb n="20"/>gewestt, habe zeug mit ime abgeraith unnd Preising,
+<lb n="21"/>dem zeugen alles gelt, so er allennthalben empfanngen gehapt,
+<lb n="22"/>in ain pulien zusamen gemacht, in denen <unclear>denigen</unclear>
+<lb n="23"/>seye zu inen paiden ain mann khumen, genannt der Steuffatter,
+<lb n="24"/>haben lassen ain maß wein holen, seye Jacob Khummerer an den
+<lb n="25"/>gassen gestannden, haben ime herauff geruefft, habe
+<lb n="26"/>sich also ungefar piß auff XI uhrn verzogen unnd seye er
+<pb facs="StadtASG_Missive_742_1890.JPG" n="2"/>
+<lb n="27"/>zeug von dannen widerumben in deß Ruermannß hauß
+<lb n="28"/>zum mittagmal geganngen, ungefar umb zwo
+<lb n="29"/>uhr bemelts dags seyen Ruermanns sun unnd tochter
+<lb break="no" n="30"/>man mit ime zeugen widerumben in Preisinngs hauß
+<lb n="31"/>ganngen, seye Preisinngs nechster nachpaur der sthundt
+<lb n="32"/>zu inen kumen unnd Laupen Spätthlins zu Linndaw
+<lb n="33"/>sun auch darpei gewesst. Haben sy mitainanndern
+<lb n="34"/>inn reten gespayt unnd Jacob Kummerer zu ainem
+<lb n="35"/>genannt der Stieffatter gesagt, er Stieffatter gebe
+<lb n="36"/>zehen guldin, das er zunfftmaister worden were, haben
+<lb n="37"/>also ain andern in gesellschaftt guettnr mainung gespayt
+<lb n="38"/>unnd geschimpfft unnd er zeug gesagt, er hab inen
+<lb n="39"/>(die gesellschafft mainenndt) geschoren sy bedörfften
+<lb n="40"/>morgen nit in das pad geen. Weytter sei
+<lb n="41"/>ime zeugen nit wissennd. Er habe auch vom krätzen
+<lb break="no" n="42"/>wäscher<note>Im spätmittelalterlichen Metallhandwerk bezeichnete „Krätze" die Metallabfälle und Schmelzrückstände beim Gold- und Silberverarbeiten. Ein „Krätzenwäscher" gewann daraus mit Waschverfahren die restlichen Edelmetallanteile zurück. Eine niedrig angesehene Tätigkeit innerhalb des ehrbaren Handwerks.</note> nie nichts hören sagen, seye aber was
+<lb n="43"/>von ime oder anndern vermüg ires rechtlichen spanns
+<lb n="44"/>geredt worden, weil er wieobstaat sein sach verricht,
+<lb n="45"/>alld vor unnderweilen oder hernach müg er nit wissen.
+<lb n="46"/>Actum ut supra.
+<pb facs="StadtASG_Missive_742_1891.JPG" n="3"/>
+<pb facs="StadtASG_Missive_742_1892.JPG" n="4"/>
+</p>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00736">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 736</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                     <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_736_1865/1868</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Schultheiss und Rat zu Luzern bitten Bürgermeister und Rat zu St. Gallen im Namen ihres Bürgers Niklaus Brunschwiler darum, das Testament von Bärbel Brunschwiler zu überprüfen. Diese hatte ihren Sohn Gallus Brunschwiler enterbt. Die Luzerner bitten nun die St. Galler, den Sohn von Gallus Brunschwiler, Niklaus Brunschwiler, anzuhören und ihm behilflich zu sein, dass er trotz Enterbung seines Vaters das Erbe der Grossmutter erhält.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+      <term ref="stadtasg-keywords-411">Testament</term>
+<term ref="stadtasg-keywords-307">Erbstreit</term>
+<term ref="stadtasg-keywords-21">Rechtshilfe</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+<term ref="stadtasg-keywords-93">Mündlich</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-527">Vater</term>
+<term ref="stadtasg-keywords-585">Mutter</term>
+<term ref="stadtasg-keywords-368">Schultheiss</term>   
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-575">Schultheiss und Rat zu Luzern</orgName>                    <date>1554-08-27</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-04</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_736_1865.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser frünttlich willig dienst sampt was wir eren liebs
+<lb n="2"/>und guotts vermogen zuovor frommen fürsichtigen und wysen insunders
+<lb n="3"/>guott fründ und getrüwen lieben eydtgnossen. Es ist uff <date when="1554-08-27">hütt</date> vor
+<lb n="4"/>uns erschinen der ersam und bescheyden unser lieber und getrüwer burger <persName ref="stadtasg-actors-1438">Niclaus
+<lb n="5"/>Brunschwyller</persName>, zöiger dis brieffs, und hatt uns angezöigt, wie das sines vatters
+<lb n="6"/>säligen muotter ein tastementt und gemechd gethan, namlich einer genannt <persName ref="stadtasg-actors-1436">Barbell
+<lb n="7"/>Brunschwyllerin</persName>, so by üch in üwer statt gewontt und beschechen ist, alls er
+<lb n="8"/>üch das alles mündtlich woll anzöigen kan. Und so nun gemelltter sin vatter
+<lb n="9"/>sälig, so genanntt ist <persName ref="stadtasg-actors-1437">Gallus Brunschwyller</persName>, des eelicher suon er ist, sölltte von
+<lb n="10"/>seiner muotter entterbt syn, so nitt billich wäre und allso söllich guott durch gemelltte
+<lb n="11"/><persName ref="stadtasg-actors-1436">Barbell Brunschwyllerin</persName> an ortt und end ouch vermachett desselbigen guotts, aber er
+<lb n="12"/>der recht und nächst erb sye, so hatt er uns umb frünttlich fürgeschrifft an üch
+<lb n="13"/>gebetten, dero er hoff woll zuo geniessen, das söllich gemächd uffgehept und ime
+<lb n="14"/>söllich güttly zuogestelltt werde, wie das billich und er der recht und nächst erb sye,
+<lb n="15"/>wöllichs wir im nitt abschlachen können, sunders er deß nottürfftig syge.
+<lb n="16"/>Uff söllichs getrüwen lieben eydtgnossen so ist unser frünttlich pitt und beger an üch,
+<lb n="17"/>ir wöllen den unsern verhören und ime güttigklich zuo dem rechten und zuo söllichem
+<lb n="18"/>erb verhellffen inne lassen bevollchen syn. Das stadt uns umb üch und die üwern
+<lb n="19"/>gantz frünttlich in glychem und anderm zuoverdienen. Datum <origDate when="1554-08-27">mentag nach
+<lb n="20"/>Bartholomey anno 1554</origDate>.
+<lb n="21"/><orgName ref="stadtasg-actors-575" role="issuer">Schultheiss und ratt
+<lb n="22"/>der statt Lucern</orgName>.
+<pb facs="StadtASG_Missive_736_1866.JPG" n="2"/>
+<pb facs="StadtASG_Missive_736_1867.JPG" n="3"/>
+<pb facs="StadtASG_Missive_736_1868.JPG" n="4"/>
+<lb n="23"/>Denn frommen fürsichtigen und wysen
+<lb n="24"/><orgName ref="stadtasg-actors-148" role="recipient">burgermeyster und ratt der statt santt Gallen</orgName>
+<lb n="25"/>unsern insunders guotten fründen und getrüwen
+<lb n="26"/>lieben eydtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

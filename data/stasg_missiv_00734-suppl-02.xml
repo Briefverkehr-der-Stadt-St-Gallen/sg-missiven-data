@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00734-suppl-02">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 734 Beilage 2</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Beilage zur Missive Nr. <ref target="stasg_missiv_00734">734</ref>.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_732_1851/1854</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die Witwe Katharina Wolf, ledig Wahraus, bittet Bürgermeister und Rat zu Augsburg, Bürgermeister und Rat zu St. Gallen zu schreiben, um diesen um Unterstützung für sie und ihre Verwandten sowie um Informationen zu bitten. Sie wehrt sich gegen eine angedrohte Versteigerung von Häusern in St. Gallen. Unter anderem bemängelt sie, dass der von ihr eingesetzte Rechtsvertreter, ein gewisser Joachim Reitlinger, Bürger zu St. Gallen, sie bislang nicht vertreten und auch nicht informiert habe.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+     <term ref="stadtasg-keywords-603">Supplikation</term>
+<term ref="stadtasg-keywords-272">Gant</term>
+<term ref="stadtasg-keywords-13">Schulden</term>
+<term ref="stadtasg-keywords-57">Verpfändung</term>
+<term ref="stadtasg-keywords-177">Witwe</term>
+<term ref="stadtasg-keywords-454">Kopie</term>
+<term ref="stadtasg-keywords-397">Enkel</term>
+<term ref="stadtasg-keywords-154">Ammann</term>
+<term ref="stadtasg-keywords-314">Anwalt</term>
+<term ref="stadtasg-keywords-551">Gut</term>
+<term ref="stadtasg-keywords-298">Tochter</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-269">Kind</term>                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1446">Katharina Wolf</persName>                    <date>1554-06-23</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-1187">Bürgermeister und Rat zu Augsburg</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-12</date>
+                <note>Ehemals Nr. 732, neu Beilage zu Nr. 734</note>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_732_1851.JPG" n="1"/>
+<p>
+<lb n="1"/>Edlvesst fürsichtig ersam und weiß hern statpfleger
+<lb n="2"/><orgName ref="stadtasg-actors-1187" role="recipient">burgermaister unnd ain ersamer rath diser loblichen
+<lb n="3"/>statt Augspurg</orgName>. Gonnstig unnd gebietund herrn,
+<lb n="4"/>wiewoll verschiner tagen uff anhalten <persName ref="stadtasg-actors-1448">Wilhelmen
+<lb n="5"/>Mertzen</persName> unnd <persName ref="stadtasg-actors-1451">Casparn Ratmunds</persName>, amman zu <placeName ref="stadtasg-places-87">Roschach</placeName>,
+<lb n="6"/>ain vermaints gannt verkhundung außganngen,
+<lb n="7"/>in der vermelt worden, das derselbig <persName ref="stadtasg-actors-1451">Rathmundt</persName> als
+<lb n="8"/>volmechtiger anwald gedachts <persName ref="stadtasg-actors-1448">Mertzens</persName>, auch mein
+<lb n="9"/>und anderer meins dochtermans <persName ref="stadtasg-actors-1449">Lienharten von
+<lb n="10"/>Böckhenstains</persName> glaubiger sein, <persName ref="stadtasg-actors-1449">Böckhenstains</persName>, gueter
+<lb n="11"/>zu <placeName ref="stadtasg-places-38">sannd Gallen</placeName> ligent mit gannt angreiffen
+<lb n="12"/>welle unnd ich aber all mein tag demselben
+<lb n="13"/><persName ref="stadtasg-actors-1451">Rathmundt</persName> derhalb ainichen bevelch nit geben, hab
+<lb n="14"/>ich zu fürsorg der sachen ainem, genanntt <persName ref="stadtasg-actors-1453">Joachim
+<lb n="15"/>Reitlinger</persName>, burger zu <placeName ref="stadtasg-places-38">sand Gallen</placeName>, meinen gwalt
+<lb n="16"/>mit notturfftiger instruction uberschickt, die sachen
+<lb n="17"/>an meiner statt der gebür nach zuverfechten, als eur
+<lb n="18"/>vesst und fürsichtig ersam weishait auß beiligunder copi gonstigclichen
+<lb n="19"/>zuvernomen haben. Darauff ich woll vermaint,
+<lb n="20"/>das er, <persName ref="stadtasg-actors-1453">Reitlinger</persName>, denselben angenomen oder doch
+<lb n="21"/>mich auffs furderlichest wider bericht haben sollte,
+<lb n="22"/>das er derselben nit annemen und waß gehandlet
+<lb n="23"/>worden were. Dieweil dasselb aber nit beschehen
+<lb n="24"/>unnd die sach bißheer also ansteen beliben und ich
+<lb n="25"/>auch khainerlay wissen empfangen, biß uff gesterigen,
+<lb n="26"/>den <date when="1554-06-22">XXII tag iuny</date> vernomen, das er, <persName ref="stadtasg-actors-1453">Reitlinger</persName>,
+<lb n="27"/>meinen gwalt nit angenomen und desshalb von
+<lb n="28"/>meintwegen nichts gehandlet noch mich sonnst mit
+<lb n="29"/>nichten berichtet, waß bißheer in solher hanndlung ver
+<pb facs="StadtASG_Missive_732_1852.JPG" n="2"/>
+<lb break="no" n="30"/>loffen. So dann dise gantverkhundung
+<lb n="31"/>nit allain unformlich, sonnder auch des <persName ref="stadtasg-actors-1451">Ratmundts</persName>
+<lb n="32"/>fürgeben ungebürlich beschehen, auch die hanndlung
+<lb n="33"/>nit allain mich, sonnder auch meine döchteren und
+<lb n="34"/>enickhel betrifft, derhalb ich in sorgen stee, in solhem
+<lb n="35"/>verkhürtzt unnd vernachtailt werden möchte. So
+<lb n="36"/>ist hierauff an eur veste und fursichtig ersam weishait mein under
+<lb break="no" n="37"/>thenig hochfleissig bitt, sie wellen mit irem sonstigen
+<lb n="38"/>fürschreiben an ainen ersamen <orgName ref="stadtasg-actors-148">rath der stat sant
+<lb n="39"/>Gallen</orgName> von meinetwegen schreiben, das ir weishait
+<lb n="40"/>gestalt der sachen gönnstiglich erwegen und waß
+<lb n="41"/>bißheer in gemelter sach gehanndlet worden, eur
+<lb n="42"/>veste und fursichtig ersam weishait oder mich berichten und darob seien,
+<lb n="43"/>auff das ich noch die meinen nit verkhürtzt werden.
+<lb n="44"/>Das will nit allain ich, sonnder beide meins dochter
+<lb break="no" n="45"/>menner, Pangratz von Rappenstain, Jorg Langen
+<lb break="no" n="46"/>mantel, auch Hannß Vehlin der iünger unnd
+<lb n="47"/>Anthoni Weiß, als weilund Lienharten Laugingers<note>Nicht ausgezeichntete Schwiegersöhne und Vormund der Enkel aus den Augsburger Patrizier- und Kaufmannsfamilien Rappenstein, Langenmantel, Vöhlin, Weiss und Lauginger.</note>,
+<lb n="48"/>meines lieben dochtermans seligen verlassner
+<lb n="49"/>khynnder, meiner lieben einickhlen pfleger umb
+<lb n="50"/>eur vesten und fursichtigen ersamen wyshait, deßgleichen auch gegen ainem
+<lb n="51"/>ersamen <orgName ref="stadtasg-actors-148">rath zu sand Gallen</orgName> ganntz diemutig
+<lb break="no" n="52"/>clich und gehorsamlich zuverdienen geflissen sein
+<lb n="53"/>hierauff gennstiger befurderung gewarttent.
+<lb n="54"/>Eur <abbr>h.</abbr> vesst
+<lb n="55"/>und fursichtig ersam wyshait
+<lb n="56"/>diemutige
+<lb n="57"/>mitburgerin
+<lb n="58"/><persName ref="stadtasg-actors-1446" role="issuer">Catharina Warusin</persName>
+<lb n="59"/>weiland <persName ref="stadtasg-actors-1454">Hannsen
+<lb n="60"/>Wolffens von Bibel 
+<lb break="no" n="61"/>spurg</persName> selige nachge
+<lb break="no" n="62"/>lassne wittib.
+<pb facs="StadtASG_Missive_732_1853.JPG" n="3"/>
+<pb facs="StadtASG_Missive_732_1854.JPG" n="4"/>
+<lb n="63"/>Supplication <persName ref="stadtasg-actors-1446">Catharina
+<lb n="64"/>Wölffin</persName> wittib.
+</p>
+        </body>
+    </text>
+</TEI>

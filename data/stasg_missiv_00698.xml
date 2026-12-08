@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00698">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 698</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_698_1701/1704</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Zürich informieren Bürgermeister und Rat zu St. Gallen, dass die Einladungen zum zweiten Konzil von Trient (Mai 1551-April 1552) an der letzten Tagsatzung behandelt, aber noch kein Entscheid gefällt wurde. Sowohl der Kaiser als auch der Papst drängen darauf, dass die Eidgenossenschaft daran teilnimmt. Ein Beschluss sei noch nicht erfolgt. Das Thema werde an der nächsten Tagsatzung, deren Termin noch nicht feststeht, wieder aufgenommen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-415">Konzil</term>
+<term ref="stadtasg-keywords-239">Einladung</term>
+<term ref="stadtasg-keywords-364">Tagsatzung</term>
+<term ref="stadtasg-keywords-328">Eidgenössischer Abschied</term>
+<term ref="stadtasg-keywords-372">Papst</term>
+<term ref="stadtasg-keywords-147">Kaiser</term>
+<term ref="stadtasg-keywords-347">Majestät</term>
+    <term ref="stadtasg-keywords-366">Religion</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName><placeName ref="stadtasg-places-32">Zürich</placeName>                    <date>1551-07-04</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-15</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_698_1701.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntliche diennst sampt was wir eeren
+<lb n="2"/>liebs unnd guots vermögennt zuovor frommen
+<lb n="3"/>fürsichtigen wysen besonnders guoten fründ
+<lb n="4"/>unnd gethrüwen lieben eidtgnossen. Wir
+<lb n="5"/>habennt die manung uff das concilium, so
+<lb n="6"/>üch kayserliche maiestät<note>Gemeint ist Kaiser <persName ref="stadtasg-actors-1229">Karl V.</persName>.</note> nechstmaals zuogeschickt, uff iezge
+<lb break="no" n="7"/>haltnem tag zuo <placeName ref="stadtasg-places-53">Badenn</placeName> durch unnsern botten
+<lb n="8"/>vor unnsern eidtgnossen eroffnen lassenn, zuodem
+<lb n="9"/>hat der bapst<note>Gemeint ist Papst <persName ref="stadtasg-actors-1395">Julius III.</persName>.</note> <orgName ref="stadtasg-actors-750">gemein eidtgnossen</orgName> ouch inn söllich
+<lb n="10"/>concilium erfodert. Darüber ist aber nüt
+<lb n="11"/>enntlichs beschlossen worden, sonnder diser hanndel
+<lb n="12"/>inn all abscheid genommen, sich darüber biß zuo nechstem
+<lb n="13"/>tag (wiewol iezmals keiner angsezt ist) zuobe
+<lb break="no" n="14"/>denncken. Das wolten wir üch bester meynung
+<lb n="15"/>nit verhalten. Us <origPlace ref="stadtasg-places-32">Zürich</origPlace> <origDate when="1551-07-04">sampstags deß
+<lb n="16"/>4 tag höwets 1551</origDate>.
+<lb n="17"/><orgName ref="stadtasg-actors-503" role="issuer">Burgermeister unnd
+<lb n="18"/>rath der statt Zürich</orgName>.
+<pb facs="StadtASG_Missive_698_1702.JPG" n="2"/>
+<pb facs="StadtASG_Missive_698_1703.JPG" n="3"/>
+<pb facs="StadtASG_Missive_698_1704.JPG" n="4"/>
+<lb n="19"/>Den frommenn fürsichtigenn wysen
+<lb n="20"/><orgName ref="stadtasg-actors-148" role="recipient">burgermeister unnd rath der statt
+<lb n="21"/>sannct Gallen</orgName> unnsern be
+<lb break="no" n="22"/>sonnders guoten fründen unnd
+<lb n="23"/>gethrüwen lieben eidtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

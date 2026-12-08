@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00787">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 787</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Zur Sache siehe auch die Missive Nr. <ref target="stasg_missiv_00788">788</ref>.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_787_2097/2100</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Statthalter, Vogt und Gericht zu Staufen schreiben an Bürgermeister und Rat zu St. Gallen in der Angelegenheit des St. Galler Schneiderknechts Bernhard Weber, der bei Hans Täschler im Hopsgermoos das Handwerk erlernt habe und nun bei Meister Franz in Staufen angestellt ist. Weber leidet seit einiger Zeit an einer Krankheit, die sich in Taubheit und in seltsamem Verhalten äussert, so dass er zu seinem Schutz und demjenigen seiner Mitmenschen in Eisen gelegt werden musste. Da sich sein Zustand aber nicht gebessert habe, soll St. Gallen dafür besorgt sein, dass Weber nach Hause geholt werde.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-53">Krankheit</term>
+<term ref="stadtasg-keywords-124">Knecht</term>
+<term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+<term ref="stadtasg-keywords-351">Handwerk</term>
+<term ref="stadtasg-keywords-350">Schneider</term>
+<term ref="stadtasg-keywords-527">Vater</term>
+<term ref="stadtasg-keywords-25">Gericht</term>
+<term ref="stadtasg-keywords-263">Vogt</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1524">Statthalter, Vogt und Gericht zu Staufen</orgName><placeName ref="stastasg-places-521">Staufen im Breisgau</placeName>                    <date>1558-11-04</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-10-19</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_787_2097.JPG" n="1"/>
+<p>
+<lb n="1"/>Ernvesten fürsichtigen ersamen unnd weyssen lieb herren
+<lb n="2"/>unnd guet freundt euch seyen unnser freunndtlich unnd guet
+<lb break="no" n="3"/>willige diennst voran. Es ist kurzveruckhter tagenn ain
+<lb n="4"/>schneiderknecht, so sich <persName ref="stadtasg-actors-1525">Bernnhart Weber</persName> von <placeName ref="stadtasg-places-38">sannct Gallen</placeName>
+<lb n="5"/>auss der statt genempt, unnd soll sein vatter vetter Weber
+<lb n="6"/>geheyssen haben, dergleichen ain brueder zue <placeName ref="stadtasg-places-38">sanct
+<lb n="7"/>Gallen</placeName> so haushablichen daselbst sizen solle unnd auch <persName ref="stadtasg-actors-1526">Petter
+<lb n="8"/>Weber</persName> genennt werde, darzue habe <persName ref="stadtasg-actors-1527">Hannss Teschler</persName>
+<lb n="9"/>in <placeName ref="stadtasg-places-522" cert="medium">Habschger Moss</placeName> bey euch als welcher ine das schneider handt
+<lb break="no" n="10"/>werckh gelernnet, unnd soll, wie er anzaigt, sein muetter
+<lb n="11"/>auch noch in leben sein, alher geen <placeName ref="stadtasg-places-521">Stauffenn</placeName> komen und
+<lb n="12"/>ain zeythlang bey mayster <persName ref="stadtasg-actors-1528">Frannzen</persName> dem schneider ge
+<lb break="no" n="13"/>werckhet, in welcher zeyt er was unbesynnt oder taub
+<lb n="14"/>wordenn, sich allerlay selzammerley weiss unnd wessenns
+<lb n="15"/>angenommen. Dardurch nach lenngs er darmit von
+<lb n="16"/>ime niemanndt beschediget werde, in eyßen gelegt, und
+<lb n="17"/>bissher unnd nach verhuettet werden muessen unnd besse
+<lb break="no" n="18"/>rung verhoffet, dieweyl unnd aber nach bissanher bey
+<lb n="19"/>ime ainiche besserung nit befunden, er auch die seinen
+<lb n="20"/>vil unnder solchen seinen selzamen reden meldet, dardurch
+<lb n="21"/>zemuetmassen oder zuegedennckhen gern bey der seinen were,
+<lb n="22"/>welche dann vollicht seins wessens wissens tragen möchen,
+<lb n="23"/>die ime auch bessere hilff oder warttung thun möchtenn,
+<lb n="24"/>wie ir selbs wol zuegedennckhen haben (wiewol wir ime
+<lb n="25"/>alles, so nott unnd wir gedennckhen mügen, guet sein ge
+<lb break="no" n="26"/>than und noch thueen). So nun aber die sachen seinethalben
+<lb n="27"/>was schwer unnd sorglich, dardurch wir nit wissen, was
+<lb n="28"/>darauss verner waverr ime durch die seinen nit geholffen
+<pb facs="StadtASG_Missive_787_2098.JPG" n="2"/>
+<lb n="29"/>volgenn möchten, so haben wir euch solches zuegefallnen
+<lb n="30"/>schadenns gemelts schneider knechts, deme ir sonnder
+<lb n="31"/>zweiffels guets zethun wol begirig unnd genaigt sein werden,
+<lb n="32"/>berichten wellen, mit freundtlichem pitte, ir wellen mit
+<lb n="33"/>seiner freundtschafft sovil hanndlen, das sy ine raichen und
+<lb n="34"/>zue innen nemen auch durch was mittel ime wider geholffen
+<lb n="35"/>möchte werdenn, beratthen und hilfflich sein, wie uns
+<lb n="36"/>dann nit zweyffelt, ir dem armen zeguet sollichs neben euwerer
+<lb n="37"/>hilff unnd guetten ratth zethun wol genaigt sein werden.
+<lb n="38"/>Das begeren wir gegen euch freundtlich zuebeschulden unnd
+<lb n="39"/>euwer schrifftliche anntwurtt unnss verner der gepür
+<lb n="40"/>nach zehalten wissen begerennde. Datum <origPlace ref="stastasg-places-521">Stauffenn</origPlace> den
+<lb n="41"/><origDate when="1558-11-04">viertten novembris anno etc. LVIII</origDate>.
+<lb n="42"/><orgName ref="stadtasg-actors-1524" role="issuer">Statthalter vogt unnd
+<lb n="43"/>gericht zue Stauffen</orgName>.
+<pb facs="StadtASG_Missive_787_2099.jpg" n="3"/>
+<pb facs="StadtASG_Missive_787_2100.jpg" n="4"/>
+<lb n="44"/>Denn ernvesten fürsichtigen ersamen und
+<lb n="45"/>weissen <orgName ref="stadtasg-actors-148" role="recipient">burgermayster und rath zue sannct
+<lb n="46"/>Gallen</orgName> unsern lieben herrn und gueten freunden.
+</p>
+        </body>
+    </text>
+</TEI>

@@ -37,7 +37,7 @@
             <correspDesc>
                 <correspAction type="sent">
                     <!-- absender kann natuerlich auch mit orgName getaggt sein -->
-                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                    <date>1472-12-02</date>
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38" evidence="external">St. Gallen</placeName>                    <date>1472-12-02</date>
                 </correspAction>
                 <correspAction type="received">
                     <orgName ref="stadtasg-actors-56">Bürgermeister und Rat zu Konstanz</orgName>                </correspAction>

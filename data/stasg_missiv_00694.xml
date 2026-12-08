@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00694">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 694</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_694_1681/1684</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Schultheiss und Rat zu Luzern antworten Bürgermeister und Rat zu St. Gallen auf die Anfrage der Regelung der Hinterlassenschaft des verstorbenen Luzerner Priesters Johannes Hirt.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+<keywords>
+    <term ref="stadtasg-keywords-5">Erbe</term>
+    <term ref="stadtasg-keywords-82">Tod</term>
+    <term ref="stadtasg-keywords-250">Anfrage</term>
+    <term ref="stadtasg-keywords-516">Pfrund</term>
+    <term ref="stadtasg-keywords-302">Pfründner</term>
+    <term ref="stadtasg-keywords-35">Priester</term>
+    <term ref="stadtasg-keywords-6">Schule</term>
+    <term ref="stadtasg-keywords-643">Magd</term>
+    <term ref="stadtasg-keywords-354">Spital</term>
+    <term ref="stadtasg-keywords-534">Almosen</term>
+    <term ref="stadtasg-keywords-368">Schultheiss</term>
+    <term ref="stadtasg-keywords-15">Unterstützung</term>
+    <term ref="stadtasg-keywords-217">Antwort</term>
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-575">Schultheiss und Rat zu Luzern</orgName><placeName ref="stadtasg-places-69">Luzern</placeName>                    <date>1551-04-15</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-06-15</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_694_1681.JPG" n="1"/>
+<p>
+<lb n="1"/>Unser fründtlich gruoss unnd alles guotts zuovor lieben
+<lb n="2"/>unnd guotten fründt unnd getrüw lieb eydtgnossen.
+<lb n="3"/>Wir hannd üwere fürgschrifft berürent <persName ref="stadtasg-actors-1384">Margretha
+<lb n="4"/>Gmönderin</persName> berürende den <date when="1551-04-08">achten tag aprillis</date> iungst ver
+<lb break="no" n="5"/>ruckt an unns usgangen verstanden, fügent üch antworts
+<lb n="6"/>wyß zuo vernemen, alls der würdig priester <persName ref="stadtasg-actors-1383">Johannes
+<lb n="7"/>Hirtt</persName> in syner iugent ein schuoler in unser statt <placeName ref="stadtasg-places-69">Lucernn</placeName>
+<lb n="8"/>kommen, dess almuosens sich beholffen, der gstallt mit gottes
+<lb n="9"/>unnd unser hilff priesterliche würdikeyt erlangt unnd
+<lb n="10"/>von unns belechnet worden mit pfruonden, das er, alls ein
+<lb n="11"/>priester zimpt, syn narunng han mogen. Allso hatt
+<lb n="12"/>er von synem tödlichen abscheydt geordnet, wyl im
+<lb n="13"/>syner fründen deheimet nie handt reychnunng gethan, ime
+<lb n="14"/>ouch von deheimem syner fründen erblicher wyse nie nüt
+<lb n="15"/>gevolgt, so er etwas guotts verlassen werde, sölle daz
+<lb n="16"/>gelangen wie volgt. Erstlich habe er ein dienerin, so
+<lb n="17"/>ime ob achzechen iaren gedienet, deren (wan sovil
+<lb n="18"/>do syg, gelangen sölle) ein pfruondt, das sy ir
+<lb n="19"/>leben lang ir narunng han moge, syg dan etwas für
+<lb n="20"/>wyl doch das er erspardt allein vom almuossen an
+<lb n="21"/>inkomen, welle er das umb syner seelheyl
+<lb n="22"/>willen dem almuosen wider gevolgen lassen, das
+<lb n="23"/>sölle werden dem gemeynen spital in unser statt
+<lb n="24"/><placeName ref="stadtasg-places-69">Lucernn</placeName> zum teyl, das übrig den armen sund
+<lb break="no" n="25"/>ersiechen an der <placeName ref="stadtasg-places-479">Sennti</placeName> in unser statt <placeName ref="stadtasg-places-69">Lucernn</placeName>. Diss
+<lb n="26"/>hannd wir üch nit bergen, sonders anzeigen
+<lb n="27"/>wellen. Wan aber die, so synes guotts erben
+<lb n="28"/>zesyn vermeinent, etwas rechts zu haben, würt
+<lb n="29"/>one zwyfell inen das recht vor unns, so sy
+<lb n="30"/>etwas zuo recht hetten, gevolgen. Diss alles üch zuo
+<lb n="31"/>gnuogsamem bericht hannd wir üch dess verstendigen
+<lb n="32"/>wellen, üch gott dem almechttigen bevelchende.
+<lb n="33"/>Uss <origPlace ref="stadtasg-places-69">Lucernn</origPlace> <origDate when="1551-04-15">mittwochens nach dem suntag misericordia domini
+<lb n="34"/>anno XVc LI</origDate>.
+<lb n="35"/><orgName ref="stadtasg-actors-575" role="issuer">Schultheiss unnd rat
+<lb n="36"/>der stat Lucernn</orgName>.
+<pb facs="StadtASG_Missive_694_1682.JPG" n="2"/>
+<pb facs="StadtASG_Missive_694_1683.JPG" n="3"/>
+<pb facs="StadtASG_Missive_694_1684.JPG" n="4"/>
+<lb n="37"/>Den fromen ersamen unnd wysen
+<lb n="38"/><orgName ref="stadtasg-actors-148" role="recipient">burgermeister unnd rat der
+<lb n="39"/>statt sannt Galen</orgName> unseren
+<lb n="40"/>insonders guotten fründen unnd
+<lb n="41"/>gethrüwenn lieben eydtnossen.
+</p>
+        </body>
+    </text>
+</TEI>

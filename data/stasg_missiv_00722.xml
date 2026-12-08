@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00722">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 722</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_722_1801/1804</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Isny teilen Bürgermeister und Rat zu St. Gallen mit, dass in Bezug auf ihren Leinwandreif Zweifel bestehen, die abgeklärt werden müssen. Sie bitten deshalb die St. Galler, ihnen zwei Stück Schätterleinwand, die mit dem St. Galler Reif gemessen seien, mit dem dazu von ihnen beauftragen Boten zuzustellen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-258">Leinwand</term>
+<term ref="stadtasg-keywords-578">Leinwandreif</term>
+<term ref="stadtasg-keywords-507">Textilwirtschaft</term> 
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-552">Qualitätskontrolle</term>  
+<term ref="stadtasg-keywords-316">Obrigkeit</term>              </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-509">Bürgermeister und Rat zu Isny</orgName>                    <date>1553-06-19</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-03</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_722_1801.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freuntlich willig diennst zuvor fürsichtig ersam
+<lb n="2"/>unnd weis sonnders lieb unnd gutt freündt. Es
+<lb n="3"/>wollenn sich bey unns ettwas zweifel, fell und mangel
+<lb n="4"/>des raifenns unnserer leinwath ereigen unnd zu
+<lb break="no" n="5"/>tragenn, die unns vonn oberkhait wegen uffs gleichest
+<lb n="6"/>unnd billichest zuerortern von nöten sein will. Ist
+<lb n="7"/>derwegen ann euwer ersam wyshait unnser freuntlich unnd
+<lb n="8"/>nachpeurlich bitt, sie wölle unns zu freuntlicher wil
+<lb break="no" n="9"/>farung unnd gevallen mitt gegennwurtigem unnserem
+<lb n="10"/>derhalbenn gesanndten bottenn zwey schetter<note>Schätter = grobmaschige, steife, geleimte Leinwand, welche als Futterstoff, zum Einsteppen, für Messgewändern und als Vorhangstoff verwendet wurde.</note>, namlich
+<lb n="11"/>ain waissen unnd ain rawen farb schetter, welcher
+<lb break="no" n="12"/>massenn dieselbenn gleich vonn euwer ehrsamen wyshait reiff und
+<lb n="13"/>stab gereifft werden, one geferbt unnd one gemanget
+<lb n="14"/>vertruwliches zuschickhenn. Sollenn inen dieselben
+<lb n="15"/>uffs beldest wider überanntwurt unnd darzu inn
+<lb n="16"/>merernn ganz freuntlich unnd willig verdiennt
+<lb n="17"/>werden. Datum den <origDate when="1553-06-19">19 iuny anno etc 53</origDate>.
+<lb n="18"/><orgName ref="stadtasg-actors-509" role="issuer">Burgermeister unnd
+<lb n="19"/>rath zu Ysni</orgName>.
+<pb facs="StadtASG_Missive_722_1802.JPG" n="2"/>
+<pb facs="StadtASG_Missive_722_1803.JPG" n="3"/>
+<pb facs="StadtASG_Missive_722_1804.JPG" n="4"/>
+<lb n="20"/>Denn fürsichtigenn ersamen unnd
+<lb n="21"/>weisen <orgName ref="stadtasg-actors-148" role="recipient">bürgermeister unnd rath zu
+<lb n="22"/>sannt Gallen</orgName> unnsernn liebenn
+<lb n="23"/>und guten freundt.
+</p>
+        </body>
+    </text>
+</TEI>

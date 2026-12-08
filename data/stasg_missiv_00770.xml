@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00770">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 770</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_770_2031/2034</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die in Baden versammelten Räte der 13 Orte der Eidgenossenschaft äussern gegenüber Bürgermeister und Rat zu St. Gallen Besorgnis über Kriegsvorbereitungen bei Rottweil. Dort besammeln sich 22 Fähnlein Infanterie und tausend Reiter, ohne dass man wisse, wohin diese ziehen würden. Deshalb empfiehlt die Tagsatzung, dass sich die eidgenössischen Orte ebenfalls rüsten, um nicht überrascht zu werden. Würden die St. Galler Neuigkeiten erfahren, sollten sie diese in aller Eile bei Tag und Nacht bis zum 24. September nach Solothurn melden, wo der Mehrteil der Boten der eidgenössischen Orte versammelt sein wird.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-485">Kriegsvorbereitung</term>
+<term ref="stadtasg-keywords-254">Söldner</term>
+<term ref="stadtasg-keywords-601">Aufrüstung</term>
+<term ref="stadtasg-keywords-327">Waffe</term>
+<term ref="stadtasg-keywords-326">Büchse</term>
+<term ref="stadtasg-keywords-482">Harnisch</term>
+<term ref="stadtasg-keywords-473">Eile</term>
+<term ref="stadtasg-keywords-319">Landvogt</term>  
+<term ref="stadtasg-keywords-364">Tagsatzung</term>              </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1255">13 Orte der Eidgenossenschaft</orgName>   <placeName ref="stadtasg-places-53">Baden</placeName>                <date>1557-09-11</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-07</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_770_2031.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig diennst unnd was wir eeren
+<lb n="2"/>liebs unnd guots vermogen bevor from fürsichtig eersam
+<lb n="3"/>wys innsonnders guot fründ unnd gethrüwen lieben eidt
+<lb break="no" n="4"/>gnosßenn. Demnach sich allenthalbenn
+<lb n="5"/>an villen ordten unnd ennden mengerley kriegs empör
+<lb break="no" n="6"/>ungen, ufrüstungen unnd selzsam pratticken erheben
+<lb n="7"/>unnd zuothragenn, sonnderlich im <placeName ref="stadtasg-places-519">Speychinger Tall</placeName>
+<lb n="8"/>nechst bi <placeName ref="stadtasg-places-158">Rotwyl</placeName>, da sich XXII fenndli fuoßvolck
+<lb n="9"/>unnd tusennt reisiger unnd etlich meer besamlen,
+<lb n="10"/>da still liggen unnd niemand wüssen mag, wohin sich
+<lb n="11"/>disere kriegsufrüstung begeben unnd richten werdi,
+<lb n="12"/>damit dann unns unnd den unnsern nit etwas unraths
+<lb n="13"/>begegne, habennd wir inn allen ordten unnser
+<lb n="14"/><orgName ref="stadtasg-actors-750">Eidtgnoschaft</orgName>, ouch inn unnsern gmeinen herrschaften
+<lb n="15"/>ernnstlich ansechen gethan, das sich die unnsern
+<lb n="16"/>allenthalb mitt gweer, büchßen unnd harnisch
+<lb n="17"/>fürderlichen rüsten unnd versechen, damit so es
+<lb n="18"/>die nothurft erhöuschen wurde, das sy all bereit
+<lb n="19"/>erfunden. Darumb an üch unnser
+<lb n="20"/>gethrüw lieb eidtgnosßenn unnser früntlich
+<lb n="21"/>vermanen pitt unnd begerren, ir wellind glycher
+<lb break="no" n="22"/>massen bi den üwern söllich ynsechen ouch thuon,
+<lb n="23"/>damitt wir zuo allen theillen zuo höuschennder nothurft
+<lb n="24"/>verfaßt unnd gerüst weren, ouch so ir etwas vernemmen
+<lb n="25"/>wurden, so üch unnd unns schädlich sin oder nachtail
+<lb n="26"/>bringen, unns das ieder zyt bi tag unnd nacht inn yl
+<pb facs="StadtASG_Missive_770_2032.JPG" n="2"/>
+<lb n="27"/>uff den <date when="1557-09-24">XXIIII tag diß monats</date> gen <placeName ref="stadtasg-places-49">Solothurnn</placeName>, da wir
+<lb n="28"/>der meertheil ordten bottenn versannpt sin werdenn,
+<lb n="29"/>zuo schryben unnd zuowüssen thuon. Wie wir
+<lb n="30"/>wüsßennd ir, das uß guotter früntlicher unnd brüderlicher
+<lb n="31"/>liebe zethuon sunst geneigt unnd schuldig, dessenn
+<lb n="32"/>unnd keins anndern ir üch zuo unns ouch halten unnd
+<lb n="33"/>gesthrösten söllenn, üch unnd unns hiemitt
+<lb n="34"/>inn den schirm deß allmechtigen bevelchende. Datum
+<lb n="35"/>unnd mitt deß frommen eerenvesten unnsers gethrüwen
+<lb n="36"/>lieben landtvogts zuo <origPlace ref="stadtasg-places-53">Baden inn Ergöw</origPlace> <persName ref="stadtasg-actors-1352" role="testis">Jacoben
+<lb n="37"/>von Pro</persName>, deß raats zuo <placeName ref="stadtasg-places-70">Ury</placeName> insigel innnammen unnser
+<lb n="38"/>aller verschlossen. Uff den <origDat when="1557-09-11">XIten tag septembris
+<lb n="39"/>anno etc. LVII</origDat>.
+<lb n="40"/>Von stett unnd landen der <orgName ref="stadtasg-actors-1255" role="issuer">drytzechen
+<lb n="41"/>ordten gemeiner unnser Eidtgnoschaft
+<lb n="42"/>räth und sandtpotten</orgName> diser zyt zuo
+<lb n="43"/><placeName ref="stadtasg-places-53">Baden</placeName> inn <placeName ref="stadtasg-places-266">Ergöw</placeName> versampt.
+<pb facs="StadtASG_Missive_770_2033.JPG" n="3"/>
+<pb facs="StadtASG_Missive_770_2034.JPG" n="4"/>
+<lb n="44"/>Den frommen fürsichtigen ersammen unnd
+<lb n="45"/>wysenn <orgName ref="stadtasg-actors-148" role="recipient">bürgermeister unnd raat
+<lb n="46"/>der statt sannt Gallenn</orgName> unnsern
+<lb n="47"/>insonnders guotten fründenn unnd
+<lb n="48"/>gethrüwenn liebenn eidtgnosßen.
+</p>
+        </body>
+    </text>
+</TEI>

@@ -46,7 +46,7 @@
                     <persName ref="stadtasg-actors-676">Georg Rem</persName>                    <date>1466-08-29</date>
                 </correspAction>
                 <correspAction type="received">
-                    <persName ref="stadtasg-actors-668">Johannes Utz</persName> <placeName ref="stadtasg-places-38">St. Gallen</placeName>               </correspAction>
+                    <persName ref="stadtasg-actors-668" evidence="external">Johannes Utz</persName> <placeName ref="stadtasg-places-38" evidence="external">St. Gallen</placeName>               </correspAction>
             </correspDesc>
         </profileDesc>
         <revisionDesc>

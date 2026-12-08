@@ -44,7 +44,7 @@
             <correspDesc>
                 <correspAction type="sent">
                     <!-- absender kann natuerlich auch mit orgName getaggt sein -->
-                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                    <date>1470-01-20</date>
+                    <orgName ref="stadtasg-actors-148" evidence="external">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38" evidence="external">St. Gallen</placeName>                    <date>1470-01-20</date>
                 </correspAction>
                 <correspAction type="received">
                     <persName ref="stadtasg-actors-591">Ulrich V. von Württemberg</persName>                </correspAction>
@@ -68,7 +68,7 @@
             <pb facs="StadtASG_Missive_399_813.JPG" n="1"/>
 <p>
 <lb n="1"/>Fürdernusß an
-<lb n="2"/>min <persName ref="stadtasg-actors-591">herren von
+<lb n="2"/>min <persName ref="stadtasg-actors-591" role="recipient">herren von
 <lb n="3"/>Wirtemberg</persName>.
 <lb n="4"/>Hochgeborner gnaediger herre üwern gnaden syen unser under
 <lb break="no" n="5"/>taenig dienst und waz wir eren liebs und guotzs vermügen in

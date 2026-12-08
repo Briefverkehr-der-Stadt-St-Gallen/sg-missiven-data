@@ -49,7 +49,7 @@
             </textClass>
             <correspDesc>
                 <correspAction type="sent">
-                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38" evidence="external">St. Gallen</placeName>
                     <date cert="medium">1540-04-20</date>
                 </correspAction>
                 <correspAction type="received">
@@ -133,8 +133,7 @@
                 hilfliche veraingung <lb n="75"/>khomen sind, sich gedachter <persName ref="stadtasg-actors-490">könig</persName> lut und vermög <lb n="76"/>ufgerichter briefen hilf ze thun veraynbaren <lb n="77"/>wurdend, das wir unserer
                 eeren noturft halb de <lb break="no" n="78"/>hain anders gestatten noch zu lassen
                 wellind, dann <lb n="79"/>das uns wol zu verantworten stande, die weyl <lb n="80"/>doch unsere vorfaren in gedacht veraynigung <lb n="81"/>gangen und die mit unser
-                statt insigell zugsegt <lb n="82"/>und bestädt habind.<persName ref="stadtasg-actors-491">
-                    Hoptman Studers</persName> halb hatt er <lb n="83"/>uns in ufsagung seines
+                statt insigell zugsegt <lb n="82"/>und bestädt habind. <persName ref="stadtasg-actors-491">Hoptman Studers</persName> halb hatt er <lb n="83"/>uns in ufsagung seines
                 burgrechtz dehainer <lb n="84"/>pension nit gedacht, wie wol wir uns etwas zum tayl
                     <lb n="85"/>versechen mögen, und im noch als die <lb n="86"/>wyl er sich unser
                 satzungen zu geleben und sin <lb n="87"/>lyb und gut zu uns ze setzen offenlich zu

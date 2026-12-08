@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00792">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 792</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_792_2117/2120</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Stadtammann und Rat zu Feldkirch teilen Bürgermeister und Rat zu St. Gallen mit, dass ihre Metzger sie darum gebeten hätten, das Fleisch etwas höher schätzen und zu höheren Preisen verkaufen zu lassen. Die Feldkircher bitten die St. Galler, ihnen ihre Schätz- und Verkaufspreise des Fleisches, und eine allfällige Fleischordnung mitzuteilen, damit sie ihren Metzgern eine Fleischordnung erlassen könnten, die zu keinen Beschwerden der benachbarten Stände und Städte führen werde.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+      <term ref="stadtasg-keywords-128">Fleisch</term>
+    <term ref="stadtasg-keywords-622">Fleischkauf</term>
+    <term ref="stadtasg-keywords-150">Fleischpreis</term>
+<term ref="stadtasg-keywords-146">Metzger</term>
+<term ref="stadtasg-keywords-142">Ordnung</term>
+<term ref="stadtasg-keywords-98">Steuer</term>
+<term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+<term ref="stadtasg-keywords-92">Preis</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-63">Stadtammann und Rat zu Feldkirch</orgName>                    <date>1559-03-17</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-09</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_792_2117.jpg" n="1"/>
+<p>
+<lb n="1"/>Vesst fürsichtig ersam unnd weysen besonnder lieb
+<lb n="2"/>herrn unnd freund euer fürsichtig ersam weyshait seyen unnser
+<lb n="3"/>guottwillig unnd freundtlich diennste yeder zeit zuvor.
+<lb n="4"/>Es haben unns unnsere mezger fürgebracht und
+<lb n="5"/>zuerkhennen geben, welchermassen das flaisch in
+<lb n="6"/>grossen aufschlag erwachßen, das sy auch dasselbig
+<lb n="7"/>nit mer wie von allterher bekhomen noch in sollichem
+<lb n="8"/>werdt unnd schazung ohn irn nachthail, schaden und
+<lb n="9"/>verderben hingeben khonnden, mit pitt hierinnen
+<lb n="10"/>einsehens zethun unnd inen das flaisch ettwas höcher
+<lb n="11"/>schäzen zulassen unnd zuverkauffen zubewilligen,
+<lb n="12"/>sonnst müessen sy des mezgens zu guottem thail
+<lb n="13"/>oder gar absteen. Dieweil wir dann bedenckhen,
+<lb n="14"/>wo wir ainichen aufschlag im flaisch thätten, wie klain
+<lb n="15"/>der wäre, das es unnsern genachparten stenden
+<lb n="16"/>unnd stetten villeicht zu mißfallen und nachtail
+<lb n="17"/>geraichen mechte und dieselben allßdann auch auff
+<lb break="no" n="18"/>schlagen müeßten. So gelanngt an euer fürsichtig ersam weyshait
+<lb n="19"/>unnser gannz freundtlich und vleissigs pitte,
+<lb n="20"/>die wellen unbeschwärt sein, unns ob die ainiche
+<lb n="21"/>mezger oder flaischordnung hetten (alls unns nit
+<lb n="22"/>zweifelt), wie und welchermassen auch in was
+<lb n="23"/>werd yedes flaisch in irer statt geschäzt und ver
+<lb break="no" n="24"/>kaufft werde, in schrifft zuberichten, damit wir
+<lb n="25"/>hierinn die nottdurfft desto bas erwegen unnd
+<lb n="26"/>unnsern mezgern auch ordnung und maß geben
+<lb n="27"/>khenden, darab gemelte unnser genachparte stend
+<lb n="28"/>unnd stett kain beschwerd tragen. Das begern
+<lb n="29"/>wir umb euer fürsichtig ersam weyshait hinwider in dergleichen
+<lb n="30"/>unnd mererm ganntz freundtlich und guottwillig
+<lb n="31"/>zuvergleichen und zuverdienen. Datum den <origDate when="1559-03-17">17ten tag
+<lb n="32"/>martii anno etc. 59</origDate>.
+<lb n="33"/><orgName ref="stadtasg-actors-63" role="issuer">Stattaman und rath
+<lb n="34"/>zu Veldkürch</orgName>.
+<pb facs="StadtASG_Missive_792_2118.jpg" n="2"/>
+<pb facs="StadtASG_Missive_792_2119.jpg" n="3"/>
+<pb facs="StadtASG_Missive_792_2120.jpg" n="4"/>
+<lb n="35"/>Den vessten fürsichtigen ersamen
+<lb n="36"/>unnd weysen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd
+<lb n="37"/>rath der statt sannt Gallen</orgName> unsern
+<lb n="38"/>besonndern lieben herrn und freunden.
+</p>
+        </body>
+    </text>
+</TEI>

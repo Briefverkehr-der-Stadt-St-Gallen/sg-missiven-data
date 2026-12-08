@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00765-suppl-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 765 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Beilage zur Missive Nr. <ref target="stasg_missiv_00765">765</ref>. Die Transkription wurde zurückgestellt. Möglicherweise inhaltsgleich mit der <ref target="stasg_missiv_00769-suppl-01">Beilage</ref> zu Missive Nr. <ref target="stasg_missiv_00769">769</ref>, die auf zwei verschiedenen Wegen (direkt und über die Tagsatzung) an St. Gallen gelangt.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_765_2005/2008</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Abschrift des Antwortschreibens der verordneten Räte Georg Friedrichs I. von Brandenburg-Ansbach an die 13 Orte der Eidgenossenschaft (Nr. 764). Da der Markgraf landesabwesend sei, könnten sie keine definitive Antwort zur geforderten Entschädigung der bei Erlbach beraubten St. Galler und Bischofszeller Kaufleute erteilen. Sie würden das Gesuch dem Markgrafen bei dessen Rückkehr vorlegen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-236">Raub</term>
+<term ref="stadtasg-keywords-75">Angriff</term>
+<term ref="stadtasg-keywords-102">Sicherheit</term>
+<term ref="stadtasg-keywords-365">Transport</term>
+<term ref="stadtasg-keywords-358">Schadenersatz</term>
+<term ref="stadtasg-keywords-409">Markgraf</term>
+<term ref="stadtasg-keywords-604">Beilage</term>                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-630">Georg Friedrich I. von Brandenburg-Ansbach</persName>                    <date>1557-08-18</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-1255">13 Orte der Eidgenossenschaft</orgName>               </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="open">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="open">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+   
+<p>
+
+<pb facs="StadtASG_Missive_765_2005.JPG" n="1"/>
+<pb facs="StadtASG_Missive_765_2006.JPG" n="2"/>
+<pb facs="StadtASG_Missive_765_2007.JPG" n="3"/>
+<pb facs="StadtASG_Missive_765_2008.JPG" n="4"/>
+
+</p>
+        </body>
+    </text>
+</TEI>

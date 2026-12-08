@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00776">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 776</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_776_2059/2060</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Jakob a Pro, Urner Landvogt zu Baden, erkundigt sich bei Bürgermeister zu St. Gallen über eine momentan stattfindende Söldnerwerbung in Österreich, Schwaben und Südtirol, von der er gerüchteweise erfahren hat. Er möchte wissen, ob die St. Galler ebenfalls davon Kenntnis hätten oder noch mehr darüber wüssten. Er bittet um eine schriftliche Antwort mit dem Boten.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-254">Söldner</term>
+      <term ref="stadtasg-keywords-344">Solddienst</term>
+<term ref="stadtasg-keywords-503">Anwerbung</term>
+<term ref="stadtasg-keywords-502">Landsknecht</term>
+<term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+<term ref="stadtasg-keywords-319">Landvogt</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1352">Jakob a Pro</persName><placeName ref="stadtasg-places-53">Baden</placeName>                    <date>1558-03-19</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_776_2059.JPG" n="1"/>
+<p>
+<lb n="1"/>Min fründtlich willig dienst mit erpietung aller
+<lb n="2"/>eeren zuovor fürsichtiger wyser günstiger lieber
+<lb n="3"/>herr burgermeister. Ich wird alhie
+<lb n="4"/>verstendiget, wie das man im lannd <placeName ref="stadtasg-places-91">Österrych</placeName>,
+<lb n="5"/><placeName ref="stadtasg-places-108">Schwaben</placeName> und <placeName ref="stadtasg-places-523">Etschland</placeName> <!-- Südtirol --> landsknächt annemme
+<lb n="6"/>und die inn <placeName ref="stadtasg-places-311">Meyland</placeName> schicken welle, ob aber
+<lb n="7"/>dem also oder nit, ist mir nit wüssent. Langt
+<lb n="8"/>derhalb an üch min fründtlich pitt, ob ir ett
+<lb break="no" n="9"/>was davon inn wüssen hetten, ob dem also und wohin
+<lb n="10"/>man die bruchen, welt mich des by zeigern dis briefs
+<lb n="11"/>schrifftlich zuo berichten. Das begär ich umb üch
+<lb n="12"/>zuo verdiennen, hiemit üch gott befälchende. Datum
+<lb n="13"/><origPlace ref="stadtasg-places-53">Baden</origPlace> den <origDate when="1558-03-19">19ten marty anno etc. 1558</origDate>.
+<lb n="14"/>Und ob ir schon nit wüssten, wohin man sy bruchen welt,
+<lb n="15"/>mich doch berichten, ob das huß <placeName ref="stadtasg-places-91">Österrich</placeName> an obgemelten
+<lb n="16"/>ordtenn knächt annem oder nit etc.
+<lb n="17"/>Üwer wyshait.
+<lb n="18"/><persName ref="stadtasg-actors-1352" role="issuer">Jacob Aa Pro</persName> des rats zuo <placeName ref="stadtasg-places-70">Ury</placeName>
+<lb n="19"/>landtvogt zuo <placeName ref="stadtasg-places-53">Baden</placeName> inn <placeName ref="stadtasg-places-266">Ergöw</placeName>.
+<pb facs="StadtASG_Missive_776_2060.JPG" n="2"/>
+<lb n="20"/>Dem fürsichtigen und wysen <abbr>n</abbr> <orgName ref="stadtasg-actors-148" role="recipient">burger
+<lb break="no" n="21"/>meister zuo sanct Gallenn</orgName> minem
+<lb n="22"/>günstigen lieben herrenn unnd guotenn
+<lb n="23"/>frünndt.
+</p>
+        </body>
+    </text>
+</TEI>

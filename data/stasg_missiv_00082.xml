@@ -70,8 +70,8 @@
         <body>
             <pb facs="StadtASG_Missive_82_163.JPG" n="1"/>
             <p>
-                <lb n="1"/>Unser willig dienst zuo vor lieben herren und guoten fründ. Wir <lb n="2"/>lassent üwer wishait tze wissen, das wir <persName ref="stadtasg-actors-41">Hainrich von Sigberg</persName> und <persName ref="stadtasg-actors-42">Hans</persName>
-                <lb n="3"/>und <persName ref="stadtasg-actors-43">Hans Tuom von Nüburg</persName> bruoder
+                <lb n="1"/>Unser willig dienst zuo vor lieben herren und guoten fründ. Wir <lb n="2"/>lassent üwer wishait tze wissen, das wir <persName ref="stadtasg-actors-41" role="issuer">Hainrich von Sigberg</persName> und <persName ref="stadtasg-actors-42" role="issuer">Hans</persName>
+                <lb n="3"/>und <persName ref="stadtasg-actors-43" role="issuer">Hans Tuom von Nüburg</persName> bruoder
                 tze <placeName ref="stadtasg-places-11">Altstetten</placeName> sigent und da selbs <lb n="4"/>ettwas sachen us tze tragen habint mit <orgName ref="stadtasg-actors-550">unsern frowen von
                     Altstetten</orgName> und <lb n="5"/>an tze sehen, bittent wir üwer
                 fründschafft flissig, das ir so wol tuon <lb n="6"/>wellent und und uns an

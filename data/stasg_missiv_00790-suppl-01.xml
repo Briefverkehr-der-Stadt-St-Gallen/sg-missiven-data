@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00790-suppl-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 790 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Beilage zur Missive Nr. <ref target="stasg_missiv_00790">790</ref>. Die Auszeichnung wurde zurückgestellt.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_790_2111/2112</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Hauptmann, Bürgermeister und Rat zu Konstanz informierten Bürgermeister und Rat zu St. Gallen über einen Einbruch in der Schreibstube ihres Spitals, bei dem Geld gestohlen wurde. Konstanz bat darum, dass man die St. Galler Goldschmiede, Händler und Wirte anweist, besonders aufmerksam zu sein und zu melden, falls ihnen etwas verdächtig vorkommt. Beigefügt ist diese Liste der gestohlenen Münzen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-354">Spital</term>
+<term ref="stadtasg-keywords-106">Diebstahl</term>
+<term ref="stadtasg-keywords-584">Fahndung</term>
+<term ref="stadtasg-keywords-36">Münze</term>
+<term ref="stadtasg-keywords-497">Säckelmeister</term>
+<term ref="stadtasg-keywords-545">Goldschmied</term>
+<term ref="stadtasg-keywords-582">Wirt</term>
+<term ref="stadtasg-keywords-127">Geld</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-587">Hauptmann, Bürgermeister und Rat zu Konstanz</orgName>                    <date>1559-01-07</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="open">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-11-23</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_790_2111.jpg" n="1"/>
+<p>
+<lb n="1"/>In disem iezgemelten
+<lb n="2"/>tisch in des seckhell
+<lb break="no" n="3"/>maisters lad ist unge
+<lb break="no" n="4"/>var hierinn gwesen.
+<lb n="5"/>Item ungevar by zechen
+<lb n="6"/>guldin voegeler I C ß. I ß. d.
+<lb n="7"/>geraydt
+<!--fast 10 goldene "Voegeler", vermutlich Vogelkronen, italienische, eher geringwertige Goldmünzen aus dem Piemont; vgl. C. Martin, Appellations vernaculaires (1983), S. 303] zu Ic ß j ß d. = 101-->
+<lb n="8"/>Item VIIII luttringer dickhen
+<lb n="9"/>5 pfening mit krag helsen. <!-- Lothringer Dickpfennig mit Halskragen-->
+<lb n="10"/>Item 2 franzößisch dickhen
+<lb n="11"/>pfening, ist der ain gar
+<lb n="12"/>khlain unnd am gwicht zue
+<lb n="13"/>gering. <!--einer der beiden Dicken ist zu klein und zu gering an Gewicht, möglicherweise wurde er beschnitten-->
+<lb n="14"/>Item ain unbekanndte kronen,
+<lb n="15"/>ist auff ainer seydten mit
+<lb n="16"/>dem kreuz ainer sonnen
+<lb n="17"/>khronnen gar gleich, aber
+<lb n="18"/>auff der anndern seydten
+<lb n="19"/>hat sy ainen adler mit zway
+<lb n="20"/>köpffen. <!--eine Goldmünze mit dem Kreuz einer Sonnenkrone und einem Doppeladler; vielleicht Scudo d'oro von Guglielmo II Paleologo, Marchese von Casale-Monferrato  im Piemont (1494–1518), vgl. R. Martini / M. Chiaravalle / B. Torcoli, Le zecche minori del Piemonte (1987), S. 36 Nr. 18–19: Vs. bekrönter Doppeladler, Rs. Lilienkreuz der Sonnenkrone-->
+<lb n="21"/>Item 3 welsche gelt, halb
+<lb n="22"/>sylber kronnen genantt,
+<lb n="23"/>gilt ieder X ß. d.
+<lb n="24"/>Item ettlich welsch gelt, so
+<lb n="25"/>2 ß. d. gelten.
+<lb n="26"/>Deßgleichen ettliche Londer
+<lb n="27"/>und welsche bäzlin.
+<lb n="28"/>Item in ainem seckhelin
+<lb n="29"/>vyll zerbrochen gelt, haller
+<lb n="30"/>unnd pfening, darunder
+<lb n="31"/>ettlich vier eckhett francken
+<lb n="32"/>fuetter pfening. <!--fränkische Heller des späteren 15. Jh., vorwiegend aus Nürnberg, die viereckig und sehr geringwertig waren-->
+<lb n="33"/>Sonnsten aber ist nitt uber
+<lb n="34"/>zwen guldin an Behamischen
+<lb n="35"/>und khlainen gelt vorhanden
+<lb n="36"/>gwesen.
+<lb n="37"/>Darunder sind auch gwesen
+<lb n="38"/>3 geltlin, werden under den
+<lb n="39"/>graffen von Öttingen gschlagen,
+<lb n="40"/>schier wie osterreichischer,
+<lb n="41"/>werden vyll zue 5 kreuzer
+<lb n="42"/>genomen. <!--vermutlich Grafen von Öttingen, 6 Kreuzer 1525 nach Tiroler Typ, vgl. W. Schulten, Deutsche Münzen aus der Zeit Karls V. (1974) Nr. 2603 und 2604-->
+<lb n="43"/>Item aun halber rößler <!--kleinere Silbermünze mit Reiterdarstellung, um 1559 wohl niederländischer Herkunft-->
+<lb n="44"/>acht 2 schweizer bazen wertt
+<lb n="45"/>sein.
+<lb n="46"/>Mer ain ganzen rößler
+<lb n="47"/>unnd ain wenig Basel münz. <!-- Basler Münze, wohl Vierer oder Doppelvierer-->
+<pb facs="StadtASG_Missive_790_2112.JPG" n="2"/>
+<lb n="48"/>In der armen kinden
+<lb n="49"/>tisch ist gewessen.
+<lb n="50"/>An gold guldin - - XX, <!--etwas 20-->
+<lb n="51"/>darunder sind gewesen
+<lb n="52"/>I costanzer gold guldin,
+<lb n="53"/>I straßburger gold guldin,
+<lb n="54"/>I rüebler gold guldin mit
+<lb n="55"/>der iarzall 1500. <!--Salzburger Goldgulden 1500 des Erzbischof Leonhard von Keutschach, 1495–1519; Name wegen des Wappenschilds mit einer Rübe, vgl. dazu Abbildung des Typs G. Probszt, Die Münzen Salzburgs, 2. Aufl. (1975) Nr. 77; zum Namen "Rüebler" vgl. F. von Schrötter, Wörterbuch der Münzkunde (Berlin, 2. Aufl. Berlin 1970), S. 577 s.v. "Rübener (Rübler)" als Bezeichnung für die massenhaft geprägten Batzen 1500–1519-->
+<lb n="56"/>I verbottner gold guldin
+<lb n="57"/>mit des reichs apffell,
+<lb n="58"/>I verbottner gallerischer <!-- wahrscheinlich gellrisch, aus dem niederländischen Geldern stammend-->
+<lb n="59"/>gold guldin,
+<lb n="60"/>I gold guldin ist ain wenig
+<lb n="61"/>krumb, wigt I dugaten.
+<lb n="62"/>Das ander sind nürember
+<lb break="no" n="63"/>ger unnd andere gold guldin
+<lb n="64"/>gwesen.
+<lb n="65"/>Item auch ain metzer gold
+<lb n="66"/>guldin.
+<lb n="67"/>Item ain münz mer dann
+<lb n="68"/>2 guldin.
+<lb n="69"/>Item ain regall, so 8 bazen
+<lb n="70"/>gilt mit 2 seulen. <!--gemeint ist wohl "Real"; mit 2 Säulen und im Wert von 8 Batzen = vermutlich 4 Reales ("Real de a cuatro"), spanische Münze im Wert eines halben Talers aus amerikanischen Münzstätten mit den beiden Säulen des Herkules-->
+<lb n="71"/>Mer uff dem tisch uff ainem
+<lb n="72"/>schreybzüg in ainem blätter
+<lb break="no" n="73"/>lin für 2 guldin baßler thöchli. <!--Tüechli im Wert von 2 Gulden-->
+</p>
+        </body>
+    </text>
+</TEI>

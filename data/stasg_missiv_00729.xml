@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00729">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 729</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_729_1837/1840</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Schultheiss und Rat zu Wil gelangen in Eile an den Bürgermeister und Rat zu St. Gallen aufgrund eines Schreibens von St. Gallen, in welchem gesagt wird, es sei Zwilch ab ihrer Bleiche entwendet worden. Einer aus Rapperswil, der früher in Schwyz wohnhaft war, versucht in Wil Leinwand mit dem angeblichen St. Galler Zeichen zu verkaufen, nachdem ihm das in Bern nicht gelungen sei. Zur Rede gestellt, beruft er sich auf den St. Galler Bürger Jakob Zili, der ihm das Tuch verkauft haben soll. Schultheiss und Rat von Wil haben das fragliche Tuch vorsorglich konfisziert und erbitten nun von der St. Galler Obrigkeit Hintergrundinformationen, die sie ihrem Boten mitgeben sollen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-510">Leinwanddiebstahl</term>
+<term ref="stadtasg-keywords-258">Leinwand</term>
+<term ref="stadtasg-keywords-367">Bleiche</term>
+<term ref="stadtasg-keywords-508">Schauzeichen</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-473">Eile</term>
+<term ref="stadtasg-keywords-284">Kauf</term>
+<term ref="stadtasg-keywords-368">Schultheiss</term>     
+<term ref="stadtasg-keywords-345">Zeiger</term>           </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-517">Schultheiss und Rat zu Wil</orgName><placeName ref="stadtasg-places-102">Wil</placeName>                    <date>1554-04-12</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-04</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_729_1837.JPG" n="1"/>
+<p>
+<lb n="1"/>Frommen fürnemmen ersamen und wysen be
+<lb break="no" n="2"/>sonders guten fründ und getrüwen lieben nach
+<lb break="no" n="3"/>puren. Üch syent unsser früntlich wylige
+<lb n="4"/>dienste und was wir liebs und gutz ver
+<lb break="no" n="5"/>mögent ieder zit berait zuvor. Nachdem und
+<lb n="6"/>dann wir verschiner zit in üwerm schriben so
+<lb n="7"/>ir uns zugesant verstanden, wie das üch ettwas
+<lb n="8"/>zwilch ab üwer blaiche verruckt worden.
+<lb n="9"/>Uff das hatt sych kurzverschiner tagen zuge
+<lb break="no" n="10"/>tragen, das ainer alhar zu uns gen <placeName ref="stadtasg-places-102">Wyl</placeName> komen,
+<lb n="11"/>derselbig sych von <placeName ref="stadtasg-places-225">Rapperschwyl</placeName> nempt, und
+<lb n="12"/>sye vormals zu <placeName ref="stadtasg-places-71">Schwyz</placeName> hushablich gwesen,
+<lb n="13"/>welicher anderthalb linwat thücher rowe
+<lb n="14"/>alhar gebracht und anzaigt, das er ain fründ
+<lb n="15"/>namlich <persName ref="stadtasg-actors-1435">Jacob Zili</persName>, by üch zu <placeName ref="stadtasg-places-38">sant Gallen</placeName> habe,
+<lb n="16"/>derselbig ime dise anderthalbe rowe lin
+<lb break="no" n="17"/>watt tucher koufft und mitnommen, so hatt
+<lb n="18"/>sölichs üwer zaichen das G und den kreps
+<lb n="19"/>das halb tuch und sych darbi lassen mercken,
+<lb n="20"/>das er damit zu <placeName ref="stadtasg-places-13">Bern</placeName> gsin und die daselbs
+<lb n="21"/>verkauffen wellen. So habe er der tücher
+<lb n="22"/>nit könden abkommen, das sy nit wys gsin
+<lb n="23"/>und also widerumb alhar zu uns kert und
+<lb n="24"/>die verkouffen und unssern burgern zukouffen
+<lb n="25"/>geben wellen. Und die wyl uns solichs zum
+<pb facs="StadtASG_Missive_729_1838.JPG" n="2"/>
+<lb n="26"/>tayl argkwönig syn bedunkt, haben wir söl
+<lb break="no" n="27"/>ich linwat tücher und ouch das gelt, so dar
+<lb break="no" n="28"/>us gelöst, hinder den unssern verbieten lassen,
+<lb n="29"/>das sy das nit von handen geben noch lassen söllen,
+<lb n="30"/>bis wir erfaren mögent, wie sych die sachen
+<lb n="31"/>zugetragen, darmit wir demanch wyter zu
+<lb break="no" n="32"/>handlen wüssint. Derhalb so ist hieruff
+<lb n="33"/>unsser ganz früntlich pitt an üch, ir wel
+<lb break="no" n="34"/>lind uns der sachen bi disem botten zögere
+<lb n="35"/>berichten, ob <persName ref="stadtasg-actors-1435">Jacob Zili</persName> sölichen fründ zu
+<lb n="36"/><placeName ref="stadtasg-places-225">Rapperschwyl</placeName> und ob er im die and
+<lb break="no" n="37"/>erthalb linwat tücher koufft habe ald nit.
+<lb n="38"/>Und wie wol er sych empotten, das er verharren
+<lb n="39"/>und us unsser statt nit wychen welle, bis
+<lb n="40"/>wir der sachen im grund bericht werdint,
+<lb n="41"/>wie es zugangen, habent wir doch weder die
+<lb n="42"/>linwat noch das gelt von handen lassen
+<lb n="43"/>wellen und uns derhalb bericht geben, wie
+<lb n="44"/>sych dises verlauffen habe, damit wir witer
+<lb n="45"/>in der sach der gebür nach wüssint zu handlen.
+<lb n="46"/>Sölichs wir üch guter mainung nit ver
+<lb break="no" n="47"/>halten habent wellen, dann wo wir üch ge
+<lb break="no" n="48"/>naigten und guten nachparlichen wyllen
+<lb n="49"/>bewysen und erzögen könden, wölten wir ied
+<lb break="no" n="50"/>er zitt genaigt und gut wyllig syn. Datum in
+<lb n="51"/>il zu <origPlace ref="stadtasg-places-102">Wyl im Thurgöw</origPlace> <origDate when="1554-04-12">donnstag nach mise
+<lb break="no" n="52"/>ricordia anno etc. LIIII</origDate>.
+<lb n="53"/><orgName ref="stadtasg-actors-517" role="issuer">Schulthais und rath der statt
+<lb n="54"/>zuo Wyl im Thurgöw</orgName>.
+<pb facs="StadtASG_Missive_729_1839.JPG" n="3"/>
+<pb facs="StadtASG_Missive_729_1840.JPG" n="4"/>
+<lb n="55"/>Dem frommen fürnemen ersamen
+<lb n="56"/>und wysen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister und
+<lb n="57"/>rath der statt zu sant Gallen</orgName>
+<lb n="58"/>unssern besondern guten fründen
+<lb n="59"/>unnd getrüwen libenn
+<lb n="60"/>nachparen.
+</p>
+        </body>
+    </text>
+</TEI>

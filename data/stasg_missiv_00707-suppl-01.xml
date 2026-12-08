@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00707-suppl-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 707 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+                <date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Beilage zur französischen <ref target="stasg_missiv_00707">Originalmissive</ref>.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_707_1735/1738</idno>
+                        <!--<idno type="archival">StadtASG/1/6/707-suppl-01</idno>-->
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Heinrich II., König von Frankreich, antwortet auf eine schriftliche Beschwerde der Eidgenossen. Sie beklagen, dass die Zölle auf Gewürze, speziell Safran, den Privilegien aus dem Ewigen Frieden von 1516 wiedersprechen würden. Denn darin wurde ihnen Zollfreiheit gewährt. Deutschsprachige Übersetzung des französischen Antwortschreibens.</p>            </abstract>
+            <langUsage>
+                <language ident='deu'>Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-454">Kopie</term>
+<term ref="stadtasg-keywords-129">Zoll</term>
+<term ref="stadtasg-keywords-180">Kaufmann</term>
+<term ref="stadtasg-keywords-91">Handel</term>
+<term ref="stadtasg-keywords-217">Antwort</term>
+<term ref="stadtasg-keywords-143">Markt</term>
+<term ref="stadtasg-keywords-183">König</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+<term ref="stadtasg-keywords-12">Gesandter</term>
+<term ref="stadtasg-keywords-93">Mündlich</term>
+<term ref="stadtasg-keywords-365">Transport</term>
+<term ref="stadtasg-keywords-409">Markgraf</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- Absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-752">Heinrich II.</persName><placeName ref="stadtasg-places-531">Paris</placeName>                    <date>1552</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-1255">13 Orte der Eidgenossenschaft</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName> <persName>Stefan Sonderegger</persName>                 <date>2026-11-23</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-25</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_707_1735.JPG" n="1" />
+<p>
+<lb n="1" /><persName ref="stadtasg-actors-752" role="issuer">Hanrych</persName> durch die gnad gottes künig zu <placeName ref="stadtasg-places-131">Franckrych</placeName>
+<lb n="2" />gelieptt und guott fründ vervant und vertrüpt gevatter.
+<lb n="3" />Wyr hand empfangen den brieff ir unns geschryben
+<lb n="4" />hand, durch euwern gesantten treger des und inhaltt
+<lb n="5" />euwer obgemeltt och uns euwer gesant monthlich zuo
+<lb n="6" />bestand geben haut, och yr unns ermanet, wye
+<lb n="7" />man haut wellen zwingen euwer koufflütt zallen
+<lb n="8" />ethlich zöl oder gerechtikaytten, sy unns scholdig send
+<lb n="9" />umm kouffmans guotter, so sy züchent und fuerrent uß
+<lb n="10" />unsser küngrich und lender, und namlich von wegen
+<lb n="11" />spezerry und von safferat mitt höcherem zol oder tax
+<lb n="12" />dan sy gewonett hand. Uff solychs wend wyr üch wol
+<lb n="13" />bestendigen, das wyr durch unnsser iningst abfertigung
+<lb n="14" />durch uns thuon der zöllen und gerechtykeytten halben,
+<lb n="15" />so wyr ain fyl ortten hand von wegen kouffmans
+<lb n="16" />guotter och unnsser gerechtykaytten erhalten werden
+<lb n="17" />und koufflütt gefürderett sy söllen, lieber zallen
+<lb n="18" />ain ainen anngen artt und in ainer mesß alain dan
+<lb n="19" />ain fyl artten obgemelten gerechtikaitt. Das ist uns
+<lb n="20" />ain altte gerechtigkait und domayne, wye wol wyr
+<lb n="21" />durch unnsser iningst abfertigung gemilteret unnd
+<lb n="22" />gemynderett ob gedachten zöl oder gerechtigkeiten hand
+<lb n="23" />unns zuo grossem nachtayl und abgang, damytt
+<lb n="24" />dye koufflütt gefurderett werden nach dem alten tax
+<lb n="25" />oder zöllen, das sich kain kouffmann mytt der
+<lb n="26" />wahrhait sich kain klagen wol war yst das euwer ob
+<lb n="27" />gemelten tüsch koufflütt syder der banug und fryda
+<lb n="28" />zwüchent unnsß erlichen herren und vatter dem gott
+<lb n="29" />gnädig syg geschachen inn tussend funff hundertt und
+<lb n="30" />funffzachnesten iar sy nyt zaltt hand obgemelten ge
+<lb break="no" n="31" />rechtigkaitt und zollen mitt so höchem geltt, wye
+<lb n="32" />es genamssett und gemeldett ist in unnsser iningsten
+<lb n="33" />mandatt, das ist aber geschächen durch unsser amptlütt
+<pb facs="StadtASG_Missive_707_1736.JPG" n="2" />
+<lb n="34" />dye handt nach gelassen oder geschachen lassen in
+<lb n="35" />solycher gestalt und on erlopnuß und bewiligung unsser
+<lb n="36" />herr vatter sellig und unnsser, des sy unsser amptt
+<lb break="no" n="37" />lütt nit gwalt geheptt hand zuo mynderung unsser
+<lb n="38" />gerechtikaitt, wie wol wir guott fuog und rechtt hetten
+<lb n="39" />zuo empfachen den altten tax von euweren koufflütten
+<lb n="40" />lutt des innigsten edit, damyt yr spüren, das
+<lb n="41" />wyr gnagt und ainen guotten willen und üch geben
+<lb n="42" />zuo erkennen, das wir euch furderen und in befelch
+<lb n="43" />haben, namlych in general und particullier, das ist
+<lb n="44" />al in ainer som und den ain lizigen under üch,
+<lb n="45" />unnsser guott frund vertruwten und punthtgnossen,
+<lb n="46" />hand wyr zuo geben par provission, das euwer
+<lb n="47" />koufflütt nytt werden scholdig sin zuo bezallen von
+<lb n="48" />irra obgemelten kouffmans guotter, so sy fuerend
+<lb n="49" />usem land, namlich ander zöl oder ain langnugen
+<lb n="50" />oder in anderer gstalt, dan wye sy bys her thuon hand.
+<lb n="51" />Und des sy hand wyr inna lassen verferttigen unnsser
+<lb n="52" />brief und sygel nach aller notturft, wye dan treger
+<lb n="53" />des briefs euch ain zaigen wirtt. Schezen wie ir
+<lb n="54" />unns alweg hand erfonden, wyllig euch zuo furderen
+<lb n="55" />in allen dingen, das ir uns hand lassen anlangen
+<lb n="56" />yr glycherwyß och thuon werden und gedulden, die
+<lb n="57" />ursach wytter und von wegen anes anderen brieffs
+<lb n="58" />von üch empfangen vom <date when="1552-10-25">XXV october</date> verschonnen yr unns
+<lb n="59" />pitten füderen, ethlich euwer koufflütt, damytt inna
+<lb n="60" />ethlich somma gelz inna scholdig der margraf <persName ref="stadtasg-actors-1405">Albrechtt
+<lb n="61" />von Brandeburg</persName> ethliche kouffmanns guotter, die er hautt
+<lb n="62" />lassen ain nemen in zuo gehörende ir hand wol
+<lb n="63" />verstanden, wye es ain gestalt und sich der handel
+<lb n="64" />erloffen hand zwüchen im und uns und wye
+<lb n="65" />wenyg myttel hand inna zuo hilff komen an dem art
+<pb facs="StadtASG_Missive_707_1737.JPG" n="3" />
+<lb n="66" />das wyrtt ursach sin, das wyr üch nytt wytter des halba
+<lb n="67" />schryben werden. Wyr bitten gott gelieptt und gros
+<lb n="68" />fründ verwant und vertruwtt und gevätter, das er euch
+<lb n="69" />haby in synner hallygen huott. Geschryben zuo <origPlace ref="stadtasg-places-531">Parrys</origPlace>
+<lb n="70" />tag <origDate when="1552">1552</origDate>.
+<pb facs="StadtASG_Missive_707_1738.JPG" n="4" />
+<lb n="71" />Copy der schrifft, so der könig in Frankhrich
+<lb n="72" />den eidtgnossen gschryben anno <date when="1553">1553</date> etc.
+</p>
+        </body>
+    </text>
+</TEI>

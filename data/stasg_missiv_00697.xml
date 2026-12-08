@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00697">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 697</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_697_1697/1700</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die Räte der in Baden versammelten 13 Orte der Eidgenossenschaft antworten Bürgermeister und Rat zu St. Gallen auf ein Schreiben, bei dem diese Auskunft über den Umgang mit Hilfsbedürftigen, die die Stadt und das städtische Spital belasten, verfahren werden solle. Die Armut habe seit der letzten Verordnung zugenommen, weshalb viele zum Betteln gezwungen seien. Deshalb soll man das Betteln und das Empfangen von Almosen erlauben, und zwar aus christlichem Mitgefühl.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+    <term ref="stadtasg-keywords-354">Spital</term>
+    <term ref="stadtasg-keywords-534">Almosen</term>
+    <term ref="stadtasg-keywords-364">Tagsatzung</term>
+    <term ref="stadtasg-keywords-461">Armut</term>
+    <term ref="stadtasg-keywords-142">Ordnung</term>
+    <term ref="stadtasg-keywords-539">Bettel</term>
+    <term ref="stadtasg-keywords-569">Hunger</term>
+    <term ref="stadtasg-keywords-319">Landvogt</term>
+    <term ref="stadtasg-keywords-346">Versorgung</term>
+    <term ref="stadtasg-keywords-570">Not</term>
+    <term ref="stadtasg-keywords-487">Bericht</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1255">13 Orte der Eidgenossenschaft</orgName> <placeName ref="stadtasg-places-53">Baden</placeName>                    <date>1551-03-07</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-15</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_697_1697.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig diennst unnd was wir
+<lb n="2"/>erenn liebs unnd guets vermögen allezyt bereyt zuevor
+<lb n="3"/>from vest fürsichtig wys insonnders guet fründ unnd
+<lb n="4"/>getrüw lieb eydtgnossenn. Üwer schrybenn unns gethan,
+<lb n="5"/>berürennde unnsers gnedigen herren unnd pundt
+<lb break="no" n="6"/>gnossenn von <placeName ref="stadtasg-places-38">sannt Gallen</placeName> armmen lüt, wie sin
+<lb n="7"/>ersam gnaden dieselbigenn nit noch unnser herren unnd obern
+<lb n="8"/>ansächen erhalte, sonnder das die selbigen für unnd
+<lb n="9"/>für inn üwer statt unnd <orgName ref="stadtasg-actors-552">spital</orgName> liggenn unnd ir
+<lb n="10"/>die mit üwerm allmuesen erziechen muessind, haben
+<lb n="11"/>wir alles innhalts verstannden unnd ist nit
+<lb n="12"/>one unnser herren unnd obern habennt verschiner
+<lb n="13"/>tagleistunngen söllicher armenn lüten halb ein
+<lb n="14"/>ansächen unnd ordnung gethonn. Es sind aber sider har
+<lb n="15"/>zue unnsern herren unnd obern inn die ordt vil meer
+<lb n="16"/>armer lüten dann vorhin kommen unnd so nit
+<lb n="17"/>müglich, das man arm lüt, so des allmuesens notur
+<lb break="no" n="18"/>fftig zwungen, das sy anheimsch by irenn hüßern
+<lb n="19"/>belyben unnd hunnger lydenn, sonnder das man die
+<lb n="20"/>armen noch gottes bevelch das allmueßen sölle
+<lb n="21"/>lassen vordern, unnd ein christann menntsch
+<lb n="22"/>mit dem anndern ein mitlyden haben und dann
+<lb n="23"/>niemannd zwungen wirt, das allmueßen zuegeben,
+<lb n="24"/>dann was vonn gott verordnot unnd eines ieden
+<lb n="25"/>gueten willen. Deßhalb so ist an üch unnßer
+<lb n="26"/>früntlich pit, ir wellennd sollich armen lütenn halb
+<lb n="27"/>kein beschwerdt tragen, sonnder ein christannlichs
+<lb n="28"/>mitlydenn mit inen habenn. Zwyflat unns nit, gott
+<lb n="29"/>der allmechtig werde üch des inn ander weg hundertfeltig
+<pb facs="StadtASG_Missive_697_1698.JPG" n="2"/>
+<lb n="30"/>ergetzen. Das wellennd gueter früntlicher meinung
+<lb n="31"/>von unns vernemmen, dann üch früntlich willen
+<lb n="32"/>zueerzeigen, söllennt ir unns willig finden. Datum
+<lb n="33"/>unnd mit des fromen vestenn unnßers getrüwen
+<lb n="34"/>liebenn lanndtvogts zue <placeName ref="stadtasg-places-53">Baden</placeName> inn <placeName ref="stadtasg-places-266">Ergow</placeName>,
+<lb n="35"/><persName ref="stadtasg-actors-1394" role="testis">Ambroßy Imhoffs</persName>, des rats der statt <placeName ref="stadtasg-places-13">Bernn</placeName>
+<lb n="36"/>insigel innammen unnser aller verschlossenn
+<lb n="37"/>uff den <origDate when="1551-03-07">7 märz anno etc. LI</origDate>.
+<lb n="38"/><orgName ref="stadtasg-actors-1255" role="issuer">Den stett unnd lannden der
+<lb n="39"/>dryzechen orden gemeiner unnßer
+<lb n="40"/>Eidtgnoschaft rät unnd sanndtboten</orgName>
+<lb n="41"/>dißer zyt zue <origPlace ref="stadtasg-places-53">Baden inn Ergöw</origPlace>
+<lb n="42"/>versampt.
+<pb facs="StadtASG_Missive_697_1699.JPG" n="3"/>
+<pb facs="StadtASG_Missive_697_1700.JPG" n="4"/>
+<lb n="43"/>Den fromen vesten fürsichtigen unnd
+<lb n="44"/>wysen <orgName ref="stadtasg-actors-148" role="recipient">burgermeister unnd rat der
+<lb n="45"/>statt sannt Gallenn</orgName> unnsern
+<lb n="46"/>insonndern gueten fründen und getrüwen
+<lb n="47"/>lieben eydtgnossenn.
+</p>
+        </body>
+    </text>
+</TEI>

@@ -7,6 +7,7 @@
             <publicationStmt>
                 <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
 <date>2024</date>
+                <note><p>Zur Sache siehe auch die Missive Nr. <ref target="stasg_missiv_00039">39</ref>.</p></note>
             </publicationStmt>
             <sourceDesc>
                 <msDesc type="missiv">
@@ -25,7 +26,7 @@
         </fileDesc>
         <profileDesc>
             <abstract>
-                <p>Elisabeth Estrich von St. Gallen beschwert sich bei Bürgermeister und Rat zu
+                <p>Elisabeth (Lind) Estrich von St. Gallen beschwert sich bei Bürgermeister und Rat zu
                     St. Gallen, sie habe auf einen früheren Beschwerdebrief keine Antwort erhalten.
                     Sie wolle nicht akzeptieren, dass sie von Bürgermeister und
                     Rat belangt werde wegen eines tätlichen Angriffes, den Hans Pfister und dessen
@@ -51,7 +52,7 @@
             </textClass>
             <correspDesc>
                 <correspAction type="sent">
-                    <persName ref="stadtasg-actors-27">Elisabeth Estrich</persName>
+                    <persName ref="stadtasg-actors-27">Elisabeth Lind</persName>
                     
                     <date>1427-05-27</date>
                 </correspAction>
@@ -91,8 +92,8 @@
                 gescheche unguetlich, und begeren ernstlich üwer verschriben <lb n="17"/>voellig
                 antwurt by disem botten. Geben uff <origDate when="1427-05-27">cinstag vor dem heiligen <lb n="18"/>uffart tag anno domini Mo CCCCo XXVIIo</origDate>. Besigelt von miner <lb n="19"/>bett wegen mit <persName ref="stadtasg-actors-158">Heinrich Spenglers</persName> des alten
                 schultheis ze <placeName ref="stadtasg-places-57">Waltzhuot</placeName> insigel, <lb n="20"/>im an schaden.
-                <lb n="21"/>Von mir <persName ref="stadtasg-actors-27">Elß Estrichen</persName>
-                <lb n="22"/>von <placeName ref="stadtasg-places-38" role="issuer">sant Gallen</placeName>. <pb facs="StadtASG_Missive_36_72.JPG" n="2"/>
+                <lb n="21"/>Von mir <persName ref="stadtasg-actors-27" role="issuer">Elß Estrichen</persName>
+                <lb n="22"/>von <placeName ref="stadtasg-places-38">sant Gallen</placeName>. <pb facs="StadtASG_Missive_36_72.JPG" n="2"/>
                 <lb n="23"/>Den fürsichtigen und wisen dem <orgName ref="stadtasg-actors-148" role="recipient">burgermeister <lb n="24"/>und
                     raut zuo sant Gallen</orgName> minen lieben herren. </p>
         </body>

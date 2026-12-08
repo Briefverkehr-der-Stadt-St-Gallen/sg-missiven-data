@@ -72,7 +72,7 @@
         <body>
             <pb facs="StadtASG_Missive_51_101.JPG" n="1"/>
             <p>
-                <lb n="1"/>Mein gruß zu vor. Wist lieber herr <persName ref="stadtasg-actors-33">Perchtolt</persName>, alß ich euch <lb n="2"/>geschribn hab in dem nehsten
+                <lb n="1"/>Mein gruß zu vor. Wist lieber herr <persName ref="stadtasg-actors-33" role="recipient">Perchtolt</persName>, alß ich euch <lb n="2"/>geschribn hab in dem nehsten
                 prief vor dem, wie das die kaufleut <lb n="3"/>mit ein ander in eim kauff gestanden
                 sein umb das lemrisch wachs, <lb n="4"/>wol umb ein C scheiben und etbaß mer, und
                 der selb kauf ist für <lb n="5"/>sich gangen und ist etbaß höher geben worden den

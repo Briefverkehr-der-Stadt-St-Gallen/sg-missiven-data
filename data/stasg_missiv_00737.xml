@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00737">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 737</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00763">763</ref>, <ref target="stasg_missiv_00772">772</ref> und <ref target="stasg_missiv_00830">830</ref>.</p></note></notesStmt>
+                      <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_737_1869/1872</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Hugo XVI., Graf von Montfort und Rothenfels, Herr zu Tettnang und Langenargen, schreibt Bürgermeister und Rat zu St. Gallen im Namen seines Untertans Niklaus Beck aus Immenstadt im Allgäu. Beck fordert von der Witwe des Jakob Schlappritzi, der St. Galler Bürgerin Magdalena Haag, im Zusammenhang mit einem Leinwandhandel ein von ihr zugesagtes Pfand ein. Da es nach St. Galler Recht üblich sei, dass die Stadt auch für die Einhaltung von Versprechen von Frauen sorge, fordert Beck nun sein Recht ein.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-258">Leinwand</term>
+<term ref="stadtasg-keywords-13">Schulden</term>
+<term ref="stadtasg-keywords-148">Schuldforderung</term>
+<term ref="stadtasg-keywords-79">Pfand</term>
+<term ref="stadtasg-keywords-200">Versprechen</term>
+<term ref="stadtasg-keywords-21">Rechtshilfe</term>
+<term ref="stadtasg-keywords-278">Graf</term>
+<term ref="stadtasg-keywords-123">Untertan</term>    
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term corresp="stadtasg-keywords-164">Tuch</term>         
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1441">Hugo XVI. von Montfort-Rothenfels</persName>                    <date>1554-11-01</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-05</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_737_1869.JPG" n="1"/>
+<p>
+<lb n="1"/><persName ref="stadtasg-actors-1441" role="issuer">Haug grave zu Montfort und Rotenfels
+<lb n="2"/>her zu Tettnang unnd Argenn</persName>.
+<lb n="3"/>Unnsern geunstlichen gruos zuvor ersamen
+<lb n="4"/>weisen besonnder lieben unnd guoten nachpurn.
+<lb n="5"/>Nachdem ewer mitbürgerin weiland <persName ref="stadtasg-actors-1442">Jacob Schlapper
+<lb break="no" n="6"/>izis</persName> saligen gelassne witib <persName ref="stadtasg-actors-1443">Madalena Haigin</persName> unsern
+<lb n="7"/>unnderthanen <persName ref="stadtasg-actors-1444">Clausen Beckhen</persName> zu <placeName ref="stadtasg-places-271">Ymenstat</placeName> umb
+<lb n="8"/>ain ansechliche suman geltz linwath halber, uber
+<lb n="9"/>das sy inne nit steckhen zelassen zugesagt, versetzt,
+<lb n="10"/>dieweil wir dann bericht, was ain frow in ewer
+<lb n="11"/>statt aim versprech unnd zusage, das werde durch
+<lb n="12"/>euch zuvolziechen verschafft. Derhalben unnser
+<lb n="13"/>nachpeurlich begern, bei ewer mitburgerin
+<lb n="14"/>zuvermögen, besagten unnsern underthonen
+<lb n="15"/>diz versaz clag unnd schadloß zehalten unnd
+<lb n="16"/>dermassen so nachpeurlich gegen im verzaigen,
+<lb n="17"/>damit er diz unnsers fürpits bei euch würckhlich
+<lb n="18"/>genossen zehaben speurn und befinden möge,
+<lb n="19"/>begern wir nachpeurlichs willens zubeschulden.
+<lb n="20"/>Datum den <origDate when="1554-11-01">ersten novembris anno etc.
+<lb n="21"/>etc. LIIII</origDate>.
+<pb facs="StadtASG_Missive_737_1870.JPG" n="2"/>
+<pb facs="StadtASG_Missive_737_1871.JPG" n="3"/>
+<pb facs="StadtASG_Missive_737_1872.JPG" n="4"/>
+<lb n="22"/>Den ersamen weisen unnsern besonndern
+<lb n="23"/>lieben unnd guoten nachpurnn <orgName ref="stadtasg-actors-148" role="recipient">burger
+<lb break="no" n="24"/>maister unnd rat der statt sannt
+<lb n="25"/>Gallen</orgName> zeantwurtten.
+</p>
+        </body>
+    </text>
+</TEI>

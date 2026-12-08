@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00714">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 714</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_714_1761/1764</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Zürich berichten Bürgermeister und Rat zu St. Gallen, was ihnen ihr Bürgermeister, Johannes Haab, in einem Brief vom 29. Juli über seine Mission in Frankreich berichtet hat. Die Verhandlungen betreffend Neutralität werden mit der Königin geführt und sollen, sofern der König sein Einverständnis dazu gibt, innert zweieinhalb Monaten ratifiziert werden. Sonst gebe es keine besonderen Neuigkeiten zu berichten. Bezüglich des Geleitschutzes bei Handelsgütern habe der König guten Bescheid mit gewissen Vorbehalten gegeben. Weiter habe Haab geschrieben, dass der König mit Härte gegen die protestantischen Glaubensgenossen vorgehe. Er betrachte sie als Aufrührer und böse Leute, die fernzuhalten seien. Kürzlich habe er etliche in seinem Feldlager wegen Fleischessens mit Rutenschlägen bestraft.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-487">Bericht</term>
+<term ref="stadtasg-keywords-488">Neutralität</term>
+<term ref="stadtasg-keywords-2">Geleit</term>
+<term ref="stadtasg-keywords-91">Handel</term>
+<term ref="stadtasg-keywords-366">Religion</term>
+<term ref="stadtasg-keywords-183">König</term>
+<term ref="stadtasg-keywords-347">Majestät</term>
+<term ref="stadtasg-keywords-400">Königin</term>
+<term ref="stadtasg-keywords-401">Statthalter</term>
+<term ref="stadtasg-keywords-553">Gubernator</term>
+<term ref="stadtasg-keywords-489">Zeitung</term>   
+<term ref="stadtasg-keywords-147">Kaiser</term>
+<term ref="stadtasg-keywords-180">Kaufmann</term>             </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName>                    <date>1552-08-15</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2020-08-24</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-20</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_714_1761.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig dienst sampt was wir eeren
+<lb n="2"/>liebs und guts vermögent zuvor from fürsichtig
+<lb n="3"/>wyß insonders gut fründt und getrüw lieb eydt
+<lb break="no" n="4"/>gnossen. Den unserem burgermeister, her
+<lb n="5"/><persName ref="stadtasg-actors-1305">Hanns Haben</persName>, so uff begeren der herren uß der grafschaft
+<lb n="6"/><placeName ref="stadtasg-places-281">Burgundt</placeName> zu küniglicher maiestät<note>Gemeint ist der französische König <persName ref="stadtasg-actors-752">Heinrich II.</persName>.</note> zu <placeName ref="stadtasg-places-131">Franckrych</placeName> umb die neu
+<lb break="no" n="7"/>tralitet zu werben geritten, ist uns uff <date when="1552-08-15">hüdt</date> eyn
+<lb n="8"/>schryben, des datums hat zu <placeName ref="stadtasg-places-482">Canry</placeName> inn <placeName ref="stadtasg-places-451">Picardy</placeName> <date when="1552-07-29">fry
+<lb break="no" n="9"/>tags den XXVIIIIten vergangens monats iuly</date>, zu komen,
+<lb n="10"/>darinn er uns der lennge nach bericht, wie er und der
+<lb n="11"/>bott von <placeName ref="stadtasg-places-197">Fryburg</placeName> und der burgundern verordneten
+<lb n="12"/>erstlich von <persName ref="stadtasg-actors-752">küniglicher maiestät</persName> statthalter zu disen zu der künig
+<lb break="no" n="13"/>inen<note>Gemeint ist Königin <persName ref="stadtasg-actors-1404">Katharina von Medici</persName>.</note> gewyßt, die sy zu <placeName ref="stadtasg-places-481">Laon</placeName> inn <placeName ref="stadtasg-places-451">Picardy</placeName> funden, und
+<lb n="14"/>von ire gnedigklich verhört mit iren rethen der neu
+<lb break="no" n="15"/>tralitet halb handlen söllen, aber daßelbs dheynem
+<lb n="16"/>enntlichen bescheid erlangen mögen. Dann als die
+<lb n="17"/><persName ref="stadtasg-actors-1404">künigin</persName> zum <persName ref="stadtasg-actors-752">künig</persName> beschriben, hab nit sy nachin müsen
+<lb n="18"/>faren biß gen <placeName ref="stadtasg-places-482">Canry</placeName>, daßelbs sy für des <persName ref="stadtasg-actors-752">künigs</persName>
+<lb n="19"/>oberste reth bescheiden, die zu inen und den burgundern
+<lb n="20"/>nidergeseßen und ein neutralitet (doch der alten
+<lb n="21"/>nit gar glych) abgereth, und so die dem <persName ref="stadtasg-actors-752">künig</persName> also
+<lb n="22"/>gefalt, söllint demnach beid fürsten keyser unnd
+<lb n="23"/>küng dieselb inerthalb drythalb monaten ratificieren
+<lb n="24"/>und bestettigen. Aber wie lang dise neutralitet weren
+<lb n="25"/>sölle, stande am <persName ref="stadtasg-actors-752">künig</persName>. Derselben antwort sy
+<lb n="26"/>vom <persName ref="stadtasg-actors-752">künig</persName> den <date when="1552-07-28">XXVIIIten bemelts monats iuly</date> noch war
+<lb break="no" n="27"/>tend gwesen, und achtend, so sy glych vom hof gantz
+<lb n="28"/>abgefertiget werdint, sy zum gubernator in <placeName ref="stadtasg-places-281">Bur
+<lb break="no" n="29"/>gund</placeName> syn zusagen und underschryben zuempfachen
+<lb n="30"/>ryten, das inen den weg umb vil feren werde.
+<lb n="31"/>Nüwer zytungen halb schrybt bemelter unser <persName ref="stadtasg-actors-1305">burger
+<lb break="no" n="32"/>meister</persName> nüdt sonders, dann wie ir von den knechten,
+<lb n="33"/>so ietz uß des <persName ref="stadtasg-actors-752">künigs</persName> leger heimzüchent, grüntlicher
+<lb n="34"/>vernemmen werdent.
+<lb n="35"/>Denne von wegenn des gleits der kauffmans gütern
+<lb n="36"/>hatt der <persName ref="stadtasg-actors-752">künig</persName> inen den botten guten bescheid gebenn,
+<lb n="37"/>doch mit etwas vorbehalt, wie dann das inn des
+<lb n="38"/>künigs antwort funden wirt.
+<pb facs="StadtASG_Missive_714_1762.JPG" n="2"/>
+<lb n="39"/>Aber betreffent die gläubigen und unsere religions ver
+<lb break="no" n="40"/>wanndten inn <placeName ref="stadtasg-places-131">Franckrich</placeName> sige von dem <persName ref="stadtasg-actors-752">künig</persName> kürtz
+<lb break="no" n="41"/>lich diß antwort gefallen. Er habe von uns und an
+<lb break="no" n="42"/>dern diser anmutungen mer gehept, aber er bite uns
+<lb n="43"/>die dryg stett, wir wellint inn inn synem künigrich
+<lb n="44"/>nit betrüben noch irren, dann er uns an unserem re
+<lb break="no" n="45"/>giment auch nit hinderen, und inn summa alle, die inn
+<lb n="46"/>synem rych diser religion, die sygen ufrürer unnd
+<lb n="47"/>böß lüth, dero welle er nit. Also fare der <persName ref="stadtasg-actors-752">künig</persName>
+<lb n="48"/>stets mit ruche gegen unserem glouben für und habe
+<lb n="49"/>kürtzlich inn synem veldtleger ettlich allein von deß
+<lb n="50"/>wegen, das sy fleisch gessen, mit ruten strychen laßen.
+<lb n="51"/>Das wolten wir üch unsern lieben eydtnossen, das ir
+<lb n="52"/>davon glych sovil, als wir wüßens hetten, früntlicher
+<lb n="53"/>meinung unangezaigt nit lassen. Und so uns ab dem
+<lb n="54"/>ald andern ordten wyters zukompt, soll üch un
+<lb break="no" n="55"/>verhalten plyben, als wir uns harwiderumb
+<lb n="56"/>zu üch des und alles gutens versechent. Datum
+<lb n="57"/><origDate when="1552-08-15">montags den 15ten augusti anno etc. LII</origDate>.
+<lb n="58"/><orgName ref="stadtasg-actors-503" role="issuer">Bürgermeister und rath
+<lb n="59"/>der statt Zürich</orgName>.
+<pb facs="StadtASG_Missive_714_1763.JPG" n="3"/>
+<pb facs="StadtASG_Missive_714_1764.JPG" n="4"/>
+<lb n="60"/>Den fromen fürsichtigen wysen <orgName ref="stadtasg-actors-148" role="recipient">burger
+<lb break="no" n="61"/>meister unnd rath der statt sant Gallen</orgName>
+<lb n="62"/>unnsern besonders guten fründen und
+<lb n="63"/>getrüwen lieben eydtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

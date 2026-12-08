@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00786">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 786</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_786_2093/2096</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Schultheiss und Rat zu Bremgarten wenden sich an Bürgermeister und Rat zu St. Gallen in der Eheangelegenheit des St. Galler Bürgers und Messerschmieds Hans Norder mit seiner Ehefrau Margaretha Karpf. Diese soll nach Anweisung der St. Galler Obrigkeit innert zwei Wochen von Bremgarten aus zu ihrem Mann zurückkehren. Margaretha Karpf sah sich nun veranlasst, die Angelegenheit vor dem Schultheiss und Rat zu Bremgarten richtig zu stellen. Sie sei in keiner Weise ihrem Ehemann davongelaufen, sondern Geldsorgen hätten sie und ihre Mutter veranlasst, im Einverständnis mit ihrem Manne vorübergehend nach Bremgarten zu kommen. Sie wolle gerne wieder zurückkehren und einen gemeinsamen Haushalt führen, wenn die Probleme behoben sind. Schultheiss und Rat zu Bremgarten bitten die St. Galler, mit Hans Norder die Sache zu klären, wie sie ihrerseits dies mit Margaretha Karpf tun, damit die beiden wieder zusammenkämen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-587">Haushalt</term>
+<term ref="stadtasg-keywords-71">Ehe</term>
+<term ref="stadtasg-keywords-127">Geld</term>
+<term ref="stadtasg-keywords-586">Messerschmied</term>
+<term ref="stadtasg-keywords-585">Mutter</term>
+<term ref="stadtasg-keywords-351">Handwerk</term>
+<term ref="stadtasg-keywords-368">Schultheiss</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1521">Schultheiss und Rat zu Bremgarten</orgName>                    <date>1558-10-08</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-10-19</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_786_2093.JPG" n="1"/>
+<p>
+<lb n="1"/>From fürsichtig ersam wyß sonders günstig hern guot fründ
+<lb n="2"/>und getrüwen lieben eydtgnossen üch syent unser
+<lb n="3"/>früntlich willig dienst und was wir eeren liebs und guotz ver
+<lb break="no" n="4"/>mogent zuovoran zuogsagt. Nach verläßung üwerer
+<lb n="5"/>uns zuogesanndter fürschrifft üwern burger <persName ref="stadtasg-actors-1522">Hans Nordern</persName>,
+<lb n="6"/>messerschmiden und wylant unser burgerin <persName ref="stadtasg-actors-1523">Margaretha
+<lb n="7"/>Karpffin</persName> sin eeliche hußfrow belangendt, habent wir iro
+<lb n="8"/>anzeygen und sagen lassen, sich wider zuo im mit eelicher by
+<lb break="no" n="9"/>wonnung zethuond inn XIIII tagen oder unnser statt ze
+<lb break="no" n="10"/>rumen, daruff si sich hüt siner dato mit ir
+<lb n="11"/>muoter, unserrn lieben burgerin, personlich für uns gestelt und
+<lb n="12"/>nachvolgende meynung geandtwurtet hat, das beruorter
+<lb n="13"/>ir eewirt die clag, so er irothalb vor üch unbillichn gethan, wol
+<lb n="14"/>gespart hete, dann si in darumb eelichen genomen habe, das
+<lb n="15"/>si mit im gern eelichen unnd erlichen hußhalten welte,
+<lb n="16"/>sye ouch deßhalb mit im hynuß zuo üch gezogn. Da
+<lb n="17"/>er aber by üch unnd den uweren sich zuofürderung siner
+<lb n="18"/>furgenommen huoßhaltung umb fürsatz etlichn cleynfuogn
+<lb n="19"/>geltz beworben unnd aber dar nit uffbringen noch sunst ouch
+<lb n="20"/>kheyn trost ald hilff finden mögen, habe er iro solichs trülichn
+<lb n="21"/>clagt, daruff si an die hand genomen, widerumb selbs,
+<lb n="22"/>biß gan <placeName ref="stadtasg-places-32">Zürich</placeName> gefürt unnd begleytet und iro da gnadet,
+<lb n="23"/>mit dem bescheyd, das si sich by irer muoter enthallten
+<lb n="24"/>sölte biß gegen den summer ußhin. Welt er darzwischent
+<lb n="25"/>wyter weagen nachtrachten, wie si fügklichn widerumb
+<lb n="26"/>zesamen kamend, einandern eeliche bywonug zethuond.
+<lb n="27"/>Welichen bescheyds si ouch vast wol zefriden gwesen,
+<lb n="28"/>er sye ouch sidthar zwey mal hie by uns bi iro gesin,
+<lb n="29"/>mit dem vertröstenn, wie vorstat si ouch ime sinen wordten
+<lb n="30"/>verthruwt und also biß anhar für und für das besser ghofft
+<lb n="31"/>unnd gedultentlich gewartet, wann er si sampt irem
+<lb n="32"/>armoutlin widerumb hinuß zuo üch fertigen wurde,
+<pb facs="StadtASG_Missive_786_2094.JPG" n="2"/>
+<lb n="33"/>unnd wann er glych ietz, alls er uwer fürschrifft uns
+<lb n="34"/>pracht, solichs an si begert hete, welte si im das ouch nit
+<lb n="35"/>abgeschlagen, er hab si aber gar nit besuocht, sonnder irer
+<lb n="36"/>muoter, wiewol si in früntlich angeredt, ein trouwliche andt
+<lb break="no" n="37"/>wurt geben, uff dise form, das er mit iro nützit reden welt,
+<lb n="38"/>sonnder hete er eynen brieff (üwer fürschrifft meynende)
+<lb n="39"/>by im inn dem ermel, der wurde wol reden, unnd sye also widerum
+<lb n="40"/>uß unnd von unser statt gescheyden, das er nye zuo iren komen
+<lb n="41"/>wie geschigktlich das von im ghandlet sye, gebe si uns zuoer
+<lb break="no" n="42"/>kennen. Aber iedoch unangesechen solichs alles,
+<lb n="43"/>so sye si noch hüt by tag guothertzig zuo im, unnd so er mit
+<lb n="44"/>iro alls gern hußhallten welle alls si mit im zethuon zum
+<lb n="45"/>höchstenn begere, so moge er si unnd ir armoutli wol reichen
+<lb n="46"/>unnd biderblüth, denen si hie by uns gellten sollent, abzalen,
+<lb n="47"/>so welle si im gern ghorsamtlich nachvolgen, eeliche pflicht
+<lb n="48"/>haltenn unnd thuon, wie einer fromen frowen gegen irem
+<lb n="49"/>eewirt zethuon (nach dem bevelch gotes) wol anstannde
+<lb n="50"/>unnd sich also hiemit irer sonnderung und usserung vor
+<lb n="51"/>üch und uns der warheyt nach veranndtwurtet haben,
+<lb n="52"/>dann ir uß belyben nit an iro, sonder an im erwundenn.
+<lb n="53"/>Solich ir gegebne anntwurt wolten wir üch unsern
+<lb n="54"/>lieben heren und guoten fründen hiemit lennger nit bergen,
+<lb n="55"/>solichs dem üwern wüssen raathlichen fürzehalten, dann
+<lb n="56"/>wir der unsern sunst der unghorsame keyn statt geben werden,
+<lb n="57"/>so wyt es ienen die gepür und billigkeyt erlyden mag, solt
+<lb n="58"/>ir uns glouben, pitendt üch ouch gar früntlich, gegen dem
+<lb n="59"/>üwern ouch also zefaren unnd mit nammen in darrzuo ze
+<lb break="no" n="60"/>halten, si widerumb zuo im zedrugkn und nach den eeren
+<lb n="61"/>mit iro zeleben unnd huß zehaben. Das wellent umb üch und
+<lb n="62"/>ine wir zuoverdienen und zuo beschulden ganz guotwillig sin,
+<pb facs="StadtASG_Missive_786_2095.jpg" n="3"/>
+<lb n="63"/>damit üch inn den schirm deß allmechtigen got bevelchen.
+<lb n="64"/>Datum <origDate when="1558-10-08">sampstags vor Dionisy anno domini LVIII</origDate>.
+<lb n="65"/><orgName ref="stadtasg-actors-1521" role="issuer">Schulltheiß unnd rhat
+<lb n="66"/>zuo Bremgarten</orgName>.
+<pb facs="StadtASG_Missive_786_2096.jpg" n="4"/>
+<lb n="67"/>Den frommen fürsichtigenn wyßen herren
+<lb n="68"/><orgName ref="stadtasg-actors-148" role="recipient">burgermeister unnd rhaath der statt
+<lb n="69"/>sant Gallenn</orgName> unnsern sonndern gün
+<lb break="no" n="70"/>stigenn hern guoten fründen und ge
+<lb break="no" n="71"/>thruwen lieben eydtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

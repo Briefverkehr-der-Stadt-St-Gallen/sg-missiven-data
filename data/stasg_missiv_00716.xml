@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00716">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 716</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Die erwähnte <ref target="stasg_missiv_00716-suppl-01">Kopie</ref> ist vorhanden.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_716_1771/1778</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_716_1771/1778</idno><altIdentifier type="filename"><idno>stasg_missiv_00716-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Zürich senden Bürgermeister und Rat zu St. Gallen eine Kopie des Briefes des Kaisers Karl V. für die Vorbereitung der von Luzern vorgeschlagenen Tagsatzungssitzung vom 20. Oktober 1552 in Baden, zu deren Teilnahme die St. Galler aufgefordert werden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+        <term ref="stadtasg-keywords-364">Tagsatzung</term>
+<term ref="stadtasg-keywords-344">Solddienst</term>
+<term ref="stadtasg-keywords-168">Abschrift</term>
+<term ref="stadtasg-keywords-454">Kopie</term>
+<term ref="stadtasg-keywords-147">Kaiser</term>
+<term ref="stadtasg-keywords-620">Herberge</term>
+<term ref="stadtasg-keywords-347">Majestät</term>
+<term ref="stadtasg-keywords-130">Ratsdelegation</term>
+            </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName>                    <date>1552-10-11</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-20</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_716_1771.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig dientst sampt was wir eeren liebs
+<lb n="2"/>und guts vermögent zuvor fromm fürsichtig wyß innsonders
+<lb n="3"/>gut fründt unnd getrüw lieb eydtgnossen. Nachdem ir
+<lb n="4"/>inn üwerm iüngst an unns gethanem schryben under anderm
+<lb n="5"/>begert, so ein gmeyner eydtgnossischer tag gehalten wurde,
+<lb n="6"/>üch desselbigen zu berichten, diewyl dann <date when="1552-10-09">nechstver
+<lb break="no" n="7"/>ruckten sontags</date> von römischer keyserlicher maiestät<note>Gemeint ist Kaiser <persName ref="stadtasg-actors-1229">Karl V.</persName>.</note> ein schryben an <orgName ref="stadtasg-actors-750">gmeyn
+<lb n="8"/>eydtgnossen</orgName> lutent unns zu kommen, desselbigen glychlutende
+<lb n="9"/>copy ir harinn verschlossen zu finden haben, welches aber
+<lb n="10"/>unns nitt sonnder ander üwer unnd unnser lieb eydtgnossen,
+<lb n="11"/>so mit küniglicher maiestät<note>Gemeint ist der französische König <persName ref="stadtasg-actors-752">Heinrich II.</persName>.</note> von <placeName ref="stadtasg-places-131">Franckrych</placeName> inn hilfflicher vereynigung
+<lb n="12"/>sind unnd uß chrafft derselben ire knecht im veld gehept oder
+<lb n="13"/>noch habent, antrifft unnd belangen thut, so haben wir dasselbig
+<lb n="14"/><persName ref="stadtasg-actors-1229">keyserlicher maiestät</persName> schryben üwern unnd unsern lieben eydtgnossen von
+<lb n="15"/><placeName ref="stadtasg-places-69">Lutzern</placeName> als dem ersten ordt inn der vereynigung darüber wy
+<lb break="no" n="16"/>ter alles das, so dieselben für gut unnd fruchtbar ansehe, nach
+<lb n="17"/>irem willen unnd gfallen zu rhatschlagen zugeschickt. Die
+<lb n="18"/>daruff einen gmeynen eydtgnossischen tag zu halten für nützlich
+<lb n="19"/>angesehen unnd sollichen uff <date when="1552-10-20">donrstag nach sannt Gallen tag,
+<lb n="20"/>wirt sin der XX tag diß louffenden monats</date>, gan <placeName ref="stadtasg-places-53">Baden</placeName> inn
+<lb n="21"/><placeName ref="stadtasg-places-266">Ergöw</placeName> bestimpt unnd ußgeschriben, also das als dann iedes
+<lb n="22"/>ordt uff ernempten tag zu abent an der herberg erschynen und
+<lb n="23"/>ire rhatsbotschafft alda haben sölle. Söllichen tag
+<lb n="24"/>wir üch hiemitt uff üwer begeren, diewyl sollicher angesehen ist,
+<lb n="25"/>nitt wellen verhalten, üch dest fürer üwer gelegenheit nach
+<lb n="26"/>mit besuch desselbigen wüssen zu erzoigen, damitt gott dem
+<lb n="27"/>allmechtigen trüwlich bevellende. Datum <origDate when="1552-10-11">zynstags den XIten
+<lb n="28"/>octobris anno etc. LII</origDate>.
+<lb n="29"/><orgName ref="stadtasg-actors-503" role="issuer">Burgermeister unnd rhat
+<lb n="30"/>der statt Zürich</orgName>.
+<pb facs="StadtASG_Missive_716_1772.JPG" n="2"/>
+<pb facs="StadtASG_Missive_716_1777.JPG" n="3"/>
+<pb facs="StadtASG_Missive_716_1778.JPG" n="4"/>
+<lb n="31"/>Den frommen fürsichtigen wysen <orgName ref="stadtasg-actors-148" role="recipient">burgermeister und
+<lb n="32"/>rhat der statt zu sannt Gallen</orgName> unnsern besonders
+<lb n="33"/>guten fründen unnd getrüwen lieben eydtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

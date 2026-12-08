@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00734-suppl-03">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 734 Beilage 3</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Kopie. Beilage zur Missive Nr. <ref target="stasg_missiv_00734">734</ref>.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_733_1855/1858</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die Witwe Katharina Wolf, ledig Wahraus, teilt Bürgermeister und Rat zu St. Gallen mit, dass es nicht stimme, dass sie dem Rorschacher Ammann Kaspar Rotmund einen Auftrag zu einer Versteigerung der St. Galler Güter ihres Schwiegersohnes Leonhard Beck von Beckenstein gegeben habe. Sie werde auch zu keinem, vom Stadtgericht St. Gallen auf den 28. Mai angesetzten Gerichtstermin erscheinen. Sie habe vielmehr dem St. Galler Bürger Joachim Reitlinger die Vollmacht gegeben, ihre Interessen vor dem Rat und vor Gericht zu St. Gallen zu vertreten.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+        <term ref="stadtasg-keywords-283">Vollmacht</term>
+<term ref="stadtasg-keywords-13">Schulden</term>
+<term ref="stadtasg-keywords-454">Kopie</term>
+<term ref="stadtasg-keywords-272">Gant</term>
+<term ref="stadtasg-keywords-177">Witwe</term>
+<term ref="stadtasg-keywords-296">Stadtgericht</term>
+<term ref="stadtasg-keywords-154">Ammann</term> 
+<term ref="stadtasg-keywords-147">Kaiser</term>
+<term ref="stadtasg-keywords-347">Majestät</term>
+<term ref="stadtasg-keywords-551">Gut</term>
+<term ref="stadtasg-keywords-148">Schuldforderung</term>
+<term ref="stadtasg-keywords-314">Anwalt</term>
+<term ref="stadtasg-keywords-126">Reichsstadt</term>
+               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1446">Katharina Wolf</persName>           <date>1554-06-23</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148" evidence="external">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-12</date>
+                <note>Ehemals Nr. 733, neu Beilage zu Nr. 734</note>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_733_1855.JPG" n="1"/>
+<p>
+<lb n="1"/>Ich <persName ref="stadtasg-actors-1446">Katharina Warraussin</persName>, weyland <persName ref="stadtasg-actors-1454">Hansen Wolffens
+<lb n="2"/>von Biebelsperg</persName> seligen nachgelassne wittib, burgerin
+<lb n="3"/>zu <placeName ref="stadtasg-places-135">Augspurg</placeName>, bekhenn unnd thuo khundt mennigklichem
+<lb n="4"/>in und mit krafft diss brieffs, demnach dem edlen
+<lb n="5"/>und vesten herrn <persName ref="stadtasg-actors-1449">Leonhartten Beckhen von Beckhenstain</persName>,
+<lb n="6"/>römischer kayserlicher maiestät etc. rath, meinem fraintlichen liebenn
+<lb n="7"/>dochterman, vor gar wienig tagen ain vermainte
+<lb n="8"/>nichtige verkhündung under dem namen <persName ref="stadtasg-actors-1450">Othmar
+<lb n="9"/>Blumens</persName> stattgericht waybels zu <placeName ref="stadtasg-places-38">sant Gallen</placeName> auss
+<lb break="no" n="10"/>gangen zuckhumen, darinen under anderm inhalt
+<lb n="11"/>begriffen, das sich ainer, genant <persName ref="stadtasg-actors-1451">Caspar Rottmundtt</persName>,
+<lb n="12"/>amman zu <placeName ref="stadtasg-places-87">Roschach</placeName>, als volmechtiger gwalthaber <persName ref="stadtasg-actors-1448">Wil
+<lb break="no" n="13"/>halmen Mertzen</persName>, burgers zuo <placeName ref="stadtasg-places-135">Augspurg</placeName>, deßgleichen
+<lb n="14"/>meinselbs und aller anderer glaubiger vermaintlich
+<lb n="15"/>anmasst und understeht, gegen gemelten meines dochter
+<lb break="no" n="16"/>mans dessen <persName ref="stadtasg-actors-1449">von Beckhenstains</persName> giettern gant für
+<lb break="no" n="17"/>zunemen und darumb, ob er <persName ref="stadtasg-actors-1449">von Beckhenstain</persName> etwas
+<lb n="18"/>darein zu reden habe oder vermaine, auff <date when="1554-05-28">montags
+<lb n="19"/>den achtundzwaintzigsten tag diss lauffenten monats
+<lb n="20"/>mayen</date> schierst künfftig zu <placeName ref="stadtasg-places-38">sant Gallen</placeName> vor gericht zu
+<lb break="no" n="21"/>erscheinen. Und dieweil ich dann ernantem <persName ref="stadtasg-actors-1451">Caspar
+<lb n="22"/>Rottmundt</persName> all die tag meines lebens in kainerlay
+<lb n="23"/>sachen ainichen befelch nie gegeben, noch zu geben gedacht,
+<lb n="24"/>wie ich auch dessen für mein person mit nichten ge
+<lb break="no" n="25"/>stendig bin, das er yetzo ainiche macht oder gewaltt
+<lb n="26"/>von mir hab, desshalben mich solche sein anmassung,
+<lb n="27"/>darvon ich doch nicht waiss, noch derwegen anzuhalten
+<lb n="28"/>nit befolhen hab, zum höchsten befrembdt, darumb ich
+<lb n="29"/>dan auch die angeregt vermaint unrechtmessig und
+<lb n="30"/>unformlich verkündung kaines wegs angenomen
+<lb n="31"/>haben will, wie sie mir auch anzunemen nit gebürt.
+<lb n="32"/>Und demnach hab ich mein volkhumen gewalt und
+<lb n="33"/>befelch auff und ubergeben, ubergib den selbigen auch
+<lb n="34"/>hiemit in pester form rechtens zum khrefftigesten,
+<pb facs="StadtASG_Missive_733_1856.JPG" n="2"/>
+<lb n="35"/>als das immer besthehen soll kan oder mag in krafft
+<lb n="36"/>diss brieffs dem ernvesten <persName ref="stadtasg-actors-1453">Joachimen Reittlinger</persName>,
+<lb n="37"/>burger zuo <placeName ref="stadtasg-places-38">sant Gallen</placeName>, in meinem namen
+<lb n="38"/>unnd von meinen wegen daselbst vor rath oder
+<lb n="39"/>gericht zu erscheinen und wie sich gebüren und die
+<lb n="40"/>notturfft erfordern würdt, alles das fürzunemen
+<lb n="41"/>und zu handlen, so zu widersprechung, abstellung
+<lb n="42"/>und widertreibung der obgemelten nichtigen ver
+<lb break="no" n="43"/>khündung und vermainten angemassten gewalts
+<lb n="44"/>in oder ausserhalb rechtens immer dienstlich und von
+<lb n="45"/>nötten ist, allermassen und gestaltt, als ich selbs, wa
+<lb n="46"/>ich personlich gegenwürttig sein thun kündte oder
+<lb n="47"/>mechte, dieweil dan auch in der gemelten, unform
+<lb break="no" n="48"/>lichen verkündung neben mir auch die andern
+<lb n="49"/>glaubiger eingezogen werden und doch wissentlich
+<lb n="50"/>und offenbar, das die selben auff ain zeit etlicher
+<lb n="51"/>iar lang irer schuldforderungen halben, still zu stehn
+<lb n="52"/>auff ansinnen der römischen kayserlichen maiestät etc. güttlich
+<lb n="53"/>bewilligt haben, deßhalben gar nit weder zu glaube
+<lb n="54"/>noch zu vermuthen, das sie dem selben yetzo zuo
+<lb n="55"/>wider ainichen der gleichen gwaltt von sich geben
+<lb n="56"/>solt. Ob aber ie sach were, das unangesehen ober
+<lb break="no" n="57"/>zelter ursachen auch unformlichait und nichtigkait
+<lb n="58"/>der verkündung dannocht daruber ainicherlay
+<lb n="59"/>gestaltt im recht fürgefaren und procediert werden
+<lb n="60"/>solt, solle er dagegen und wider excipiern und
+<lb n="61"/>im fahl, das solches von nötten sein würde, appel
+<lb break="no" n="62"/>lieren und appostoles oder abschid brieff bitten.
+<lb n="63"/>Auch wo er selbs zu handlen nit statt hette, ainen oder
+<lb n="64"/>mer affter anwäldt an sein statt zu substituiern
+<lb n="65"/>und nach zu setzen, den selbigen gwaltt auch, so offt im
+<lb n="66"/>geliebtt, wider umb an sich zu fordern und anzu
+<lb break="no" n="67"/>nemen. Ich gelobe und versprich auch bey meinnen
+<lb n="68"/>wiblichen ehren, trawen unnd glauben, was also ge
+<pb facs="StadtASG_Missive_733_1857.JPG" n="3"/>
+<lb break="no" n="69"/>dachter mein constituierter oder seine substituiertte
+<lb n="70"/>anwäldt samentlich oder sunderlich disem meinem
+<lb n="71"/>befelch gemess handlen, thun oder lassen werden, das
+<lb n="72"/>ich das selbig alles war vest und unverprüchlich
+<lb n="73"/>sie auch alle samentlich und sunderlich diser an
+<lb break="no" n="74"/>waldtschafft und aller beschwerdt rechtens gentzlich
+<lb n="75"/>schadloss halten und entheben will, getrewlich sunder
+<lb n="76"/>gefärde. Dessen zu urkhundt hab ich obernante
+<lb n="77"/><persName ref="stadtasg-actors-1446" role="issuer">Katherina Warraussin</persName> disen gewalt mit aigner hand
+<lb n="78"/>underschriben, darzu den erbarn und vesten hern
+<lb n="79"/><persName ref="stadtasg-actors-1455" role="testis">Georgen Prewen</persName> deß reichsstatt vogt alhie mit flaiß
+<lb n="80"/>erbetten, das er sein aigen sigel von meinen wegen
+<lb n="81"/>(doch ime, seinen erben und sigel on schaden) fürge
+<lb break="no" n="82"/>truckt hatt. Desse seindt gezeugen die erbarn
+<lb n="83"/>und fürnemen.
+<pb facs="StadtASG_Missive_733_1858.JPG" n="4"/>
+<lb n="84"/>Copia dess gwalts.
+</p>
+        </body>
+    </text>
+</TEI>

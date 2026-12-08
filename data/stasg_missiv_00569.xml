@@ -71,7 +71,7 @@
         <body>
             <pb facs="StadtASG_Missive_569_1169.JPG" n="1"/>
 <p>
-<lb n="1"/>Laus deo zuo <origPlace ref="stadtasg-actors-196">Lyon</origPlace> uff <origDate when="1532-09-20">20 settembris 1532 iar</origDate>.
+<lb n="1"/>Laus deo zuo <origPlace ref="stadtasg-places-196">Lyon</origPlace> uff <origDate when="1532-09-20">20 settembris 1532 iar</origDate>.
 <lb n="2"/>Fromen erssamen fursichtigen wyssen genedigen lieben herrenn euwer erssamer
 <lb n="3"/>wisshatt sieg mein underttenigen gehorsamne pfflicht und wylligen dinst ze
 <lb break="no" n="4"/>bevor. Gnedigen herren, mir zwyfflett gantz nitt, euwer wysshatt stand in guottem
@@ -82,7 +82,7 @@
 <lb n="9"/>genomen und aber for noch her mit andren nit gebrucht ist worden an und
 <lb n="10"/>fur an kristeliche gemand ewer wisshatt statt <placeName ref="stadtasg-places-38">sant Gallen</placeName> oder an dye da an kristenlich
 <lb n="11"/>gemand unwessend. Das ist wye ich acht und nit unbilich fur euwer ersame
-<lb n="12"/>wysshatt an <orgName ref="stadtasg-actors-148">burgen master, klan und gross rett</orgName> man ich gehassen geapelirt
+<lb n="12"/>wysshatt an <orgName ref="stadtasg-actors-148" role="recipient">burgenmaster, klan und gross rett</orgName> man ich gehassen geapelirt
 <lb n="13"/>ze haben, och dar mit klag, antwort, red, wyder red by und ander
 <lb n="14"/>urttallen und allen acten, wye dye in disser handlung geübt und geben
 <lb n="15"/>worden send, sy dinet zuo der handlung oder nit, brieff und sigel begert.

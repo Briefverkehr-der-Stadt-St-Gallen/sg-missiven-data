@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00760">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 760</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Abschrift. Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00754">754</ref>, <ref target="stasg_missiv_00755">755</ref>, <ref target="stasg_missiv_00759">759</ref>, <ref target="stasg_missiv_00764">764</ref> sowie <ref target="stasg_missiv_00765">765</ref> und <ref target="stasg_missiv_00769">769</ref> mit Beilagen.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_760_1983/1986</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Georg Friedrich I., Markgraf zu Brandenburg-Ansbach, antwortet auf den Brief der Gesandten der 13 Orte vom 6. Februar 1557 (Nr. 759), die im Namen der überfallenen St. Galler Kaufleute um Entschädigung bitten. Der Markgraf versichert nochmals, alles zu unternehmen, um die Räuber zu fassen, lehnt aber die Forderung nach Entschädigung ab.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+      <term ref="stadtasg-keywords-180">Kaufmann</term>
+<term ref="stadtasg-keywords-75">Angriff</term>
+<term ref="stadtasg-keywords-668">Überfall</term>
+<term ref="stadtasg-keywords-236">Raub</term>
+<term ref="stadtasg-keywords-68">Entschädigung</term>
+<term ref="stadtasg-keywords-409">Markgraf</term>
+<term ref="stadtasg-keywords-2">Geleit</term>
+<term ref="stadtasg-keywords-348">Kurfürst</term>
+<term ref="stadtasg-keywords-275">Fürst</term>
+<term ref="stadtasg-keywords-217">Antwort</term>
+ </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-630">Georg Friedrich I. von Brandenburg-Ansbach</persName><placeName ref="stadtasg-places-512">Ansbach</placeName>                    <date>1557-03-10</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-1255">13 Orte der Eidgenossenschaft</orgName>               </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_760_1983.JPG" n="1"/>
+<p>
+<lb n="1"/>Von gottes gnaden <persName ref="stadtasg-actors-630" role="issuer">Georg Friderich
+<lb n="2"/>marggraf zu Brandenburg</persName> etc.
+<lb n="3"/>Unsern günstigen gruss zuvor ernvesten und erbarn
+<lb n="4"/>besonder lieben. Wir haben gnedig angehöret,
+<lb n="5"/>was uns des angriefs und nahm halben, so verschienen
+<lb n="6"/><date when="1556-08">LXIden ihars im monat augusto</date> eurn aidtgnossen
+<lb n="7"/>zu <placeName ref="stadtasg-places-38">sant Gallen</placeName> verwandten kaufleuthen ungeverlich
+<lb n="8"/>eine meyll von unser stadt <placeName ref="stadtasg-places-513">Guntzenhausen</placeName> gleich
+<lb break="no" n="9"/>wohl in unser hohen obrigkeit von ettlichen reuttern
+<lb n="10"/>begegnet, samptt weittleufigem beschwerlichem aus
+<lb break="no" n="11"/>führen der plackereyen halben und angehefftter
+<lb n="12"/>ewer lütth underthenig geschrieben worden. Und
+<lb n="13"/>wir geben euch gnediger meynung zuerkennen,
+<lb n="14"/>das wir uns der anttwortt, so wir den vesten und
+<lb n="15"/>ersamen unsern lieben besondern <orgName ref="stadtasg-actors-629">stadthaltter und
+<lb n="16"/>rethen der stadt zu sanct Gallen</orgName> uff ihr derhalben
+<lb n="17"/>bey uns gescheen underthenig anlangen gegeben,
+<lb n="18"/>wess wir uns auch darinnen erbothen haben gnedig
+<lb n="19"/>wohl zuerinnern. Und nach deme wir ob solchen
+<lb n="20"/>hohstrefflichen unthatten der plackerey und rawberey,
+<lb n="21"/>alls ihr uns in warhaitt gentzlich glauben mueget,
+<lb n="22"/>höhstes misfallen und beschwerd tragen und damitt
+<lb n="23"/>demselben ubel gewerdt und gesteurtt werden muege
+<lb n="24"/>mitt vielfelttigen streiffen und anderer bestellung
+<lb n="25"/>in muegliche wege in unserem fürstenthumb landt,
+<pb facs="StadtASG_Missive_760_1984.JPG" n="2"/>
+<lb n="26"/>obrigkeitt und gebiet, alls wir uns gleichwohl von landts
+<lb break="no" n="27"/>fürstlicher oberkaitt wegen zu handthaben unserer
+<lb n="28"/>regal schuldig erkennen an uns nichts erwinden lassen,
+<lb n="29"/>so kann doch der ursachen halben, das wir nicht wie ettliche
+<lb n="30"/>churfürsten und fürsten im <orgName ref="stadtasg-actors-559">Heiligen Römischen Reich</orgName> auch euhre
+<lb n="31"/>herrnn und obern ein verschlossen landt haben,
+<lb n="32"/>aller unrath und unfall der durchwanderten frembden
+<lb n="33"/>auch inheimischer personen nicht aller dieng fürkommen
+<lb n="34"/>noch abgewendet werden, sonderlich dieweyll unsere
+<lb n="35"/>fürstenthumb und land mitt seher viel herrschafftten
+<lb n="36"/>allenthalben uffm lande vermenget, so wagen sich
+<lb n="37"/>auch alhie zu landt vill reutterey zu, und dogleich
+<lb n="38"/>dadurch in unser hohen obrigkait angrif gescheen können
+<lb n="39"/>solche rauber ganz baldt anderer benachbartten und
+<lb n="40"/>anrainenden herrschafften obrigkeitt erreichen und
+<lb n="41"/>dergstallt desto leichtter sampt der geraubten hab, ehe
+<lb n="42"/>man solche unthatten recht erfaren kan, unerobertt
+<lb n="43"/>davon und fürtter in iher gewarsam kommen,
+<lb n="44"/>welchs nuhn alls gleichwohl leichtlich zuerachtten durch
+<lb n="45"/>die churfürsten und fürsten im <orgName ref="stadtasg-actors-559">Heyligen Reich</orgName> auch
+<lb n="46"/>andere, so verschlossene fürstenthumb und landt haben,
+<lb n="47"/>viel besser kann verkommen werden.
+<lb n="48"/>Soviel aber gemeltte kaufleutt von <placeName ref="stadtasg-places-38">sanct Gallen</placeName>
+<lb n="49"/>belangt, haben wir unserem gegen den vehsten
+<pb facs="StadtASG_Missive_760_1985.JPG" n="3"/>
+<lb n="50"/>und ersamen unseren lieben besondern statthaltter
+<lb n="51"/>und räthen doselbsten gethonem gnedigen erbieten noch
+<lb n="52"/>seitthere mitt allem vleys nachforschen lassen,
+<lb n="53"/>aber doch wer dieselben räuber gwest, nicht erfaren
+<lb n="54"/>können, darinnen wir auch noch fernner an
+<lb n="55"/>gueter bestellung, ob die möchtten erfahren und zu
+<lb n="56"/>widerkerung der geraubten haab und auch zu verschuldter
+<lb n="57"/>straff angehaltten werden bey uns nicht mangel
+<lb n="58"/>sein soll. Und wofernn gemeltte kaufleuth, wer
+<lb n="59"/>die reutter, so ihnen das ihre raublich abgerungen
+<lb n="60"/>und enttwendet, gewest sein, anzaigen können,
+<lb n="61"/>seind wir gnedig gnaigt und erbüttig, uns dermassen
+<lb n="62"/>gegen den thettern zuerzaigen, das unsers höhstes
+<lb n="63"/>ungnedigs missfallen im werck gespürtt soll werden.
+<lb n="64"/>Wir können auch in bericht nicht befinden, das ehgemelte
+<lb n="65"/>kaufleuth dazumal, alls sie beraubt worden, in habendem
+<lb n="66"/>unserm glaitt gezogen weeren, derhalben wir
+<lb n="67"/>denselben kaufleuten ihren erlittenen schaden von
+<lb n="68"/>euch begerter massen von dem unserm zuersetzen
+<lb n="69"/>nicht schuldig und uns solchs von euch unfueglich an
+<lb break="no" n="70"/>gemuthet wirden. Solchs weltten wir auch zu fern
+<lb break="no" n="71"/>nerm bericht der sachen auch unserer erheischnden
+<lb n="72"/>notturft nach zu unser entschuldigung in antwort
+<lb n="73"/>gnediger meynung nicht unangezaigt lassen. Und seind
+<lb n="74"/>auch sonsten gnedigen und günstigen willen zuerzaigen
+<lb n="75"/>wohl gnaigt. Datum <origPlace ref="stadtasg-places-512">Onolzbach</origPlace>, den <origDate when="1557-03-10">Xden martii anno etc. LVII</origDate>.
+<pb facs="StadtASG_Missive_760_1986.JPG" n="4"/>
+<lb n="76"/>Den ehrnvesten und erbarn unsern besonder lieben
+<lb n="77"/>der stette und lande der <orgName ref="stadtasg-actors-1255" role="recipient">dreyzehen ortte gemainer
+<lb n="78"/>Aidgnoschafft</orgName> in <placeName ref="stadtasg-places-287">Schweiz</placeName> zu <placeName ref="stadtasg-places-53">Baden</placeName> im <placeName ref="stadtasg-places-266">Ergaw</placeName> ver
+<lb break="no" n="79"/>sambleten rethen und sandtpotten.
+</p>
+        </body>
+    </text>
+</TEI>

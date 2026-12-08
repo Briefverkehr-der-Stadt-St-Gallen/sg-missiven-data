@@ -18,15 +18,11 @@
         </availability>
       </publicationStmt>
       <sourceDesc>
-        <p>Datenbankexport vom 2026-05-19 15:42:38 aus </p>
+        <p>Datenbankexport vom 2026-12-08 09:57:32 aus </p>
       </sourceDesc>
     </fileDesc>
     <profileDesc/>
     <encodingDesc>
-      <editorialDecl>
-        <p>Note on references: <ref> elements within this register use <code>@target</code> attributes pointing to URL paths (e.g. <code>/actors/891</code>, <code>/places/8</code>, <code>/keywords/23</code>) rather than the actual <code>xml:id</code> values, which follow the convention <code>stadtasg-[type]-[ID]</code> (e.g. <code>stadtasg-actors-891</code>, <code>stadtasg-places-8</code>). To resolve a pointer outside the project context, combine the numeric part of the <code>@target</code> with the matching prefix.</p>
-        <p>Example: <code>&lt;ref target="/places/289"&gt;Schloss Zeil&lt;/ref&gt;</code> refers to the entry with <code>xml:id="stadtasg-places-289"</code>.</p>
-      </editorialDecl>
       <classDecl>
         <taxonomy xml:id="placeTypes">
           <desc>Geonames Feature Class</desc>
@@ -70,7 +66,7 @@
       </classDecl>
     </encodingDesc>
     <revisionDesc>
-      <change when="2026-05-19T15:42:38+02:00">teiHeader was automatically produced from the database 2026-05-19T15:42:38+02:00</change>
+      <change when="2026-12-08T09:57:32+01:00">teiHeader was automatically produced from the database 2026-12-08T09:57:32+01:00</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -135,6 +131,21 @@
           </bibl>
           <bibl>
             <ptr type="geonames" target="https://www.geonames.org/3044083"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q329768"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb12182165m"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/124199402"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n83238322"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/134911731"/>
           </bibl>
         </listBibl>
         <note type="description" xml:lang="de">
@@ -1148,6 +1159,7 @@
         <placeName type="alternative" xml:lang="de">Santgallenn</placeName>
         <placeName type="alternative" xml:lang="de">Gallen</placeName>
         <placeName type="alternative" xml:lang="de">statt</placeName>
+        <placeName type="alternative" xml:lang="de">sanct Gallen</placeName>
         <location>
           <geo>47.42391 9.37477</geo>
           <country xml:lang="de">Schweiz</country>
@@ -2123,6 +2135,7 @@
         <placeName type="full" xml:lang="de">Riederen (SG)</placeName>
         <placeName type="sort" xml:lang="de">riederen</placeName>
         <location>
+          <geo>47.46015 9.43282</geo>
           <country xml:lang="de">Schweiz</country>
           <country xml:lang="en">Switzerland</country>
         </location>
@@ -2133,6 +2146,9 @@
           </bibl>
           <bibl>
             <ptr type="ortsnamen" target="https://search.ortsnamen.ch/de/record/4018017"/>
+          </bibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/7670368"/>
           </bibl>
         </listBibl>
         <note type="description" xml:lang="de">
@@ -2834,6 +2850,8 @@
         <placeName type="main" xml:lang="de">Fußach</placeName>
         <placeName type="full" xml:lang="de">Fußach (8)</placeName>
         <placeName type="sort" xml:lang="de">fußach</placeName>
+        <placeName type="alternative" xml:lang="de">Fussach</placeName>
+        <placeName type="alternative" xml:lang="de">Fuessach</placeName>
         <location>
           <geo>47.47933 9.66278</geo>
           <country xml:lang="de">Österreich</country>
@@ -2848,7 +2866,22 @@
             <ptr type="gnd" target="https://d-nb.info/gnd/4527868-4"/>
           </bibl>
           <bibl>
-            <ptr type="geonames" target="https://www.geonames.org/2779082"/>
+            <ptr type="geonames" target="https://www.geonames.org/7873732"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q701030"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/no2005115588"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/158636447"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Fußach"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Fußach"/>
           </bibl>
         </listBibl>
         <note type="description" xml:lang="de">
@@ -5324,7 +5357,7 @@
       </place>
       <place type="P" xml:id="stadtasg-places-213">
         <placeName type="main" xml:lang="de">Hohenems</placeName>
-        <placeName type="full" xml:lang="de">Hohenems / Dornbirn (Vorarlberg)</placeName>
+        <placeName type="full" xml:lang="de">Hohenems / Dornbirn (8)</placeName>
         <placeName type="sort" xml:lang="de">hohenems</placeName>
         <placeName type="alternative" xml:lang="de">Emptz</placeName>
         <location>
@@ -5791,25 +5824,6 @@
           </bibl>
           <bibl>
             <ptr type="viaf" target="https://viaf.org/viaf/241221161/"/>
-          </bibl>
-        </listBibl>
-      </place>
-      <place type="S" xml:id="stadtasg-places-230">
-        <placeName type="main" xml:lang="de">Holenstein Burg</placeName>
-        <placeName type="full" xml:lang="de">Holenstein Burg (BW)</placeName>
-        <placeName type="sort" xml:lang="de">holenstein burg</placeName>
-        <location>
-          <geo>49.0199 9.94563</geo>
-          <country xml:lang="de">Deutschland</country>
-          <country xml:lang="en">Germany</country>
-        </location>
-        <idno type="stadtasg-places-id">230</idno>
-        <listBibl>
-          <bibl>
-            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q1015795"/>
-          </bibl>
-          <bibl>
-            <ptr type="geonames" target="https://www.geonames.org/2900727"/>
           </bibl>
         </listBibl>
       </place>
@@ -7575,6 +7589,7 @@
         <placeName type="main" xml:lang="de">Elgg</placeName>
         <placeName type="full" xml:lang="de">Elgg (ZH)</placeName>
         <placeName type="sort" xml:lang="de">elgg</placeName>
+        <placeName type="alternative" xml:lang="de">Ellgow</placeName>
         <location>
           <geo>47.49715 8.86523</geo>
           <country xml:lang="de">Schweiz</country>
@@ -7605,6 +7620,9 @@
           </bibl>
           <bibl>
             <ptr type="ortsnamen" target="https://search.ortsnamen.ch/de/record/7015668"/>
+          </bibl>
+          <bibl>
+            <ptr type="ssrq" target="https://loci.ssrq-sds-fds.ch/views/view-place.xq?id=loc001005"/>
           </bibl>
         </listBibl>
       </place>
@@ -13629,6 +13647,1739 @@
           </bibl>
           <bibl>
             <ptr type="viaf" target="https://viaf.org/viaf/158208597"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="S" xml:id="stadtasg-places-479">
+        <placeName type="main" xml:lang="de">Luzern Spital Senti</placeName>
+        <placeName type="full" xml:lang="de">Luzern Spital Senti / Luzern (LU)</placeName>
+        <placeName type="sort" xml:lang="de">luzern spital senti</placeName>
+        <placeName type="alternative" xml:lang="de">Sennti</placeName>
+        <location>
+          <settlement xml:lang="de">Luzern</settlement>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">479</idno>
+        <note type="description" xml:lang="de">
+          <p>Armen- und Siechenhaus</p>
+        </note>
+      </place>
+      <place type="S" xml:id="stadtasg-places-480">
+        <placeName type="main" xml:lang="de">Hirschthal Kloster</placeName>
+        <placeName type="full" xml:lang="de">Hirschthal Kloster / Kennelbach (8)</placeName>
+        <placeName type="sort" xml:lang="de">hirschthal kloster</placeName>
+        <location>
+          <settlement xml:lang="de">Kennelbach</settlement>
+          <country xml:lang="de">Österreich</country>
+          <country xml:lang="en">Austria</country>
+        </location>
+        <idno type="stadtasg-places-id">480</idno>
+        <note type="description" xml:lang="de">
+          <p>ehemaliges Dominikanerinnen-Kloster in der Herrschaft Bregenz</p>
+        </note>
+      </place>
+      <place type="P" xml:id="stadtasg-places-481">
+        <placeName type="main" xml:lang="de">Laon</placeName>
+        <placeName type="full" xml:lang="de">Laon (HDF)</placeName>
+        <placeName type="sort" xml:lang="de">laon</placeName>
+        <location>
+          <geo>49.5631 3.62714</geo>
+          <country xml:lang="de">Frankreich</country>
+          <country xml:lang="en">France</country>
+        </location>
+        <idno type="stadtasg-places-id">481</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/3007477"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q167141"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4111215-5"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb11932227j"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/026622491"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Laon-France"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n82000551"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/151286310"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Laon"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Laon"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-482">
+        <placeName type="main" xml:lang="de">Chauny</placeName>
+        <placeName type="full" xml:lang="de">Chauny (HDF)</placeName>
+        <placeName type="sort" xml:lang="de">chauny</placeName>
+        <placeName type="alternative" xml:lang="de">Canry</placeName>
+        <location>
+          <geo>49.61514 3.21857</geo>
+          <country xml:lang="de">Frankreich</country>
+          <country xml:lang="en">France</country>
+        </location>
+        <idno type="stadtasg-places-id">482</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/3025860"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q269833"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4342830-7"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb12001331s"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n86042562"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/130266952"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Chauny"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Chauny"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-483">
+        <placeName type="main" xml:lang="de">Prettingen</placeName>
+        <placeName type="full" xml:lang="de">Prettingen</placeName>
+        <placeName type="sort" xml:lang="de">prettingen</placeName>
+        <placeName type="alternative" xml:lang="de">Pretten</placeName>
+        <location>
+          <geo>49.7175 6.12028</geo>
+          <country xml:lang="de">Luxemburg</country>
+          <country xml:lang="en">Luxembourg</country>
+        </location>
+        <idno type="stadtasg-places-id">483</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2960170"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q3402763"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-484">
+        <placeName type="main" xml:lang="de">Rastatt</placeName>
+        <placeName type="full" xml:lang="de">Rastatt (BW)</placeName>
+        <placeName type="sort" xml:lang="de">rastatt</placeName>
+        <placeName type="alternative" xml:lang="de">Rattstatt</placeName>
+        <location>
+          <geo>48.85851 8.20965</geo>
+          <country xml:lang="de">Deutschland</country>
+          <country xml:lang="en">Germany</country>
+        </location>
+        <idno type="stadtasg-places-id">484</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/6558045"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q6874"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4048445-2"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n82071566"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/160862945"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="A" xml:id="stadtasg-places-485">
+        <placeName type="main" xml:lang="de">Lothringen</placeName>
+        <placeName type="full" xml:lang="de">Lothringen (GES)</placeName>
+        <placeName type="sort" xml:lang="de">lothringen</placeName>
+        <placeName type="alternative" xml:lang="de">Lottringen</placeName>
+        <placeName type="alternative" xml:lang="de">Lorraine</placeName>
+        <location>
+          <geo>48.76667 6.13333</geo>
+          <country xml:lang="de">Frankreich</country>
+          <country xml:lang="en">France</country>
+        </location>
+        <idno type="stadtasg-places-id">485</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2997551"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q1137"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4036377-6"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/006631"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb119342914"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/027262685"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Lorraine-region-France"/>
+          </bibl>
+          <bibl>
+            <ptr type="catholic-encyclopedia" target="https://www.newadvent.org/cathen/09362a.htm"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n81124886"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/144260070"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Lothringen"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-486">
+        <placeName type="main" xml:lang="de">Magdeburg</placeName>
+        <placeName type="full" xml:lang="de">Magdeburg</placeName>
+        <placeName type="sort" xml:lang="de">magdeburg</placeName>
+        <location>
+          <geo>52.13129 11.63189</geo>
+          <country xml:lang="de">Deutschland</country>
+          <country xml:lang="en">Germany</country>
+        </location>
+        <idno type="stadtasg-places-id">486</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2874544"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q1733"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4036934-1"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/076029999"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Magdeburg-Germany"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n81112184"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/246047712"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Magdeburg"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Magdeburg"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-487">
+        <placeName type="main" xml:lang="de">Landau</placeName>
+        <placeName type="full" xml:lang="de">Landau (RP)</placeName>
+        <placeName type="sort" xml:lang="de">landau</placeName>
+        <placeName type="alternative" xml:lang="de">Landow</placeName>
+        <placeName type="alternative" xml:lang="de">Landau in der Pfalz</placeName>
+        <location>
+          <geo>49.19844 8.11692</geo>
+          <country xml:lang="de">Deutschland</country>
+          <country xml:lang="en">Germany</country>
+        </location>
+        <idno type="stadtasg-places-id">487</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4034222-0"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q7052"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb12260617d"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Landau-Germany"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n80064941"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/154766749"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Landau_in_der_Pfalz"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Landau"/>
+          </bibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2881646"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-488">
+        <placeName type="main" xml:lang="de">Diedenhofen</placeName>
+        <placeName type="full" xml:lang="de">Diedenhofen (GES)</placeName>
+        <placeName type="sort" xml:lang="de">diedenhofen</placeName>
+        <placeName type="alternative" xml:lang="de">Thionville</placeName>
+        <location>
+          <geo>49.35994 6.16044</geo>
+          <country xml:lang="de">Frankreich</country>
+          <country xml:lang="en">France</country>
+        </location>
+        <idno type="stadtasg-places-id">488</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2972811"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q22640"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4221510-9"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb15266174q"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/027355101"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Thionville"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n94022793"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/156595861"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-489">
+        <placeName type="main" xml:lang="de">Tübingen</placeName>
+        <placeName type="full" xml:lang="de">Tübingen (BW)</placeName>
+        <placeName type="sort" xml:lang="de">tuebingen</placeName>
+        <location>
+          <geo>48.52266 9.05222</geo>
+          <country xml:lang="de">Deutschland</country>
+          <country xml:lang="en">Germany</country>
+        </location>
+        <idno type="stadtasg-places-id">489</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/6559169"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q3806"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4061147-4"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/006607"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb11940575z"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/027343189"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Tubingen-Germany"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n79065962"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/312794388"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Tübingen"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-490">
+        <placeName type="main" xml:lang="de">Cortemilia</placeName>
+        <placeName type="full" xml:lang="de">Cortemilia (21)</placeName>
+        <placeName type="sort" xml:lang="de">cortemilia</placeName>
+        <placeName type="alternative" xml:lang="de">Cortomilla</placeName>
+        <location>
+          <geo>44.58044 8.19367</geo>
+          <country xml:lang="de">Italien</country>
+          <country xml:lang="en">Italy</country>
+        </location>
+        <idno type="stadtasg-places-id">490</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/6538150"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q19963"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/246303349"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Cortemilia"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Cortemilia"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4755108-2"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-491">
+        <placeName type="main" xml:lang="de">Ceva</placeName>
+        <placeName type="full" xml:lang="de">Ceva (21)</placeName>
+        <placeName type="sort" xml:lang="de">ceva</placeName>
+        <placeName type="alternative" xml:lang="de">Seewa</placeName>
+        <location>
+          <geo>44.38505 8.02769</geo>
+          <country xml:lang="de">Italien</country>
+          <country xml:lang="en">Italy</country>
+        </location>
+        <idno type="stadtasg-places-id">491</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/6538149"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q19944"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Ceva"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/238790734"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Ceva"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4748299-0"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-492">
+        <placeName type="main" xml:lang="de">Mondovi</placeName>
+        <placeName type="full" xml:lang="de">Mondovi (21)</placeName>
+        <placeName type="sort" xml:lang="de">mondovi</placeName>
+        <placeName type="alternative" xml:lang="de">Montenick</placeName>
+        <location>
+          <geo>44.39603 7.81764</geo>
+          <country xml:lang="de">Italien</country>
+          <country xml:lang="en">Italy</country>
+        </location>
+        <idno type="stadtasg-places-id">492</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/6540143"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q442444"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4272454-5"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb12082060f"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/029130778"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Mondovi-Italy"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n90624853"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/143195830"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Mondovi"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="H" xml:id="stadtasg-places-493">
+        <placeName type="main" xml:lang="de">Tanaro</placeName>
+        <placeName type="full" xml:lang="de">Tanaro (21)</placeName>
+        <placeName type="sort" xml:lang="de">tanaro</placeName>
+        <placeName type="alternative" xml:lang="de">Danner</placeName>
+        <location>
+          <geo>45.01667 8.78333</geo>
+          <country xml:lang="de">Italien</country>
+          <country xml:lang="en">Italy</country>
+        </location>
+        <idno type="stadtasg-places-id">493</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/3165941"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q851323"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4404384-3"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/246266340"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Tanaro"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Tanaro"/>
+          </bibl>
+        </listBibl>
+        <note type="description" xml:lang="de">
+          <p>Nebenfluss des Po</p>
+        </note>
+      </place>
+      <place type="P" xml:id="stadtasg-places-494">
+        <placeName type="main" xml:lang="de">Serravalle Langhe</placeName>
+        <placeName type="full" xml:lang="de">Serravalle Langhe (21)</placeName>
+        <placeName type="sort" xml:lang="de">serravalle langhe</placeName>
+        <placeName type="alternative" xml:lang="de">Serewal</placeName>
+        <location>
+          <geo>44.55995 8.05944</geo>
+          <country xml:lang="de">Italien</country>
+          <country xml:lang="en">Italy</country>
+        </location>
+        <idno type="stadtasg-places-id">494</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/6540949"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q20496"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Serravalle_Langhe"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Serravalle%20Langhe"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-495">
+        <placeName type="main" xml:lang="de">Nice</placeName>
+        <placeName type="full" xml:lang="de">Nice (PAC)</placeName>
+        <placeName type="sort" xml:lang="de">nice</placeName>
+        <placeName type="alternative" xml:lang="de">Nizza</placeName>
+        <location>
+          <geo>43.70313 7.26608</geo>
+          <country xml:lang="de">Frankreich</country>
+          <country xml:lang="en">France</country>
+        </location>
+        <idno type="stadtasg-places-id">495</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2990440"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q33959"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4075416-9"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb11865098p"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/026395673"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Nice"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n79065307"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/128617334"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Nizza"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-496">
+        <placeName type="main" xml:lang="de">Marseille</placeName>
+        <placeName type="full" xml:lang="de">Marseille (PAC)</placeName>
+        <placeName type="sort" xml:lang="de">marseille</placeName>
+        <placeName type="alternative" xml:lang="de">Marsilia</placeName>
+        <location>
+          <geo>43.29695 5.38107</geo>
+          <country xml:lang="de">Frankreich</country>
+          <country xml:lang="en">France</country>
+        </location>
+        <idno type="stadtasg-places-id">496</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2995469"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q23482"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4037694-1"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/006597"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb11864855c"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/026392356"/>
+          </bibl>
+          <bibl>
+            <ptr type="kalliope-verbund" target="https://kalliope-verbund.info/gnd/4037694-1"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n79108882"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/157970874"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Marseille"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-497">
+        <placeName type="main" xml:lang="de">Savona</placeName>
+        <placeName type="full" xml:lang="de">Savona (42)</placeName>
+        <placeName type="sort" xml:lang="de">savona</placeName>
+        <location>
+          <geo>44.30905 8.47715</geo>
+          <country xml:lang="de">Italien</country>
+          <country xml:lang="en">Italy</country>
+        </location>
+        <idno type="stadtasg-places-id">497</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/6542009"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q13320"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4118459-2"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Savona"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb11946314n"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/027417328"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Savona-Italy"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n79100750"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/257880936"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Savona"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-498">
+        <placeName type="main" xml:lang="de">Santo Stefano Belbo</placeName>
+        <placeName type="full" xml:lang="de">Santo Stefano Belbo (21)</placeName>
+        <placeName type="sort" xml:lang="de">santo stefano belbo</placeName>
+        <placeName type="alternative" xml:lang="de">st. Steffan</placeName>
+        <location>
+          <geo>44.71023 8.23269</geo>
+          <country xml:lang="de">Italien</country>
+          <country xml:lang="en">Italy</country>
+        </location>
+        <idno type="stadtasg-places-id">498</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/6540948"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q20486"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n97033915"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/233814474"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Santo_Stefano_Belbo"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Santo%20Stefano%20Belbo"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4287215-7"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="A" xml:id="stadtasg-places-499">
+        <placeName type="main" xml:lang="de">Wallis</placeName>
+        <placeName type="full" xml:lang="de">Wallis (VS)</placeName>
+        <placeName type="sort" xml:lang="de">wallis</placeName>
+        <location>
+          <geo>46.22925 7.45972</geo>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">499</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2658205"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q834"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4064466-2"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/007396"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb11937449m"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/031843530"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Valais"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n80104828"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/123749010"/>
+          </bibl>
+        </listBibl>
+        <note type="description" xml:lang="de">
+          <p>Kanton Wallis</p>
+        </note>
+      </place>
+      <place type="P" xml:id="stadtasg-places-500">
+        <placeName type="main" xml:lang="de">Turin</placeName>
+        <placeName type="full" xml:lang="de">Turin (21)</placeName>
+        <placeName type="sort" xml:lang="de">turin</placeName>
+        <placeName type="alternative" xml:lang="de">Torino</placeName>
+        <location>
+          <geo>45.07049 7.68682</geo>
+          <country xml:lang="de">Italien</country>
+          <country xml:lang="en">Italy</country>
+        </location>
+        <idno type="stadtasg-places-id">500</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/3165525"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q495"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4061245-4"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb11865663p"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/168026481"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Turin-Italy"/>
+          </bibl>
+          <bibl>
+            <ptr type="catholic-encyclopedia" target="https://www.newadvent.org/cathen/15092d.htm"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n79054009"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/35144782953960297898"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Turin"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Turin"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-501">
+        <placeName type="main" xml:lang="de">Bohlingen</placeName>
+        <placeName type="full" xml:lang="de">Bohlingen (BW)</placeName>
+        <placeName type="sort" xml:lang="de">bohlingen</placeName>
+        <location>
+          <geo>47.72015 8.89524</geo>
+          <country xml:lang="de">Deutschland</country>
+          <country xml:lang="en">Germany</country>
+        </location>
+        <idno type="stadtasg-places-id">501</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q890819"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4340592-7"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/234754443"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Bohlingen"/>
+          </bibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2946963"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-502">
+        <placeName type="main" xml:lang="de">Thörigen</placeName>
+        <placeName type="full" xml:lang="de">Thörigen (BE)</placeName>
+        <placeName type="sort" xml:lang="de">thoerigen</placeName>
+        <location>
+          <geo>47.17306 7.72888</geo>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">502</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/6691388"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q70277"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4533120-0"/>
+          </bibl>
+          <bibl>
+            <ptr type="ortsnamen" target="https://search.ortsnamen.ch/de/record/802000989"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/000575"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/239191754"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Thörigen"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-503">
+        <placeName type="main" xml:lang="de">Payerne</placeName>
+        <placeName type="full" xml:lang="de">Payerne (VD)</placeName>
+        <placeName type="sort" xml:lang="de">payerne</placeName>
+        <placeName type="alternative" xml:lang="de">Peterlingen</placeName>
+        <location>
+          <geo>46.82192 6.93817</geo>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">503</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2659243"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q69525"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4102930-6"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/002584"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Payerne"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb11968991n"/>
+          </bibl>
+          <bibl>
+            <ptr type="kalliope-verbund" target="https://kalliope-verbund.info/gnd/4102930-6"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n86082986"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/123238345"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-504">
+        <placeName type="main" xml:lang="de">Muri bei Bern</placeName>
+        <placeName type="full" xml:lang="de">Muri bei Bern (BE)</placeName>
+        <placeName type="sort" xml:lang="de">muri bei bern</placeName>
+        <location>
+          <geo>46.93238 7.5001</geo>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">504</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/7286601"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q69765"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4101790-0"/>
+          </bibl>
+          <bibl>
+            <ptr type="ortsnamen" target="https://search.ortsnamen.ch/de/record/802000356"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/000214"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/240363475"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Muri_bei_Bern"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Muri%20bei%20Bern"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-505">
+        <placeName type="main" xml:lang="de">Moudon</placeName>
+        <placeName type="full" xml:lang="de">Moudon (VD)</placeName>
+        <placeName type="sort" xml:lang="de">moudon</placeName>
+        <placeName type="alternative" xml:lang="de">Milden</placeName>
+        <location>
+          <geo>46.66758 6.79781</geo>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">505</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/7286565"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q70202"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4115248-7"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/002478"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/242130488"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Moudon"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Moudon"/>
+          </bibl>
+          <bibl>
+            <ptr type="ortsnamen" target="https://search.ortsnamen.ch/de/record/802005678"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-506">
+        <placeName type="main" xml:lang="de">Ensisheim</placeName>
+        <placeName type="full" xml:lang="de">Ensisheim (GES)</placeName>
+        <placeName type="sort" xml:lang="de">ensisheim</placeName>
+        <placeName type="alternative" xml:lang="de">Ensissheym</placeName>
+        <location>
+          <geo>47.86584 7.35052</geo>
+          <country xml:lang="de">Frankreich</country>
+          <country xml:lang="en">France</country>
+        </location>
+        <idno type="stadtasg-places-id">506</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/3020152"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q455645"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4014832-4"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb15271784p"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n81048088"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/151278368"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Ensisheim"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Ensisheim"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-508">
+        <placeName type="main" xml:lang="de">Straubenzell</placeName>
+        <placeName type="full" xml:lang="de">Straubenzell (SG)</placeName>
+        <placeName type="sort" xml:lang="de">straubenzell</placeName>
+        <placeName type="alternative" xml:lang="de">Strubenzel</placeName>
+        <location>
+          <geo>47.4106 9.332</geo>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">508</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Straubenzell"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q2353984"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4292689-0"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/003344"/>
+          </bibl>
+          <bibl>
+            <ptr type="ortsnamen" target="https://search.ortsnamen.ch/de/record/4048953"/>
+          </bibl>
+        </listBibl>
+        <note type="description" xml:lang="de">
+          <p>historische Gemeinde</p>
+        </note>
+      </place>
+      <place type="P" xml:id="stadtasg-places-509">
+        <placeName type="main" xml:lang="de">Kobel</placeName>
+        <placeName type="full" xml:lang="de">Kobel / Berneck (SG)</placeName>
+        <placeName type="sort" xml:lang="de">kobel</placeName>
+        <location>
+          <geo>47.43357 9.62532</geo>
+          <settlement xml:lang="de">Berneck</settlement>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">509</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/11765377"/>
+          </bibl>
+        </listBibl>
+        <note type="description" xml:lang="de">
+          <p>Weiler</p>
+        </note>
+      </place>
+      <place type="H" xml:id="stadtasg-places-510">
+        <placeName type="main" xml:lang="de">Leiblach</placeName>
+        <placeName type="full" xml:lang="de">Leiblach / Bregenz (8)</placeName>
+        <placeName type="sort" xml:lang="de">leiblach</placeName>
+        <placeName type="alternative" xml:lang="de">Lewblach</placeName>
+        <location>
+          <geo>47.53333 9.73333</geo>
+          <settlement xml:lang="de">Bregenz</settlement>
+          <country xml:lang="de">Österreich</country>
+          <country xml:lang="en">Austria</country>
+        </location>
+        <idno type="stadtasg-places-id">510</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2879327"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q1813684"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Leiblach"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Leiblach"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4393359-2"/>
+          </bibl>
+        </listBibl>
+        <note type="description" xml:lang="de">
+          <p>Fluss</p>
+        </note>
+      </place>
+      <place type="S" xml:id="stadtasg-places-511">
+        <placeName type="main" xml:lang="de">Kloster St. Katharinen</placeName>
+        <placeName type="full" xml:lang="de">Kloster St. Katharinen / St. Gallen (SG)</placeName>
+        <placeName type="sort" xml:lang="de">kloster st. katharinen</placeName>
+        <location>
+          <geo>47.427046402466 9.3770424108757</geo>
+          <settlement xml:lang="de">St. Gallen</settlement>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">511</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q1776094"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Kloster_St._Katharina_(St._Gallen)"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/1043662197"/>
+          </bibl>
+        </listBibl>
+        <note type="description" xml:lang="de">
+          <p>Ehemalige Klosteranlage des Dominikanerinnenklosters Sankt Katharinen (1555)</p>
+        </note>
+      </place>
+      <place type="P" xml:id="stadtasg-places-512">
+        <placeName type="main" xml:lang="de">Ansbach</placeName>
+        <placeName type="full" xml:lang="de">Ansbach (BY)</placeName>
+        <placeName type="sort" xml:lang="de">ansbach</placeName>
+        <placeName type="alternative" xml:lang="de">Onolzbach</placeName>
+        <location>
+          <geo>49.30481 10.5931</geo>
+          <country xml:lang="de">Deutschland</country>
+          <country xml:lang="en">Germany</country>
+        </location>
+        <idno type="stadtasg-places-id">512</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2955936"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q14859"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4002170-1"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb12078801c"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Ansbach"/>
+          </bibl>
+          <bibl>
+            <ptr type="kalliope-verbund" target="https://kalliope-verbund.info/gnd/4002170-1"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n80160453"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/137210688"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Ansbach"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-513">
+        <placeName type="main" xml:lang="de">Gunzenhausen</placeName>
+        <placeName type="full" xml:lang="de">Gunzenhausen (BY)</placeName>
+        <placeName type="sort" xml:lang="de">gunzenhausen</placeName>
+        <location>
+          <geo>49.11663 10.75971</geo>
+          <country xml:lang="de">Deutschland</country>
+          <country xml:lang="en">Germany</country>
+        </location>
+        <idno type="stadtasg-places-id">513</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2913537"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q503640"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4022556-2"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n81093630"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/133702396"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Gunzenhausen"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Gunzenhausen"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-514">
+        <placeName type="main" xml:lang="de">Wassermungenau</placeName>
+        <placeName type="full" xml:lang="de">Wassermungenau (BY)</placeName>
+        <placeName type="sort" xml:lang="de">wassermungenau</placeName>
+        <placeName type="alternative" xml:lang="de">Wassermann</placeName>
+        <location>
+          <geo>49.21762 10.88489</geo>
+          <country xml:lang="de">Deutschland</country>
+          <country xml:lang="en">Germany</country>
+        </location>
+        <idno type="stadtasg-places-id">514</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2813719"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q2551288"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4323784-8"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/1168145424744086830512"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Wassermungenau"/>
+          </bibl>
+        </listBibl>
+        <note type="description" xml:lang="de">
+          <p>Liegt an der Burgunderstrasse, eine Abzweigung des europäischen Fernhandelswegs Via Imperii, der wichtigsten Reichsstrasse zwischen Nürnberg und Mailand</p>
+        </note>
+      </place>
+      <place type="P" xml:id="stadtasg-places-516">
+        <placeName type="main" xml:lang="de">Obererlbach</placeName>
+        <placeName type="full" xml:lang="de">Obererlbach / Haundorf (BY)</placeName>
+        <placeName type="sort" xml:lang="de">obererlbach</placeName>
+        <placeName type="alternative" xml:lang="de">Eerlibach</placeName>
+        <location>
+          <geo>49.18868 10.832</geo>
+          <settlement xml:lang="de">Haundorf</settlement>
+          <country xml:lang="de">Deutschland</country>
+          <country xml:lang="en">Germany</country>
+        </location>
+        <idno type="stadtasg-places-id">516</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2860846"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q4573043"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4283379-6"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/248662566"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Obererlbach"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-517">
+        <placeName type="main" xml:lang="de">Egnach</placeName>
+        <placeName type="full" xml:lang="de">Egnach (TG)</placeName>
+        <placeName type="sort" xml:lang="de">egnach</placeName>
+        <location>
+          <geo>47.54268 9.38048</geo>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">517</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/7285709"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q65029"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4523041-9"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/001855"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/240532916"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Egnach"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Egnach"/>
+          </bibl>
+          <bibl>
+            <ptr type="ortsnamen" target="https://search.ortsnamen.ch/de/record/6000126"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-519">
+        <placeName type="main" xml:lang="de">Spaichingen</placeName>
+        <placeName type="full" xml:lang="de">Spaichingen (BW)</placeName>
+        <placeName type="sort" xml:lang="de">spaichingen</placeName>
+        <placeName type="alternative" xml:lang="de">Speychinger Tal</placeName>
+        <location>
+          <geo>48.07477 8.73508</geo>
+          <country xml:lang="de">Deutschland</country>
+          <country xml:lang="en">Germany</country>
+        </location>
+        <idno type="stadtasg-places-id">519</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/6558134"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q519688"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4105425-8"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n82084240"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/136064538"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Spaichingen"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Spaichingen"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-521">
+        <placeName type="main" xml:lang="de">Staufen im Breisgau</placeName>
+        <placeName type="full" xml:lang="de">Staufen im Breisgau (BW)</placeName>
+        <placeName type="sort" xml:lang="de">staufen im breisgau</placeName>
+        <placeName type="alternative" xml:lang="de">Staufen</placeName>
+        <location>
+          <country xml:lang="de">Deutschland</country>
+          <country xml:lang="en">Germany</country>
+        </location>
+        <idno type="stadtasg-places-id">521</idno>
+      </place>
+      <place type="S" xml:id="stadtasg-places-522">
+        <placeName type="main" xml:lang="de">Hopsgermoos</placeName>
+        <placeName type="full" xml:lang="de">Hopsgermoos / St. Gallen (SG)</placeName>
+        <placeName type="sort" xml:lang="de">hopsgermoos</placeName>
+        <location>
+          <settlement xml:lang="de">St. Gallen</settlement>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">522</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="ortsnamen" target="https://search.ortsnamen.ch/de/record/4048198"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="A" xml:id="stadtasg-places-523">
+        <placeName type="main" xml:lang="de">Etschtal</placeName>
+        <placeName type="full" xml:lang="de">Etschtal / Südtirol (32)</placeName>
+        <placeName type="sort" xml:lang="de">etschtal</placeName>
+        <placeName type="alternative" xml:lang="de">Etschland</placeName>
+        <location>
+          <geo>45.83333 11.16667</geo>
+          <settlement xml:lang="de">Südtirol</settlement>
+          <country xml:lang="de">Italien</country>
+          <country xml:lang="en">Italy</country>
+        </location>
+        <idno type="stadtasg-places-id">523</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q301774"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4091961-4"/>
+          </bibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/3183469"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/247657244"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Etschtal"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Etschtal"/>
+          </bibl>
+        </listBibl>
+        <note type="description" xml:lang="de">
+          <p>historische Bezeichnung des Gebietes im Raum Meran-Bozen</p>
+        </note>
+      </place>
+      <place type="P" xml:id="stadtasg-places-524">
+        <placeName type="main" xml:lang="de">Abbeville</placeName>
+        <placeName type="full" xml:lang="de">Abbeville (HDF)</placeName>
+        <placeName type="sort" xml:lang="de">abbeville</placeName>
+        <placeName type="alternative" xml:lang="de">Abvila</placeName>
+        <location>
+          <geo>50.10521 1.83547</geo>
+          <country xml:lang="de">Frankreich</country>
+          <country xml:lang="en">France</country>
+        </location>
+        <idno type="stadtasg-places-id">524</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/3038789"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q28520"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4383593-4"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb15238705d"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Abbeville-France"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n81150065"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/150112668"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-525">
+        <placeName type="main" xml:lang="de">Guînes</placeName>
+        <placeName type="full" xml:lang="de">Guînes (HDF)</placeName>
+        <placeName type="sort" xml:lang="de">guînes</placeName>
+        <placeName type="alternative" xml:lang="de">Ginis</placeName>
+        <location>
+          <geo>50.86708 1.87025</geo>
+          <country xml:lang="de">Frankreich</country>
+          <country xml:lang="en">France</country>
+        </location>
+        <idno type="stadtasg-places-id">525</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/3014224"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q325999"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4682387-6"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb152688388"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Guines-France"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n90657921"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/138505895"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Guînes"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-526">
+        <placeName type="main" xml:lang="de">Hauptwil</placeName>
+        <placeName type="full" xml:lang="de">Hauptwil (TG)</placeName>
+        <placeName type="sort" xml:lang="de">hauptwil</placeName>
+        <placeName type="alternative" xml:lang="de">Hoptwil</placeName>
+        <location>
+          <geo>47.48015 9.25066</geo>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">526</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2660402"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q5682775"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4023691-2"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/001872"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n79045634"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/126655867"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Hauptwil"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Hauptwil"/>
+          </bibl>
+          <bibl>
+            <ptr type="ortsnamen" target="https://search.ortsnamen.ch/de/record/6000825"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-527">
+        <placeName type="main" xml:lang="de">Diepoldsau</placeName>
+        <placeName type="full" xml:lang="de">Diepoldsau (SG)</placeName>
+        <placeName type="sort" xml:lang="de">diepoldsau</placeName>
+        <placeName type="alternative" xml:lang="de">Diepoltzow</placeName>
+        <location>
+          <geo>47.386 9.65558</geo>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">527</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/7285647"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q65615"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4396530-1"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/001335"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/142618364"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Diepoldsau"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Diepoldsau"/>
+          </bibl>
+          <bibl>
+            <ptr type="ortsnamen" target="https://search.ortsnamen.ch/de/record/4024307"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="S" xml:id="stadtasg-places-528">
+        <placeName type="main" xml:lang="de">Blatten Burg</placeName>
+        <placeName type="full" xml:lang="de">Blatten Burg / Oberriet (SG)</placeName>
+        <placeName type="sort" xml:lang="de">blatten burg</placeName>
+        <location>
+          <geo>47.308034 9.564818</geo>
+          <settlement xml:lang="de">Oberriet</settlement>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">528</idno>
+      </place>
+      <place type="P" xml:id="stadtasg-places-529">
+        <placeName type="main" xml:lang="de">Oberriet</placeName>
+        <placeName type="full" xml:lang="de">Oberriet (SG)</placeName>
+        <placeName type="sort" xml:lang="de">oberriet</placeName>
+        <placeName type="alternative" xml:lang="de">Oberrieth</placeName>
+        <location>
+          <geo>47.32088 9.56808</geo>
+          <country xml:lang="de">Schweiz</country>
+          <country xml:lang="en">Switzerland</country>
+        </location>
+        <idno type="stadtasg-places-id">529</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/7286709"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q65263"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4042970-2"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/001343"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n78025606"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/138155641"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Oberriet"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Oberriet"/>
+          </bibl>
+          <bibl>
+            <ptr type="ortsnamen" target="https://search.ortsnamen.ch/de/record/4026411"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-530">
+        <placeName type="main" xml:lang="de">Compiègne</placeName>
+        <placeName type="full" xml:lang="de">Compiègne (HDF)</placeName>
+        <placeName type="sort" xml:lang="de">compiegne</placeName>
+        <placeName type="alternative" xml:lang="de">Compiegne</placeName>
+        <location>
+          <geo>49.41794 2.82606</geo>
+          <country xml:lang="de">Frankreich</country>
+          <country xml:lang="en">France</country>
+        </location>
+        <idno type="stadtasg-places-id">530</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/3024066"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q180871"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4090519-6"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/027568598"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb15267398h"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Compiegne"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n86017771"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/151351000"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Compiègne"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-531">
+        <placeName type="main" xml:lang="de">Paris</placeName>
+        <placeName type="full" xml:lang="de">Paris (IDF)</placeName>
+        <placeName type="sort" xml:lang="de">paris</placeName>
+        <location>
+          <geo>48.85341 2.3488</geo>
+          <country xml:lang="de">Frankreich</country>
+          <country xml:lang="en">France</country>
+        </location>
+        <idno type="stadtasg-places-id">531</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2968815"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q90"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4044660-8"/>
+          </bibl>
+          <bibl>
+            <ptr type="hls-dhs-dss" target="https://hls-dhs-dss.ch/de/articles/006604"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/026397765"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb11865278m"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Paris"/>
+          </bibl>
+          <bibl>
+            <ptr type="europeana" target="https://data.europeana.eu/place/base/41488"/>
+          </bibl>
+          <bibl>
+            <ptr type="kalliope-verbund" target="https://kalliope-verbund.info/gnd/4044660-8"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n79058874"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/158822968"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Paris"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Paris"/>
+          </bibl>
+        </listBibl>
+      </place>
+      <place type="P" xml:id="stadtasg-places-532">
+        <placeName type="main" xml:lang="de">Toulouse</placeName>
+        <placeName type="full" xml:lang="de">Toulouse (OCC)</placeName>
+        <placeName type="sort" xml:lang="de">toulouse</placeName>
+        <placeName type="alternative" xml:lang="de">Tolosa</placeName>
+        <location>
+          <geo>43.60426 1.44367</geo>
+          <country xml:lang="de">Frankreich</country>
+          <country xml:lang="en">France</country>
+        </location>
+        <idno type="stadtasg-places-id">532</idno>
+        <listBibl>
+          <bibl>
+            <ptr type="geonames" target="https://www.geonames.org/2972315"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikidata" target="https://www.wikidata.org/wiki/Q7880"/>
+          </bibl>
+          <bibl>
+            <ptr type="gnd" target="https://d-nb.info/gnd/4060518-8"/>
+          </bibl>
+          <bibl>
+            <ptr type="idref" target="https://www.idref.fr/026564122"/>
+          </bibl>
+          <bibl>
+            <ptr type="bnf" target="https://catalogue.bnf.fr/ark:/12148/cb15255550c"/>
+          </bibl>
+          <bibl>
+            <ptr type="encyclopaedia-britannica-online" target="https://www.britannica.com/place/Toulouse-France"/>
+          </bibl>
+          <bibl>
+            <ptr type="europeana" target="https://data.europeana.eu/place/base/41574"/>
+          </bibl>
+          <bibl>
+            <ptr type="lcnaf" target="https://id.loc.gov/authorities/n79091182"/>
+          </bibl>
+          <bibl>
+            <ptr type="viaf" target="https://viaf.org/en/viaf/132307492"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-de" target="https://de.wikipedia.org/wiki/Toulouse"/>
+          </bibl>
+          <bibl>
+            <ptr type="wikipedia-en" target="https://en.wikipedia.org/wiki/Toulouse"/>
           </bibl>
         </listBibl>
       </place>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00704">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 704</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_704_1721/1722</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Schultheiss und Rat zu Bern bitten Bürgermeister und Rat zu St. Gallen, ihren bevollmächtigten Bürger Vincenz Schütz beim Bezug der Erbschaft der verstorbenen Catharina Rüti, der Tochter des ebenfalls verstorbenen St. Galler Bürgers Mattheus Rüti zu unterstützen. Das Erbe solle den drei noch lebenden Kindern ihres verstorbenen Onkels Christian Rüti vermacht werden, nachdem bei der Berner Weberzunft Auskünfte über die Familienverhältnisse des Christian Rüti eingeholt worden seien.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-82">Tod</term>
+<term ref="stadtasg-keywords-5">Erbe</term>
+<term ref="stadtasg-keywords-269">Kind</term>
+<term ref="stadtasg-keywords-450">Waise</term>
+<term ref="stadtasg-keywords-456">Weber</term>
+<term ref="stadtasg-keywords-527">Vater</term>
+<term ref="stadtasg-keywords-298">Tochter</term>
+<term ref="stadtasg-keywords-630">Bruder</term>
+<term ref="stadtasg-keywords-297">Ehefrau</term>
+<term ref="stadtasg-keywords-351">Handwerk</term>
+<term ref="stadtasg-keywords-368">Schultheiss</term>
+
+               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-514">Schultheiss und Rat zu Bern</orgName>                    <date>1551-11-14</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-07-20</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_704_1721.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser fründlich willig diennst sampt was wir eeren liebs unnd gutts
+<lb n="2"/>vermögend zuvor fromm fürsichtig ersamm wyß insonnders gutt fründ
+<lb n="3"/>unnd getrüw lieb eydgnossen. Wir habenn üwer schrybenn, datum
+<lb n="4"/><date when="1551-10-29">29ten nechstverschinen manods</date> an unns ußganngen, meldennde wie <persName ref="stadtasg-actors-1409">Ca
+<lb break="no" n="5"/>tharina ab Rüti</persName>, herren <persName ref="stadtasg-actors-1408">Matheus ab Rüti</persName>, üwers burgers saeligen
+<lb n="6"/>eeliche tochter, mit tod abganngen, empfanngen unnd sins inhallts
+<lb n="7"/>verstannden unnd dasselbig den meystern unnd stuben gsellen
+<lb n="8"/>der gsellschafft zun waebern alhie überanntwurtt, unns darüber
+<lb n="9"/>bscheid ze geben unnd anzezöngen, ob <persName ref="stadtasg-actors-1410">Christan Rüti</persName>, obgemellts herrenn
+<lb n="10"/><persName ref="stadtasg-actors-1408">Mattheus Rüti</persName> brueder saeliger, einiche eeliche kinder hinder im verlassen,
+<lb n="11"/>die habennd unns ze erkennen geben, wie obgedachter <persName ref="stadtasg-actors-1410">Christan Rüti</persName>
+<lb n="12"/>dry eeliche kind, eins by siner ersten und zwey by noch laebender siner
+<lb n="13"/>eefrouwen, überkommen und verlassen habe, die noch in laeben unnd wie
+<lb n="14"/>sy, uff üwr schryben unnd unser bevelch einen ir hanndwerks, namlich
+<lb n="15"/><persName ref="stadtasg-actors-1411">Vincentz Schütz</persName>, unnsern burger, geordnet habind, hinuß zu üch ze keren
+<lb n="16"/>mit vollmaechtigem gwallt, obberürtt erbgutt zu bezüchen. Deßhalb ann
+<lb n="17"/>üch unnser fründlich pitt lannge, ine für bevolchen ze habenn unnd befür
+<lb break="no" n="18"/>dern, das er mit minsten costen gedachter <persName ref="stadtasg-actors-1409">Cathrinen</persName> verlassen gutt
+<lb n="19"/>zu der kinder hannden bezüchen möge und üch hierinn bewysen, wie
+<lb n="20"/>ir von unns glichs vals ze beschaechen begaertten. Datum <origDate when="1551-11-14">XIIIIden
+<lb n="21"/>novembris 1551</origDate>.
+<lb n="22"/><orgName ref="stadtasg-actors-514" role="issuer">Schultheis unnd rhat
+<lb n="23"/>zu Bernn</orgName>.
+<pb facs="StadtASG_Missive_704_1722.JPG" n="2"/>
+<lb n="24"/>Den frommen fürsichtigen ersamen wysen
+<lb n="25"/><orgName ref="stadtasg-actors-148" role="recipient">burgermeister unnd rhat zu sannt
+<lb n="26"/>Gallen</orgName> unnsern insunders guttenn
+<lb n="27"/>fründen und getrüwen liebenn
+<lb n="28"/>eydgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

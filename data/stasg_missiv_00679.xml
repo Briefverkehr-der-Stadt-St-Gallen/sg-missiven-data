@@ -95,7 +95,7 @@
 <lb n="11"/>unnd <placeName ref="stadtasg-places-49">Solothurn</placeName> annders theils zuogethragenn,
 <lb n="12"/>anträffende die reiß straffen inn der lanndt
 <lb break="no" n="13"/>graffschafft <placeName ref="stadtasg-places-103">Thurgöw</placeName> gevallennt etc.
-<lb n="14"/>Darumb dann sy nach lut unnd sorg iren der <orgName ref="stadtasg-actors-1156">zechen
+<lb n="14"/>Darumb dann sy nach lut unnd sorg iren der <orgName ref="stadtasg-actors-1156" role="issuer">zechen
 <lb n="15"/>ordten</orgName> geschwornen punndts zuo rechte kommen unnd
 <lb n="16"/>die obgemellten unnser herren unnd lieb eidtgnossen
 <lb n="17"/>von den dryen stetten <placeName ref="stadtasg-places-13">Bern</placeName>, <placeName ref="stadtasg-places-197">Fryburg</placeName> unnd
@@ -116,7 +116,7 @@
 <lb n="31"/>rechtsatz sinnd die vier obgemellten richter unnd zuo
 <lb n="32"/>sätz inn irer urtheil zerfallen unnd sich glych getheilt,
 <lb n="33"/>deshalb die obgemellten vier richter unnd zuo sätz nach
-<lb n="34"/>lut unnd sag unnserer herren der <orgName ref="stadtasg-actors-1156">zechen ordten</orgName>
+<lb n="34"/>lut unnd sag unnserer herren der <orgName ref="stadtasg-actors-1156" role="issuer">zechen ordten</orgName>
 <lb n="35"/>geschwornen pünndt, der inn einem artickell
 <lb n="36"/>also wysen ist. Unnd ob sich die vier glych
 <lb n="37"/>teyltent, so söllennd sy by denn selben irenn eiden

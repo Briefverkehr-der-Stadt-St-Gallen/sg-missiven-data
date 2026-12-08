@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00710">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 710</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_710_1747/1748</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Überlingen bedanken sich bei Bürgermeister und Rat zu St. Gallen für die erhaltene Unterstützung gegen die Fürsten. Dies habe zu einer Einigung geführt. Sie bitten die St. Galler, ihrem Boten, Zeiger des Briefs, Glauben zu schenken.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-214">Krieg</term>
+                    <term ref="stadtasg-keywords-556">Einigung</term>
+                     <term ref="stadtasg-keywords-9">Bote</term>
+                    <term ref="stadtasg-keywords-15">Unterstützung</term>
+                    <term ref="stadtasg-keywords-345">Zeiger</term>
+                    <term ref="stadtasg-keywords-275">Fürst</term>
+                    <term ref="stadtasg-keywords-348">Kurfürst</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-68">Bürgermeister und Rat zu Überlingen</orgName>                    <date>1552-05-11</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-07-21</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_710_1747.JPG" n="1"/>
+<p>
+<lb n="1"/>Fürsichtig ersamen weisen besonders lieben und
+<lb n="2"/>guten freundt euer ersam wyshait seyen unnser gutwillig
+<lb n="3"/>freundtlich und nachpaurlich diennst zuvor unnd
+<lb n="4"/>geben euch verner zu vernemen. Nachdem ir unns
+<lb n="5"/>kurz unverschiner zeit in unnser obligenden nott gegen
+<lb n="6"/>des kriegs chur unnd fürssten neben anderm
+<lb n="7"/>der fünff alten orten in <placeName ref="stadtasg-places-71">Schwytz</placeName> hanndlen und
+<lb n="8"/>ratthspotten mit fürschrifft fürderlich und beholffen
+<lb n="9"/>gewessen, das sollichs bei denselbigen dermassen
+<lb n="10"/>und sovill erschossen und ansehens gehabt, das wir
+<lb n="11"/>zu ainer leidenlichen vergleichung komen, unnd
+<lb n="12"/>unsern auch unnser statt unwiderbringlichen schaden
+<lb n="13"/>unnd nachtail dardurch verhüett haben, darumb
+<lb n="14"/>wir unns hiemit zum höchsten bedancken. Und wa
+<lb n="15"/>wir das umb euer wyshait unnd auch die herren iederzeit
+<lb n="16"/>zubeschulden unnd zuverdienen wissten oder kündten,
+<lb n="17"/>wolten wir dasselbig mit genaigtem willen ungesporns
+<lb n="18"/>vleis gern thun, auch unns im alweg dankbarlich
+<lb n="19"/>erzaigen, welches wir euch mit erpiet
+<lb break="no" n="20"/>ung alles freundtlichen und nachpeurlichen willens
+<lb n="21"/>im besten nit verhalten haben wollen.
+<lb n="22"/>Unnd nachdem zaiger diß bey euer ersam wyshait unserthalb
+<lb n="23"/>etwas weiters fürzubringen wöllen denselbigen
+<lb n="24"/>in unserm namen anhörn und volkommen
+<lb n="25"/>glauben geben. Datum den <origDate when="1552-05-11">XI tag may
+<lb n="26"/>anno etc. 1552</origDate>.
+<lb n="27"/><orgName ref="stadtasg-actors-68" role="issuer">Burgermaister und ratth der
+<lb n="28"/>statt Überlingen</orgName>.
+<pb facs="StadtASG_Missive_710_1748.JPG" n="2"/>
+<lb n="29"/>Den fürsichtigen ersamen und weysen
+<lb n="30"/><orgName ref="stadtasg-actors-148" role="recipient">burgermaister und ratth der statt
+<lb n="31"/>sant Gallen</orgName> unsern besonder lieben
+<lb n="32"/>und guoten freunden.
+</p>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00712">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 712</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_712_1751/1754</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Zürich danken Bürgermeister und Rat zu St. Gallen für den Bericht in Bezug auf die Aufwiegelungen von Knechten in St. Gallen durch ehemalige St. Galler Bürger. Die Zürcher sagen den St. Gallern ihre Unterstützung bei der Bekämpfung zu und bitten sie, sie permanent über solche and andere Vorkommnisse zu informieren.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-487">Bericht</term>
+<term ref="stadtasg-keywords-213">Unruhe</term>
+<term ref="stadtasg-keywords-124">Knecht</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-217">Antwort</term>
+               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName>                    <date>1552-06-22</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-20</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_712_1751.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig dientst sampt was wir eeren liebs
+<lb n="2"/>unnd gutz vermögent zuvor fromm fürsichtig ersam wyß
+<lb n="3"/>innsonders gut fründt unnd getrüw lieb eydtgnossen.
+<lb n="4"/>Uß üwerm unns zugesanndtem schryben haben wir den ufbruch
+<lb n="5"/>unnd ufwiglung der knechten, so etliche üwer gewäsnen bur
+<lb break="no" n="6"/>geren by üch herumb zethuond vorhabens unnd willens sind, verstan
+<lb break="no" n="7"/>den. Unnd sagen üch daruff desselben berichts
+<lb n="8"/>vlyßig uund fründtlichen danck. Wir vertruwend
+<lb n="9"/>ouch üch, das weder dieselben noch anndere der üweren
+<lb n="10"/>etwas nachteiligs fürnemmen werdint. Damitt und aber
+<lb n="11"/>sollichs abgestelt, so wellen wir harinnen handlen und ver
+<lb break="no" n="12"/>schaffen das, so die notturfft hartzu erforderen und sich gebü
+<lb break="no" n="13"/>ren wirt. Danebent bitten wir üch fründtlichen,
+<lb n="14"/>ob üch wyters derglychen oder anders anlangte, ir
+<lb n="15"/>wellint (alsdann noch bißhar beschehen) unns desselbigen
+<lb n="16"/>unverzogenlich zu wüssen thun, des vilfaltigen erbietens
+<lb n="17"/>wir ouch sind, das verstand von unns zu antwurt
+<lb n="18"/>im besten. Damitt bewar üch der almechtig vor allem unfal.
+<lb n="19"/>Datum <origDate when="1552-06-22">mitwuchs den XXII tag iunii anno etc. LII</origDate>.
+<lb n="20"/><orgName ref="stadtasg-actors-503" role="issuer">Burgermeister und rhat
+<lb n="21"/>der statt Zürich</orgName>.
+<pb facs="StadtASG_Missive_712_1752.JPG" n="2"/>
+<pb facs="StadtASG_Missive_712_1753.JPG" n="3"/>
+<pb facs="StadtASG_Missive_712_1754.JPG" n="4"/>
+<lb n="22"/>Den frommen fürsichtigen ersamen und wysen
+<lb n="23"/><orgName ref="stadtasg-actors-148" role="recipient">burgermeister unnd rhat der statt zu sannt
+<lb n="24"/>Gallen</orgName> unsern besonders guten fründen und
+<lb n="25"/>getrüwen lieben eydtgnossenn.
+</p>
+        </body>
+    </text>
+</TEI>

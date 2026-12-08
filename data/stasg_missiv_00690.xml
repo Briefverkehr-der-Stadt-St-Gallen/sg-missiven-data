@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00690">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 690</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Kontext: Es handelt sich um den Oberst Nikolaus von Bollweiler, österreichischer Stadthauptmann von Konstanz seit 1548. Dass der Stadthauptmann namentlich genannt ist, wird damit zusammenhängen, dass Konstanz erst knapp zwei Jahre davor von Österreich besetzt worden war.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_690_1661/1664</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Freiherr Nikolaus zu Bollweiler, königlicher Rat und Hauptmann, und Bürgermeister und Rat zu Konstanz bestätigen auf Bitten St. Gallens Bürgermeister und Rat zu St. Gallen die Reduktion der Schulden von 700 Gulden der Ottilia Zollikofer um 50 Gulden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+<keywords>
+    <term ref="stadtasg-keywords-13">Schulden</term>
+    <term ref="stadtasg-keywords-148">Schuldforderung</term>
+    <term ref="stadtasg-keywords-555">Schuldenerlass</term>
+    <term ref="stadtasg-keywords-490">Gläubiger</term>
+    <term ref="stadtasg-keywords-127">Geld</term>
+    <term ref="stadtasg-keywords-525">Gulden</term>
+    <term ref="stadtasg-keywords-609">Schwager</term>
+    <term ref="stadtasg-keywords-519">Verwandtschaft</term>
+    <term ref="stadtasg-keywords-556">Einigung</term>
+    <term ref="stadtasg-keywords-120">Vermittlung</term>
+    <term ref="stadtasg-keywords-65">Fürbitte</term>
+    <term ref="stadtasg-keywords-324">Freiherr</term>
+    <term ref="stadtasg-keywords-416">Adel</term>
+    <term ref="stadtasg-keywords-474">Hauptmann</term>
+    <term ref="stadtasg-keywords-183">König</term>
+    <term ref="stadtasg-keywords-347">Majestät</term>
+    <term ref="stadtasg-keywords-585">Mutter</term>
+    <term ref="stadtasg-keywords-15">Unterstützung</term>
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1379">Nikolaus von Bollweiler</persName>   <orgName ref="stadtasg-actors-56">Bürgermeister und Rat zu Konstanz</orgName>                 <date>1550-08-07</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-05-13</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_690_1661.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnsern grus unnd freundtlich dienst voran ersamen
+<lb n="2"/>weysen lieben unnd guetten freundt. Wir
+<lb n="3"/>haben euwer schreyben, dessen datum steet den <date when="1550-08-01">ersten
+<lb n="4"/>tag iezigen monats augusti</date>, empfangen, in welchem ir
+<lb n="5"/>begeren, das wir von der vorderung der syben hundert
+<lb n="6"/>guldin, die wir nahermals fraw <persName ref="stadtasg-actors-1380">Othilien Zolligkoferin</persName>,
+<lb n="7"/>freünden unnd schwägern in der guetlichen hanndlung,
+<lb n="8"/>der sy mit unnsern verordneten gepflegen bestimpt
+<lb n="9"/>haben, etwas fallen lassen unnd weythere guetliche
+<lb n="10"/>handlung mit inen furnemen welten, alles verers inn
+<lb break="no" n="11"/>halts euwers schreybens, uff welches wir <persName ref="stadtasg-actors-1381">Hans Jacoben
+<lb n="12"/>Plarer</persName> angezeigt, wesß wir gesynntt unnd das
+<lb n="13"/>wie dann wir hievor von liebe freundtschafft unnd
+<lb n="14"/>guetter nachburschafft wegen unns mitt den euwern
+<lb n="15"/>guetlicher hanndlung halb ingelassen unnd damalen
+<lb n="16"/>unns gegen den euwern dermassen erzaiget haben,
+<lb n="17"/>das wir genzlich gracht, sy weren unnser zymblichenn
+<lb n="18"/>fürschlag wol benuegig unnd zuefriden gewesen.
+<lb n="19"/>Dieweyl aber ir, wie oben vermerckht, unns freundtlich
+<lb n="20"/>pitten, ettwas an den sybenhundert guldin nachzue
+<lb break="no" n="21"/>geben, so haben wir warlich euch zuegefallen unnd
+<lb n="22"/>zue erhaltung guetter nachpurschafft wegen funffzig
+<lb n="23"/>guldin an iezermelten sybenhundert guldin hindan
+<lb n="24"/>gesezt unnd nachgelassen unnd wussen weyther nitt
+<lb n="25"/>wol zuegeen. Bitten derhalben euch ganz nach
+<lb break="no" n="26"/>purlich unnd freundtlich, ir welt an solchem unnserm
+<lb n="27"/>nachlaß, der allain uff euwer ansuechen verwilligt ist,
+<lb n="28"/>ain benüegen haben unnd dabey gedenncken, das
+<pb facs="StadtASG_Missive_690_1662.JPG" n="2"/>
+<lb n="29"/>wir nach gestalt aller sachen, die werden gleich
+<lb n="30"/>außgelegt, wie sy wellen, eben vyl gethan unnd
+<lb n="31"/>verwilligt, da unns von den ewern vyl ein
+<lb n="32"/>merers hette gebueren mogen. Wa wir dann
+<lb n="33"/>solches umb euch unnd die ewern nachburlich beschulden
+<lb n="34"/>unnd verdienen konnen, solt ir unns genaigt und
+<lb n="35"/>willig finden. Datum den <origDate when="1550-08-07">VIIden augusti
+<lb n="36"/>anno etc. L</origDate>.
+<lb n="37"/><persName ref="stadtasg-actors-1379" role="issuer">Niclaus freyherr zue Ballwylr</persName>, römisch kuniglicher
+<lb n="38"/>maiestät rath und hauptman, auch <orgName ref="stadtasg-actors-56" role="issuer">burgermaister
+<lb n="39"/>und rath der statt Costannz</orgName>.
+<pb facs="StadtASG_Missive_690_1663.JPG" n="3"/>
+<pb facs="StadtASG_Missive_690_1664.JPG" n="4"/>
+<lb n="40"/>Den ersamen weysen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd
+<lb n="41"/>rath zue sanct Gallen</orgName> unnsern lieben unnd
+<lb n="42"/>gueten fründen.
+</p>
+        </body>
+    </text>
+</TEI>

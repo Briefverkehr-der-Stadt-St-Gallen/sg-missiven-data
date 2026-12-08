@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00727">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 727</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                      <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_727_1829/1832</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Der ehemalige Glarner Landammann und jetzige Tagsatzungsgesandte Joachim Bäldi wünscht Ambrosius Eigen, Bürgermeister zu St. Gallen, ein gutes neues Jahr und erklärt, weshalb Vogt Jakob Vogel den St. Galler Rat derzeit kaum mehr mit Nachrichten versorgen könne: Der neue Landammann Dionys Bussi behalte die Briefe zurück. Bäldi sagt zu, weiterhin auszuhelfen und dazu auch seine Söhne heranzuziehen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-244">Amt</term>
+<term ref="stadtasg-keywords-154">Ammann</term>
+<term ref="stadtasg-keywords-263">Vogt</term>
+<term ref="stadtasg-keywords-489">Zeitung</term>  
+<term ref="stadtasg-keywords-175">Sohn</term>              </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1432">Joachim Bäldi</persName><placeName ref="stadtasg-places-73">Glarus</placeName>                    <date>1554-01-29</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="stadtasg-actors-1288">Ambrosius Eigen</persName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-04</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_727_1829.JPG" n="1"/>
+<p>
+<lb n="1"/>Frommer erenvester fürnämer wyser insunders günstiger
+<lb n="2"/>lieber herr burgermeyster min fruntlich willig dienst
+<lb n="3"/>sampt minem vermögen ist uch bereit bevor etc.
+<lb n="4"/>Es hat mir vogt <persName ref="stadtasg-actors-1434">Vogel</persName> in vergangnen tagen ein brieff
+<lb n="5"/>von uch, herr burgermeyster, und einem ersamenn
+<lb n="6"/>rath der loblichen statt <placeName ref="stadtasg-places-38">sant Gallen</placeName> uber antwurt
+<lb n="7"/>mitsampt einer vererung, in wellichem brieff mir
+<lb n="8"/>gedancket, als ob ich einer statt <placeName ref="stadtasg-places-38">sant Gallen</placeName> vyl
+<lb n="9"/>gedient, das ich aber wol erkhenn, das mine dienst
+<lb n="10"/>vast klein, iedoch so ich ettwas thuon künde, beschäche
+<lb n="11"/>es, doch uß guottem hertzen und wyllen und ware ver
+<lb break="no" n="12"/>langest, umb mich und die minen vylfaltig vergütten.
+<lb n="13"/>Doch sy im, wie im welle, so danncke ich uch, her
+<lb n="14"/>burgermeyster, sampt einem ersamen rath umb
+<lb n="15"/>uwer vererung mit erpiettung, so es müglichen
+<lb n="16"/>zuo widergelten. Ich han wol gespürt, das vogt <persName ref="stadtasg-actors-1434">Vogel</persName>
+<lb n="17"/>uch geschriben, wie ich im umb den nächsten absthend ge
+<lb break="no" n="18"/>holffen, der im sunst nit het mögen werden. Hat es
+<lb n="19"/>ein solliche gestalt, die wil und ich miner herren
+<lb n="20"/>amptmann ietz ettliche iar gewesen, han ich alwegen,
+<lb n="21"/>so etwas nüws komen, deßglichen die  absthend den
+<lb n="22"/>vogt <persName ref="stadtasg-actors-1434">Vogel</persName> horen lassen (ia das zuo offnen was), so
+<lb n="23"/>aber ich ietz vergannges meyens (got hab lob) des
+<lb n="24"/>ampts ruowig worden und her aman <persName ref="stadtasg-actors-1433">Bussy</persName> daran
+<lb n="25"/>kommen und im brieff und absthend uberantwurt,
+<lb n="26"/>last er sy niemandts heren, dann die des raths sind,
+<lb n="27"/>und blyben dann also die brieff und absthend also
+<lb n="28"/>lygend, biß mann ein rath hat, das etwann in
+<lb n="29"/>14 tagen, etwann in dryen wuchen und noch lenger,
+<lb n="30"/>dann so forchent mini herren erst denn absthend, so
+<lb n="31"/>man ein botten widerumb hinweg schicken muoß,
+<lb n="32"/>hiemit hand sy vogt <persName ref="stadtasg-actors-1434">Vogel</persName> nit mögen werden, das
+<lb n="33"/>hat er mir an zeigt, da aber ich im wol all
+<lb n="34"/>wegen wil darumb helffen, wann sy nitt werden
+<pb facs="StadtASG_Missive_727_1830.JPG" n="2"/>
+<lb n="35"/>und ettwas nüws vorhand, damit er uch möge berichten.
+<lb n="36"/>Und so gott minen sünen wider heim hilfft, muesend
+<lb n="37"/>sy es thuon und uch schriben, dann vogt <persName ref="stadtasg-actors-1434">Vogel</persName> sunnst mit
+<lb n="38"/>geschafften zuo zytten beladen, das er nit wol muoß hat
+<lb n="39"/>zuo schriben. Dann gwüßlich woimmer ich uch und uwrer
+<lb n="40"/>herren sampt und sonders gedienen kan, bin ich
+<lb n="41"/>gantz eines geneigten wyllens mit pit, mich und die
+<lb n="42"/>minen fürhin wie bißhar uch ouch lassen bevolchen
+<lb n="43"/>sin. Hiemit ich uch in den schirm des almechtigen
+<lb n="44"/>bevylch. Gruotzen mir all miner herrn zuo <placeName ref="stadtasg-places-38">sant
+<lb n="45"/>Gallen</placeName> und wunschend mir inen von mintwegen
+<lb n="46"/>ein guot gluckhafftig nüw iar. Datum <origPlace ref="stadtasg-places-73">Glarus</origPlace>, den
+<lb n="47"/><origDate when="1554-01-29">29 tag iannuary anno 1554 iar</origDate>.
+<lb n="48"/>Uwer willig diener
+<lb n="49"/>und guotter gunner
+<lb n="50"/><persName ref="stadtasg-actors-1432" role="issuer">Joachim Bäldy</persName>.
+<pb facs="StadtASG_Missive_727_1831.JPG" n="3"/>
+<pb facs="StadtASG_Missive_727_1832.JPG" n="4"/>
+<lb n="51"/>Dem frommen eerenvesten fur
+<lb break="no" n="52"/>nämmen wysen herren <persName ref="stadtasg-actors-1288" role="recipient">Ambrosy
+<lb n="53"/>Eygen</persName> burgermeyster zuo <placeName ref="stadtasg-places-38">sant
+<lb n="54"/>Gallen</placeName> meinem günstigenn
+<lb n="55"/>lieben herrenn.
+</p>
+        </body>
+    </text>
+</TEI>

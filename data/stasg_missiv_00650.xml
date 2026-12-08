@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00650">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 650</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+                <date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Kontext: Die Ewige Richtung oder Erbeinigung bezeichnet einen Allianzvertrag zwischen der Alten Eidgenossenschaft und dem Erzherzog von Österreich und wurde erstmals 1474 abgeschlossen. 1511 wurde der Vertrag durch Kaiser Maximilian I. erneuert und bestätigt. Vertragspartner waren nun auch die Fürstabtei sowie die Stadt St.Gallen und Appenzell. Darin sicherte man sich gegenseitig freien Handel und Verkehr, Hilfe bei militärischen Angriffen durch Dritte und die Garantie der Staatsgebiete zu. Zudem verpflichteten sich die eidgenössischen Orte zur Sicherung der 1493 Österreich zugefallenen Freigrafschaft Burgund.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_650_1505/1506</idno>
+                        <!--<idno type="archival">StadtASG/1/6/650</idno>-->
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Jehan Mouchet de Battefort de Laubespin, Generalschatzmeister des römischen Kaisers in Burgund, schreibt Bürgermeister und Rat zu St. Gallen in Bezug auf die Erbeinigung. Mouchet bestätigt den Allianzvertrag und entschuldigt sich für die verzögerte Antwort. Einerseits sei der Kaiser sehr beschäftigt gewesen, andererseits hätte sich der Bote verspätet. Die Missive dient auch als Akkreditierungsschreiben des Boten.</p>            </abstract>
+            <langUsage>
+                <language ident='fra'>Französisch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-520">Bündnis</term>
+<term ref="stadtasg-keywords-39">Vertrag</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-405">Reich</term>
+<term ref="stadtasg-keywords-147">Kaiser</term>
+<term ref="stadtasg-keywords-347">Majestät</term>
+<term ref="stadtasg-keywords-30">Zahlung</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- Absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1545">Jehan Mouchet</persName><placeName ref="stadtasg-places-169">Genf</placeName>                    <date>1546-05-09</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName> <persName>Stefan Sonderegger</persName>                 <date>2026-11-23</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-25</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_650_1505.JPG" n="1" />
+<p>
+<lb n="1" />Magnifficques et puissans seigneurs j'esperois vous porter dez j'ey
+<lb n="2" />les lettres de la maieste de l'empereur quelle escript a voz
+<lb n="3" />excellances. Mais pour quelque affaire ensuis este
+<lb n="4" />empesche, pourquoy je vous plaira m'excuser, je les vous envoie
+<lb n="5" />presentement, elle sont de vielle date a cause de l'indisposicion
+<lb n="6" />du messagier que les a apportees. Et quant a la credance
+<lb n="7" />sur moy mencionnee escheant lettres, magnifficques seigneurs ce n'est
+<lb n="8" />aultre. Sinon que sa maieste imperialle vous prie de
+<lb n="9" />touyours continuer en bonne volente et voisinance avec ceux
+<lb n="10" />de son conte de <placeName ref="stadtasg-places-281">Bourgomne</placeName> que feront aussi le semblable
+<lb n="11" />conforme a l'aliance hereditaire. Les deux termes derniers
+<lb n="12" />eschenz de laquelle l'aliance ont estez presentement payes
+<lb n="13" />en ce lieu selon quelle le porte.
+<lb n="14" />Magnifficques et puissans seigneurs je prie dieu que doinet
+<lb n="15" />a voz excellances touyours tres bonne prosperite. Dez
+<lb n="16" /><origPlace ref="stadtasg-places-169" cert="medium">Geneve</origPlace> <origDate when="1546-05-09">le IXe de may anno 46</origDate>.
+<lb n="17" />Votre tres humble et tres hobeissant
+<lb n="18" />serviteur <persName ref="stadtasg-actors-1545" role="issuer">Jehan Mouchet</persName>.
+<pb facs="StadtASG_Missive_650_1506.JPG" n="2" />
+<lb n="19" />Magnifficques et
+<lb n="20" />puissans seigneurs
+<lb n="21" /><orgName ref="stadtasg-actors-148" role="recipient">messeigneurs les burgnemaistre
+<lb n="22" />et conseil des sanct Gallen</orgName>.
+</p>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00830">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 830</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <notesStmt><note><p>Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00737">737</ref>, <ref target="stasg_missiv_00763">763</ref> und <ref target="stasg_missiv_00772">772</ref>.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_830_2269/2272</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Hugo XVI., Graf von Montfort und Rothenfels, Herr zu Tettnang und Langenargen, schreibt an Bürgermeister und Rat zu St. Gallen aufgrund der nicht eingelösten Schuldforderung von 210 Gulden des verstorbenen Niklaus Beck, Bürger von Immenstadt im Allgäu, bei der St. Galler Kaufmannsfamilie Schlappritzi. Da nach dem Tod von Beck die Witwe und die Kinder in grosser Not seien, bittet Hugo von Montfort darum, die versprochene Summe direkt dem Zeiger des Briefes gegen Quittung auszuhändigen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+     <term ref="stadtasg-keywords-177">Witwe</term>
+<term ref="stadtasg-keywords-269">Kind</term>
+<term ref="stadtasg-keywords-148">Schuldforderung</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+<term ref="stadtasg-keywords-265">Quittung</term>
+<term ref="stadtasg-keywords-278">Graf</term>
+<term ref="stadtasg-keywords-175">Sohn</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1441">Hugo XVI. von Montfort-Rothenfels</persName>                    <date>1562-01-08</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-17</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_830_2269.jpg" n="1"/>
+<p>
+<lb n="1"/><persName ref="stadtasg-actors-1441" role="issuer">Haug grave zu Monndtfort
+<lb n="2"/>unnd Rottennfel herre zuo
+<lb n="3"/>Tettnang unnd Argenn</persName>.
+<lb n="4"/>Unnsern geünstigenn gruß unnd nachpeurlichenn willenn
+<lb n="5"/>zuovor fürsichtig ersam weiß besonnder lieb unnd gutt nach
+<lb break="no" n="6"/>purenn. Wihr habenn auß euwerm schrei
+<lb break="no" n="7"/>benn des datumbs <date when="1561-10-10">freytags des 10. octobris deß nechst
+<lb break="no" n="8"/>verrucktenn 61 iars</date> unns vonn wegenn unßerer zuogeher
+<lb break="no" n="9"/>igenn weyllund <persName ref="stadtasg-actors-1444">Claußenn Beckenn</persName>, unnßers geweßnen
+<lb n="10"/>burgers zuo <placeName ref="stadtasg-places-271">Ymmenstat</placeName>, verlaßnen wittib unnd kinnder schuld
+<lb break="no" n="11"/>vorderung ann euwere burgere die <persName ref="stadtasg-actors-1442">Schlapperize</persName> belangennd
+<lb n="12"/>sovil vernomen, das inn krafft euwers außganngnen und
+<lb n="13"/>erkenttenn spruchs berierts Schlapperizis eelicher sonn, Casper<note>Kaspar ist der Sohn von <persName ref="stadtasg-actors-1442">Jakob Schlappritzi</persName>.</note>
+<lb n="14"/>genandt, biß uff <date when="1561-12-25">ietzige nechst hin weihennechtenn</date> die inn der
+<lb n="15"/>güettigkait gesprochnen zwayhundert unnd zehenn guldin ge
+<lb break="no" n="16"/>dachts <persName ref="stadtasg-actors-1444">Niclauß Beckenn</persName> gelaßner witibenn unnd kinnder zuostellen
+<lb n="17"/>unnd bezallenn solle, welches euwer nachpeurlich erbietten
+<lb n="18"/>wihr domallenn unnd noch zu sonnderm dannck nemenden ge
+<lb break="no" n="19"/>fallenn angenomenn. Dieweyll wir dann inn
+<lb n="20"/>kain zweiffell stellenn, dann die bezallung werde obann
+<lb n="21"/>gezaigter maßenn onne lengern verzug gewißlich volgen
+<lb n="22"/>unnd dann die wittib unnd künder deßenn zu ierer eußer
+<lb break="no" n="23"/>stenn noth zum hechstenn bedirfftig, so ist unnßer
+<lb n="24"/>gnedig unnd nachpeurlichs annsinnenn unnd begerenn, ir
+<lb n="25"/>wellenndt bevelch gebenn unnd darann sein, darmit
+<lb n="26"/>gegennwirtigenn brieff zaigernn mehr gemelte zwayhundert
+<pb facs="StadtASG_Missive_830_2270.jpg" n="2"/>
+<lb n="27"/>unnd zehenn guldin gegenn beruertter quittung bey henn
+<lb break="no" n="28"/>diget unnd zuo gestelt werdenn. Das begerenn wihr
+<lb n="29"/>inn mehrerm nachpeurlichenn zuo erwiderenn unnd
+<lb n="30"/>sinnd euch gnedigenn unnd nachpeurlichenn willen zuo
+<lb n="31"/>erzaigenn genaigt. Datum denn <origDate when="1562-01-08">8 dentag ianuwarii
+<lb n="32"/>anno etc. 62</origDate>.
+<pb facs="StadtASG_Missive_830_2271.jpg" n="3"/>
+<pb facs="StadtASG_Missive_830_2272.jpg" n="4"/>
+<lb n="33"/>Den fürsichtgenn ersamen unnd weyßenn unßernn
+<lb n="34"/>besondernn liebenn unnd gutten nachpuren <orgName ref="stadtasg-actors-148" role="recipient">statthalter
+<lb n="35"/>klainn unnd groß rath der statt sant Gallenn</orgName> etc.
+</p>
+        </body>
+    </text>
+</TEI>

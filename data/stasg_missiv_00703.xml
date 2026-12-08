@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00703">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 703</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_703_1719/1720</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Vogt und Rat zu Elgg wenden sich im Namen ihres Bürgers Hans Vogler an Bürgermeister und Rat zu St. Gallen. Voglers Ehefrau sei eine Erbschaft in St. Gallen zugefallen. Sie bitten nun die St. Galler im Namen ihres Bürgers und ihrer Bürgerin, diesen keinen grossen Abzug zu machen. Sie bestätigen hiermit, dass ihre Herrschaft Zürich bei Erbfällen nicht mehr als den zehnten Pfennig fordern würde.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-5">Erbe</term>
+<term ref="stadtasg-keywords-429">Erbschaftssteuer</term>
+<term ref="stadtasg-keywords-297">Ehefrau</term>
+<term ref="stadtasg-keywords-54">Zehnt</term>
+<term ref="stadtasg-keywords-56">Urkunde</term>
+<term ref="stadtasg-keywords-263">Vogt</term> 
+<term ref="stadtasg-keywords-15">Unterstützung</term>               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-592">Vogt und Rat zu Elgg</orgName><placeName ref="stadtasg-places-291">Elgg</placeName>                    <date>1551-10-03</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-07-20</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_703_1719.JPG" n="1"/>
+<p>
+<lb n="1"/>Unser früntlich wyllig dienst zuvoran fromm veste fürsichtig
+<lb break="no" n="2"/>en wysen sonders günstigen lieben herren. <persName ref="stadtasg-actors-1406">Hans Vogler</persName>,
+<lb n="3"/>unser burger, hatt uns erscheynt, wie siner eefrowen ein erbfal
+<lb n="4"/>in üwer statt <placeName ref="stadtasg-places-38">sant Gallen</placeName> gefallen, deßhalben vons abzugs
+<lb n="5"/>wegen ime ein urkunde, wie einer in dem fal by uns zuo <origPlace ref="stadtasg-places-291">Elgow</origPlace>
+<lb n="6"/>gehalten wurde, und um fürdernus an üch, unser günstig herrn,
+<lb n="7"/>uns flyssig pittende, sich deren nottürfftig sin und hoffen ze
+<lb break="no" n="8"/>geniesen. Darum angesechen sollich sin zimlich pitt, dwyl
+<lb n="9"/>wyr ouch ime alß unserem lieben burgern zuo fürderung geneygt
+<lb n="10"/>sind. So sagen wir mitt diser unser briefflichen urkund, das
+<lb n="11"/>unser gnädig herren und obren von <placeName ref="stadtasg-places-32">Zürich</placeName> von denen, so von
+<lb n="12"/>uns und andren den iren uß irem gepiett erbfäll ziechend, dar
+<lb break="no" n="13"/>von den abzug nemen, namlich ye den zehenden pfenning und
+<lb n="14"/>nitt wytter von inen, noch niemands andren zuo abzug erfordret
+<lb n="15"/>wyrt. Unnd langt daruff an üwer ersam wyßheyt unser
+<lb n="16"/>dienstlich früntlich pitt, ir wellend den bemelten unseren burgern
+<lb n="17"/>und burgerin als guot from arm lütt in gnaden bedencken, sy bescheyd
+<lb break="no" n="18"/>enlich und früntlich halten. Das statt uns, wo es sich begäb, under
+<lb break="no" n="19"/>dienstlich und früntlich zuo beschulden. Datum <origDate when="1551-1003">sambstags nach sant
+<lb n="20"/>Michels tag anno etc. LIo</origDate>.
+<lb n="21"/>Euer ehrsam weisheit wylligen
+<lb n="22"/><orgName ref="stadtasg-actors-592" role="issuer">vogt und radt zuo
+<lb n="23"/>Elgow</orgName>.
+<pb facs="StadtASG_Missive_703_1720.JPG" n="2"/>
+<lb n="24"/>Denn fromen vesten fürnämen wysen
+<lb n="25"/><orgName ref="stadtasg-actors-148" role="recipient">burgermeyster und radt der statt sant
+<lb n="26"/>Gallen</orgName> unseren gunstigen herren.
+</p>
+        </body>
+    </text>
+</TEI>

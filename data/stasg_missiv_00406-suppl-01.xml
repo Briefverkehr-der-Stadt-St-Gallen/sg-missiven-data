@@ -46,7 +46,7 @@
                     <persName ref="stadtasg-actors-888">Hermann III. von Breitenlandenberg</persName><placeName ref="stadtasg-places-7">Konstanz</placeName>                    <date>1472-02-27</date>
                 </correspAction>
                 <correspAction type="received">
-                    <persName ref="stadtasg-actors-651">Ulrich Rösch</persName>               </correspAction>
+                    <persName ref="stadtasg-actors-651" evidence="external">Ulrich Rösch</persName>               </correspAction>
             </correspDesc>
         </profileDesc>
         <revisionDesc>

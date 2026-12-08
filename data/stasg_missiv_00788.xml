@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00788">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 788</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Die erwähnte <ref target="stasg_missiv_00788-suppl-01">Liste</ref> ist vorhanden. Zur Sache siehe auch die Missive Nr. <ref target="stasg_missiv_00787">787</ref>.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_788_2101/2106</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_788_2101/2106</idno><altIdentifier type="filename"><idno>stasg_missiv_00788-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc> 
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Statthalter, Vogt und Gericht zu Staufen schreiben an Bürgermeister und Rat zu St. Gallen im Fall des psychisch erkrankten St. Galler Stadtbürgers Bernhard Weber. Dieser soll durch einen St. Galler Boten, der bis nach Basel oder soweit es nötig ist, gesandt wird, in seine Heimatstadt zurückgebracht werden. Die durch den Kranken entstandenen Unkosten sind in einer beiliegenden Liste detailliert aufgeführt.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-53">Krankheit</term>
+<term ref="stadtasg-keywords-174">Rechnung</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-67">Bekleidung</term>
+<term ref="stadtasg-keywords-2">Geleit</term>
+<term ref="stadtasg-keywords-604">Beilage</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <orgName ref="stadtasg-actors-1524">Statthalter, Vogt und Gericht zu Staufen</orgName>                    <date>1558-11-14</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-10-19</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_788_2101.JPG" n="1"/>
+<p>
+<lb n="1"/>Ernvesten fürsichtigen ersamen unnd weyßenn
+<lb n="2"/>lieb herrn unnd guet freundt euch seyen unnser
+<lb n="3"/>freundtlich unnd guetwillige diennst voran. Auff euwer
+<lb n="4"/>uns gethan schreiben belanngen <persName ref="stadtasg-actors-1525">Bernnhart Webern</persName>, euwern
+<lb n="5"/>burger, so alhie was unbesündt worden, haben wir bessts
+<lb n="6"/>vleiß mit den ihenigen, denen man von bemelts <persName ref="stadtasg-actors-1525">Bernharten</persName>
+<lb n="7"/>wegen schuldig geweßen, in beysein euwers gesanndten
+<lb n="8"/>botten gehanndlet unnd abgerechnet, die er auch laut diß
+<lb n="9"/>beyligennden zedels, sampt was er ime für klayder ge
+<lb break="no" n="10"/>kaufft, wie ir zuesehen, entricht. Wir haben auch, weyl
+<lb n="11"/>gemelter <persName ref="stadtasg-actors-1525">Bernnhart</persName> seins weßenns alle tag ungleich, dar
+<lb break="no" n="12"/>durch vollicht ime botten gemelten <persName ref="stadtasg-actors-1525">Bernnharten</persName> hinuff zefiern
+<lb n="13"/>beschwerlichen sein möchte, auff sein beger unnsern botten
+<lb n="14"/>biz geen <placeName ref="stadtasg-places-133">Baßel</placeName> oder so weit er seinen nodwenndig vergönnt
+<lb n="15"/>unnd beglaitten lassen, unnd so wir euch nit allain in
+<lb n="16"/>solichem laidigen val besonnder in ander weg verner
+<lb n="17"/>zediennen gewüsst hetten, unnd noch wolten wir uns ieder
+<lb break="no" n="18"/>weiln willig finden haben lassen. Datum den <origDate when="1558-11-14">XIIIIten
+<lb n="19"/>novembris anno etc. LVIIIten</origDate>.
+<lb n="20"/><orgName ref="stadtasg-actors-1524" role="issuer">Statthalter vogt unnd
+<lb n="21"/>gericht zue Stauffenn</orgName>.
+<pb facs="StadtASG_Missive_788_2102.JPG" n="2"/>
+<pb facs="StadtASG_Missive_788_2105.jpg" n="3"/>
+<pb facs="StadtASG_Missive_788_2106.jpg" n="4"/>
+<lb n="22"/>Denn ernvesten fürsichtigen ersamen
+<lb n="23"/>unnd weißen <orgName ref="stadtasg-actors-148" role="recipient">burgermayster und ratth zue
+<lb n="24"/>sanct Gallen</orgName> unsern lieben herrn und guetten
+<lb n="25"/>freundenn.
+</p>
+        </body>
+    </text>
+</TEI>

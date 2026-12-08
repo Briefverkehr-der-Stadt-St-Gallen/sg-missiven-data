@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00738">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 738</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_738_1873/1876</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Zürich informieren Bürgermeister und Rat zu St. Gallen über eine angebliche Zusammenrottung von Soldaten in Konstanz. Gleichzeitig bitten sie die St. Galler, diese Information, welche erst gerüchtehalber die Runde macht, vertraulich abzuklären und ihnen Bescheid zu geben.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+    <term ref="stadtasg-keywords-364">Tagsatzung</term>
+<term ref="stadtasg-keywords-225">Kriegsgefahr</term>
+<term ref="stadtasg-keywords-254">Söldner</term>
+<term ref="stadtasg-keywords-95">Warnung</term>
+<term ref="stadtasg-keywords-366">Religion</term>
+<term ref="stadtasg-keywords-546">Vertraulich</term>
+<term ref="stadtasg-keywords-416">Adel</term>  
+<term ref="stadtasg-keywords-63">Gerücht</term>              </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName>                    <date>1554-11-15</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-05</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_738_1873.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig diennst sampt was wir eeren
+<lb n="2"/>liebs unnd guoz vermögennt zuovor from fürsichtig wyß
+<lb n="3"/>insonders guot fründt unnd gethrüwen lieben eidgnossen.
+<lb n="4"/>Unnder annderen thröw unnd warnungen langt uns an,
+<lb n="5"/>das inn kurzem zuo <placeName ref="stadtasg-places-7">Costanntz</placeName> ein namhaffte anzal
+<lb n="6"/>reysiger ankomen sollindt. Und zum anfanng desselbenn
+<lb n="7"/>schon etlich vom adel daselbs versamlungen unnd tag
+<lb break="no" n="8"/>leistungen haltind alles zuo trost unnd fürstannd unsern
+<lb n="9"/>eidtgnossen von den fünff orttenn unnd nachteil unns und
+<lb n="10"/>unnseren religions verwanndten. Wiewol wir nun
+<lb n="11"/>sollichem wenig gloubenn gebenndt, iedoch zuo merer
+<lb n="12"/>fürsorg unnd gewarsame bittenn wir üch unnser
+<lb n="13"/>gethrüw lieb eidtgnossenn ganntz früntlich, ir wellint
+<lb n="14"/>inn höchster geheimbd erkhonndigung unnd nachfrag haben,
+<lb n="15"/>was für kriegs rüstungen unnd anschlegen zuo <placeName ref="stadtasg-places-7">Costanntz</placeName>
+<lb n="16"/>unnd der ennden verhannden sygen, unnd uns desselben
+<lb n="17"/>zum fürderlichesten berichten, damit wir (so etwas vor
+<lb break="no" n="18"/>hannden) uff künfftigem tag <placeName ref="stadtasg-places-53">Baden</placeName> unnser glegenheit
+<lb n="19"/>nach unns dest fürer wüssint zuohalttenn. Mit dem
+<lb n="20"/>erpietenn, wo wir üch harwiderumb früntschafft
+<lb n="21"/>bewysen khönnen, söllenn ir unns guttwillig finden.
+<lb n="22"/>Dattum <origDate when="1554-11-15">donnstags den 15ten novembris anno etc
+<lb n="23"/>LIIIIo.</origDate>
+<lb n="24"/><orgName ref="stadtasg-actors-503" role="issuer">Burgermeister unnd
+<lb n="25"/>rath der statt Zürich</orgName>.
+<pb facs="StadtASG_Missive_738_1874.JPG" n="2"/>
+<pb facs="StadtASG_Missive_738_1875.JPG" n="3"/>
+<pb facs="StadtASG_Missive_738_1876.JPG" n="4"/>
+<lb n="26"/>Den fromen fürsichtigen ersamen und wysenn
+<lb n="27"/><orgName ref="stadtasg-actors-148" role="recipient">burgermeister unnd rath der statt sannt
+<lb n="28"/>Gallenn</orgName> unnsern besonnders guotten fründen
+<lb n="29"/>unnd gethrüwenn liebenn eydtgnossenn.
+</p>
+        </body>
+    </text>
+</TEI>

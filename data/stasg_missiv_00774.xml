@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00774">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 774</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_774_2047/2050</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Pfullendorf bitten Stadtammann und Richter des Stadtgerichts zu St. Gallen in Sachen des Stadtschreibers Hans Jakob Joch und seiner Ehefrau Barbara Mayer, welche Zuwendungen von ihrer Stiefmutter Anna Schlumpf gerichtlich erstreiten, um Verständnis, dass ihr Stadtschreiber aufgrund beruflicher Verpflichtungen nicht persönlich an der Verhandlung erscheinen könne. Sie bitten die St. Galler, die schriftlich gelieferten Unterlagen im Prozess zu berücksichtigen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-149">Rechtstag</term>
+<term ref="stadtasg-keywords-296">Stadtgericht</term>
+<term ref="stadtasg-keywords-210">Gefangenschaft</term>
+<term ref="stadtasg-keywords-159">Stadtschreiber</term>
+<term ref="stadtasg-keywords-314">Anwalt</term>
+<term ref="stadtasg-keywords-204">Richter</term>
+<term ref="stadtasg-keywords-478">Register</term>
+<term ref="stadtasg-keywords-21">Rechtshilfe</term>
+<term ref="stadtasg-keywords-444">Kläger</term>
+<term ref="stadtasg-keywords-126">Reichsstadt</term>
+<term ref="stadtasg-keywords-103">Urteil</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-535">Bürgermeister und Rat zu Pfullendorf</orgName>                    <date>1558-01-20</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_774_2047.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freunndtliche unnd guottwillige diennst sampt wünsch
+<lb break="no" n="2"/>unng aines freudenreichen glükhafften neuwen iars zu
+<lb break="no" n="3"/>voran ersamen unnd weisen sonnders lieben herrn
+<lb n="4"/>unnd freunnd. Nachdem unnser besonnder lieber unnd
+<lb n="5"/>getreuwer stattschreiber <persName ref="stadtasg-actors-1532">Hanns Jacob Joch</persName> von wegen
+<lb n="6"/>siner lieben husfrouwen <persName ref="stadtasg-actors-1531">Barbara Mayerin</persName> ain
+<lb n="7"/>rechtsvertigung ettlicher zusprüch unnd vorderungen
+<lb n="8"/>halben gegen weilunnd <persName ref="stadtasg-actors-1529">Anna Schlumpfin</persName>, <persName ref="stadtasg-actors-1249">Melchior
+<lb n="9"/>Gürttaners</persName> seligen unnd yez <persName ref="stadtasg-actors-1530">Ennderas Hoptlins</persName>
+<lb n="10"/>husfrouw gewesen, als irer steuffmuetter seligen
+<lb n="11"/>vor ainem ersamen rath der statt <placeName ref="stadtasg-places-38">sannt Gallen</placeName>
+<lb n="12"/>fürgenomen unnd geyebt der erst unnd annder
+<lb n="13"/>rechtstag, die er selbs personnlich erstannden gehalten
+<lb n="14"/>unnd ye letstlich für euer weisheit als stattgericht re
+<lb break="no" n="15"/>mittiert unnd gewisen worden alles innhalt und
+<lb n="16"/>vermog der remmission unnd weißung brieffen,
+<lb n="17"/>unnd dieweil nun lauth derselben remmission
+<lb n="18"/>brieffen innhalt alle notdurfft rechtenns innge
+<lb break="no" n="19"/>bracht unnd von euer weisheit darüber gepürlich, fürd
+<lb break="no" n="20"/>erlich unnd unverzogennlich recht ergeen unnd
+<lb n="21"/>enndtlich ußgesprochen werden soll, so ist doch
+<lb n="22"/>vermeltem unnserm stattschreiber von gmainer unser
+<lb n="23"/>statt obligennden eehaffter geschäfften halb, das
+<lb n="24"/>wir sein nit emberen noch erlouben künden, nit
+<lb n="25"/>moglich, sollich recht dizmals selbs personnlich ußze
+<lb break="no" n="26"/>fieren, sonnder damit sein wider parthey sich des
+<lb n="27"/>lanngen verzugs nit zubeclagen oder ime ettwas
+<lb n="28"/>unfuogsame zugemässen, hatt er ainen anwaldt
+<lb n="29"/>als unnsern geschwornen stattpotten mit volkom
+<lb break="no" n="30"/>ner macht unnd gwalth (wie sich gepürt), dises
+<lb n="31"/>recht in seinem namen zuvertretten, abgefertigt.
+<lb n="32"/>So nun ime unnsern stattschreiber hochs und
+<lb n="33"/>gros hieran gelegen unnd zubefangen, sein anwaldt
+<lb n="34"/>mechte seines geringen verstanndts sein vernemes
+<lb n="35"/>notdurfft rechtenns usserhalb der vor rath
+<lb n="36"/>ußganngen urttel unnd remmission brieffen,
+<lb n="37"/>darinnen ime zu seiner defennssion unnd be
+<lb break="no" n="38"/>schärung sein fürwanndt nit gnuogsam ange
+<pb facs="StadtASG_Missive_774_2048.JPG" n="2"/>
+<lb break="no" n="39"/>regt ußgefiert, zudem sein nachred als clegern
+<lb n="40"/>im remission brieff nit unnerloupt desselbig
+<lb n="41"/>vor euer weisheit zerepettieren unnd wider äffern,
+<lb n="42"/>hatt er euer weisheit als den richtern allain zu besserm
+<lb n="43"/>unnderricht seiner vorderung unnd vorbeschechen
+<lb n="44"/>rechtlichen fürbrinngens ain vorgriff unnd ver
+<lb break="no" n="45"/>zaichnus stellen lassen, unns hierüber inne seines
+<lb n="46"/>personnlichen nit erscheinens obgemelter eehafft
+<lb break="no" n="47"/>licher ursachen zuenndtschuldigen unnd an euer weisheit
+<lb n="48"/>mit fürpitt, die wir ime zu seiner wolfarth
+<lb n="49"/>unnd der pillichait nach nit verwagern söllen,
+<lb n="50"/>zuerschiessen gepetten ouch gannz guottwillig ver
+<lb break="no" n="51"/>mogen. Lanngt derhalb unnser freundtlich an
+<lb break="no" n="52"/>synnen unnd pitten an euer weisheit, gedachten unsern
+<lb n="53"/>stattschreiber sines abwesens angeregter ver
+<lb break="no" n="54"/>hinderung unnserer unnd gmainer statt
+<lb n="55"/>geschäfften halb enndtschuldigt haben, ime fürd
+<lb break="no" n="56"/>erlich gepürlich unnd unnverzogen recht aller
+<lb n="57"/>pillichait nachergeen, deßgleichen sinen gestölten
+<lb n="58"/>schrefftlichen unnderricht der in urttel unnd
+<lb n="59"/>remission brieffen versumpten puncten (wie oben
+<lb n="60"/>angeregt) rechtenlich in schrifften siner erhaisch
+<lb break="no" n="61"/>ennden defennssif unnd notdurfft nach einlegen
+<lb n="62"/>unnd verhörn, damit er im rechten nit verkürzt
+<lb n="63"/>unnd im fal (das er sich nit versicht) die enndt
+<lb break="no" n="64"/>urtel dizmals nit ervolgen würde, den hafft
+<lb n="65"/>in crefften beleiben unnd bis zuererdterung
+<lb n="66"/>seines rechtens nit relaxieren noch endtschlahen
+<lb n="67"/>lassen, darumb er dann allain hie nur zum
+<lb n="68"/>hafft oder hab unnd guot unnd nit zu den per
+<lb break="no" n="69"/>sonen geclagt unnd yetz, wie hievor ouch beschechen,
+<lb n="70"/>euer weisheit von richterlichs ampts wegen den hafft
+<lb n="71"/>nit zerelaxiern berüefft, unnd pitt und welle
+<lb n="72"/>euer weisheit als liebhaber aller pillich und gerechtigkeit
+<pb facs="StadtASG_Missive_774_2049.JPG" n="3"/>
+<lb n="73"/>sich hierinnen gegen dem unnsern dermassen halten
+<lb n="74"/>unnd erzaigen, wie wir in dergleichen sachen ouch
+<lb n="75"/>thun wöllen, empieten wir unns allzeit zuer
+<lb break="no" n="76"/>widern unnd zuvergleichen. Datum den <origDate when="1558-01-20">20ten.
+<lb n="77"/>iannuarii anno etc LVIII</origDate>.
+<lb n="78"/><orgName ref="stadtasg-actors-535" role="issuer">Burgermaister unnd rath des
+<lb n="79"/>hailigen reychsstatt Pfulendorff</orgName>.
+<pb facs="StadtASG_Missive_774_2050.JPG" n="4"/>
+<lb n="80"/>Den ersamen unnd weysen <orgName ref="stadtasg-actors-148" role="recipient">stattamann ampts
+<lb break="no" n="81"/>tragern unnd richtern des stattgrichtz zuo sant
+<lb n="82"/>Gallen</orgName> unnsern insonnders lieben herren
+<lb n="83"/>unnd freunnden.
+</p>
+        </body>
+    </text>
+</TEI>

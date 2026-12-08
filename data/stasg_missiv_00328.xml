@@ -65,8 +65,8 @@
         <body>
             <pb facs="StadtASG_Missive_328_661.JPG" n="1"/>
 <p>
-<lb n="1"/>Den fürsichtigen und wisen <orgName ref="stadtasg-actors-148">burgermaister und rate zuo sant Gallen</orgName> minen gnaedigen
-<lb n="2"/>hern enbiet ich <persName ref="stadtasg-actors-623">Uolrich Spaet</persName> von <placeName ref="stadtasg-places-87">Roschach</placeName> min willig dienst. Üwer schriben,
+<lb n="1"/>Den fürsichtigen und wisen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister und rate zuo sant Gallen</orgName> minen gnaedigen
+<lb n="2"/>hern enbiet ich <persName ref="stadtasg-actors-623" role="issuer">Uolrich Spaet</persName> von <placeName ref="stadtasg-places-87">Roschach</placeName> min willig dienst. Üwer schriben,
 <lb n="3"/>so ir mir geton hand, als von der stoes und irrung wegen, so dann 
 <lb n="4"/><persName ref="stadtasg-actors-624">Hans Zerenhoch</persName> und ich von ains zuospruchs wegen mit ain andren habent,
 <lb n="5"/>mir üwer wishait uff den aid gebiet, den zechenden nit zuo minen handen

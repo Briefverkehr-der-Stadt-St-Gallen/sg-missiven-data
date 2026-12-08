@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00684">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 684</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Zum Datum: Im Text "anno domini MDXLVIII" (1548). Es handelt sich wohl um einen Schreibfehler des Sekretärs. Das ebenfalls genannte dritte Regierungsjahr Eduards VI. ("regni vero nostri tertio") verweist auf 1549, da Eduard am 28. Januar 1547 den Thron bestieg. Rückvermerk: "Königs Eduardi auss Engellandt etc. schriben, anno 1549."" Zur Sache siehe auch die Missive Nr. <ref target="stasg_missiv_00685">685</ref>, mit dem Antwortentwurf von St. Gallen.</p></note></notesStmt>
+                        <!--Stand 13.5.26 (AM): die Missive Nr. 685 ist noch nicht fertig transkribiert und konvertiert.-->
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_684_1637/1638</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Edward VI. Tudor, König von England, teilt Bürgermeister und Rat zu St. Gallen mit, dass er seinem Gesandten Christopher Mont eine Vollmacht zu Verhandlungen erteilt hat.</p>            </abstract>
+            <langUsage>
+                <language ident="lat">Latein</language>            </langUsage>
+            <textClass>
+<keywords>
+    <term ref="stadtasg-keywords-183">König</term>
+    <term ref="stadtasg-keywords-347">Majestät</term>
+    <term ref="stadtasg-keywords-12">Gesandter</term>
+    <term ref="stadtasg-keywords-231">Gesandtschaft</term>
+    <term ref="stadtasg-keywords-283">Vollmacht</term>
+    <term ref="stadtasg-keywords-87">Empfehlung</term>
+    <term ref="stadtasg-keywords-366">Religion</term>
+    <term ref="stadtasg-keywords-468">Glaubensgenosse</term>
+    <term ref="stadtasg-keywords-467">Christentum</term>
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1363">Eduard VI.</persName><placeName ref="stadtasg-places-477">Westminster</placeName>                    <date>1549-10-20</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-04-29</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_684_1637.JPG" n="1"/>
+<p>
+<lb n="1"/><persName ref="stadtasg-actors-1363" role="issuer">Edwardus sextus</persName> dei gratia <placeName ref="stadtasg-places-376">Angliae</placeName>, <placeName ref="stadtasg-places-131">Franciae</placeName><note>Kontext: Frankreich bezieht sich auf den titularen Anspruch der englischen Krone auf den französischen Thron, den die englischen Könige seit Eduard III. (1340) hatten. Faktisch besass England 1549 nur noch Calais auf französischem Boden; der Titel war rein symbolisch.</note> <placeName ref="stadtasg-places-478">Hiberniaeque</placeName> rex, fidei defensor anglicanaeque et
+<lb n="2"/>hibernicae ecclesię supremum in terris caput etc. Magnificis atque strenuis viris dominis <orgName ref="stadtasg-actors-148" role="recipient">Sanctogallensibus</orgName>
+<lb n="3"/>amicis nostris plurimum dilectis salutem. Postquam regnorum nostrorum avito hereditariorque iure gubernacula susce
+<lb break="no" n="4"/>pimus, nihil potius aut maiori curae nobis fuit, quam ut eorum principum amicitias nobis conciliaremus et
+<lb n="5"/>tenacissime conservaremus, qui foelicissimae recordationis serenissimo parenti nostro<note>Gemeint ist der verstorbene Vater König <persName ref="stadtasg-actors-1121">Heinrich VIII.</persName>.</note> erant quam maxime chari, quorum
+<lb n="6"/>numero, quum nobilissimam strenuissimamque istam nationem vestram, quoad vixit, semper habuerit, non
+<lb n="7"/>possumus et nos quoque cumque non vehementer vos amare plurimique amicitiam vestram facere, ob id magis, quod ex fidelis
+<lb n="8"/>atque dilecti familiaris nostri <persName ref="stadtasg-actors-1365">Christophori Mont</persName> crebris literis intellexerimus amicum vestrum erga nos ani
+<lb break="no" n="9"/>mum et promptam de nobis benemerendi voluntatem. Ad hoc etiam accedit mutuus quidam christiane
+<lb n="10"/>religionis veraeque pietatis consensus, qui amicitiam hanc nostram cum deo coniunctiorem debet efficere. Ob
+<lb n="11"/>egregium itaque et benevolum vestrum erga nos animum habemus vobis ingentes gratias, cuius vicissitudinem in
+<lb n="12"/>nobis data occasione vos semper experiemini. In mandatis itaque dedimus eidem familiari nostro, ut qui
+<lb n="13"/>ex corde vos salutet, de nostro affectu et benevolentia plura referat aliaque nonnulla, quae vobis nunc
+<lb n="14"/>declaranda esse putavimus, nostro nomine exponat. Vos igitur impense rogamus, ut loquenti illi
+<lb n="15"/>certam indubiamque fidem habere velitis, et bene valeatis. Ex regia nostra <origPlace ref="stadtasg-places-477">Westmonasterii</origPlace>, die <origDate when="1549-10-20">XX.
+<lb n="16"/>octobris, anno domini MDXLVIII, regni vero nostri tertio</origDate>.
+<lb n="17"/>Vester bonus amicus
+<lb n="18"/><persName ref="stadtasg-actors-1363" role="issuer">Edward</persName>.
+<lb n="19"/><persName ref="stadtasg-actors-1364">Petrus Vannes</persName>
+<pb facs="StadtASG_Missive_684_1638.JPG" n="2"/>
+<lb n="20"/>Magnificis atque strenuis viris dominis <orgName ref="stadtasg-actors-148" role="recipient">Sanctogallensibus</orgName>
+<lb n="21"/>amicis nostris charissimis.
+</p>
+        </body>
+    </text>
+</TEI>

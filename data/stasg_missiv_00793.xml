@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00793">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 793</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00734">734</ref> mit Beilagen, <ref target="stasg_missiv_00745">745</ref> und <ref target="stasg_missiv_00813">813</ref>.</p></note></notesStmt> 
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_793_2121/2124</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Johann Gisler von Uri, Landvogt im Rheintal, schreibt an Bürgermeister und Rat zu St. Gallen in der Streitsache von Junker Wolf von Kalchenried, genannt Grübel, Vogt in Fußach, gegen Leonhard Beck von Beckenstein in Augsburg. Gisler informiert die St. Galler über den eidgenössischen Abschied, dass in dieser Streitsache weitere Kundschaften eingeholten werden sollen. Am Dienstag in den Osterfeiertagen werde deshalb auf Begehren des Junker Wolf eine Kundschaft in St. Gallen stattfinden. Die St. Galler werden gebeten, dem Begehrenden schriftlich zu antworten.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-22">Konflikt</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-328">Eidgenössischer Abschied</term>
+<term ref="stadtasg-keywords-323">Junker</term>
+<term ref="stadtasg-keywords-187">Kundschaft</term>
+<term ref="stadtasg-keywords-319">Landvogt</term>
+<term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+<term ref="stadtasg-keywords-263">Vogt</term>
+<term ref="stadtasg-keywords-314">Anwalt</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1457">Johann Gisler</persName><placeName ref="stadtasg-places-88">Rheineck</placeName>                    <date>1559-03-25</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-12</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_793_2121.jpg" n="1"/>
+<p>
+<lb n="1"/>Eerenvest fromm fürsichtig ersam und wyß sonders
+<lb n="2"/>günstig lieb herren und guott fründt min früntlich
+<lb n="3"/>und guottwillig dienst sind üch mit erbiettung aller eeren
+<lb n="4"/>liebs und guotts yederzit zuovor bereytt. Nach dem sich
+<lb n="5"/>nun ein langwiriger span gehalten zwüschent iunckher
+<lb n="6"/><persName ref="stadtasg-actors-1456">Wolffen von Kalchenried, genannt Grübel</persName>, vogt zuo
+<lb n="7"/><placeName ref="stadtasg-places-105">Fuossach</placeName>, und dem herren <persName ref="stadtasg-actors-1449">von Beckenstein</persName> von <placeName ref="stadtasg-places-135">Augspurg</placeName>,
+<lb n="8"/>wie yr dessen (als ich one zwyffel) nun mer zum theil
+<lb n="9"/>gnuogsam bericht sind, darinne ich beiden theylen als
+<lb n="10"/>umb den houpthandel yrs haltenden spans der ansprach
+<lb n="11"/>halb, so gesagter iunckher <persName ref="stadtasg-actors-1456">von Kalchenried</persName> wider denn
+<lb n="12"/>herren <persName ref="stadtasg-actors-1449">von Beckenstein</persName> fürtt, vermög miner gnedigen
+<lb n="13"/>herren der <orgName ref="stadtasg-actors-1458">acht ortten</orgName> iüngst ußgangen abscheid zuo
+<lb n="14"/><placeName ref="stadtasg-places-53">Baden</placeName> vergünstigett wytter kuntschaft rechtlicher
+<lb n="15"/>form uff zenemmen etc. und ouch deßhalb uff
+<lb n="16"/>anrüffen iunckher <persName ref="stadtasg-actors-1456">Wolffen von Kalchenrieds</persName> ich dem
+<lb n="17"/>herren <persName ref="stadtasg-actors-1449">von Beckenstein</persName> by eignem leuffers botten genn
+<lb n="18"/><placeName ref="stadtasg-places-135">Augspurg</placeName> zuo geschriben, das iunckher <persName ref="stadtasg-actors-1456">Wolff</persName> oder
+<lb n="19"/>sin anwalt uff yetz nöchst <date when="1559-03-28">zinstag in oster firttagen</date>
+<lb n="20"/>by üch erschinen werd und begern in beruortter sach
+<lb n="21"/>kuntschaft wider ynne rechtlich uff zuo tryben, möge
+<lb n="22"/>deshalb er <persName ref="stadtasg-actors-1449">von Beckenstein</persName> daselpst uff ernempten tag
+<lb n="23"/>erschinen oder sin anwalt dahin schicken, dan der
+<lb n="24"/>iunckher <persName ref="stadtasg-actors-1456">von Kalchenried</persName> ymme damit zuo innemmen
+<lb n="25"/>sölicher kuntschaft verkünt haben wölle etc. Langt
+<lb n="26"/>deshalb an üch min günstig herren min früntlich
+<lb n="27"/>und dienstlich bitt, yr wöllen dem begerenden
+<lb n="28"/>harinne kuntschaft der warheitt zuo fürderung
+<lb n="29"/>des rechts nach form der rechten guettigklich gevolgen
+<lb n="30"/>lassen und schrifftlichen mittheylen, wie dan
+<pb facs="StadtASG_Missive_793_2122.jpg" n="2"/>
+<lb n="31"/>ich one zwyffel yr die gerechtigkeit zuo fürdern gantz
+<lb n="32"/>wol geneigt. Mich hiemit zuo üwern diensten bevelchende
+<lb n="33"/>und gott bittend, er üch in sinen gnaden glückseligklich
+<lb n="34"/>bewaren wölle. Datum zuo <origPlace ref="stadtasg-places-88">Rinegck</origPlace> uff <origDate when="1559-03-25">oster samp
+<lb break="no" n="35"/>stag anno domini etc. 1559</origDate>.
+<lb n="36"/>Üwer ersam wyshait
+<lb n="37"/>williger
+<lb n="38"/><persName ref="stadtasg-actors-1457" role="issuer">Johans Gißler von Ury</persName>,
+<lb n="39"/>yetz landtvogt im
+<lb n="40"/><placeName ref="stadtasg-places-64">Rinthal</placeName>.
+<pb facs="StadtASG_Missive_793_2123.jpg" n="3"/>
+<pb facs="StadtASG_Missive_793_2124.jpg" n="4"/>
+<lb n="41"/>Den erenvesten frommen fürsicht
+<lb break="no" n="42"/>igen und wysen herren <orgName ref="stadtasg-actors-148" role="recipient">burger
+<lb break="no" n="43"/>meister unf rhat der stat santt
+<lb n="44"/>Gallen</orgName> minen sonders günstigen
+<lb n="45"/>lieben herren und guotten fründen.
+</p>
+        </body>
+    </text>
+</TEI>

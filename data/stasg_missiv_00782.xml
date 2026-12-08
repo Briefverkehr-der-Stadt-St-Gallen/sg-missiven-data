@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00782">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 782</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Zur Sache siehe auch die Missive Nr. <ref target="stasg_missiv_00781">781</ref>.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_782_2079/2082</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Überlingen bitten Bürgermeister und Rat zu St. Gallen in der Erbsache ihrer Mitbürgerin Elisabeth Hunlin, der Gattin von Jörg Angelmüller, Zeiger des Briefs, um Unterstützung. Sie und ihre Angehörigen hätten Anspruch auf das Erbe des in Frankreich verstorbenen Hauptmanns Hans Hunlin von Lindau, welches von den St. Galler Bürgern Zollikofer an sich gezogen wurde. Die Zollikofer haben trotz eines gefällten Urteils zugunsten der Hunlin das Erbe nicht übergeben, und es sei den Hunlin dadurch jahrelang auch Zins entgangen. Die Überlinger fordern die St. Galler dazu auf, dem Urteil Nachachtung zu verschaffen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+    <term ref="stadtasg-keywords-5">Erbe</term>
+<term ref="stadtasg-keywords-103">Urteil</term>
+<term ref="stadtasg-keywords-318">Schuld</term>
+<term ref="stadtasg-keywords-557">Sekretsiegel</term>
+<term ref="stadtasg-keywords-10">Zins</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+<term ref="stadtasg-keywords-474">Hauptmann</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-263">Vogt</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-68">Bürgermeister und Rat zu Überlingen</orgName>                    <date>1558-07-16</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-10-05</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_782_2079.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freunndtlich dienst und was wir liebs unnd guts ver
+<lb break="no" n="2"/>mögen zuvor ersammen unnd weysen besonnders lieben unnd
+<lb n="3"/>guten freunnd. Unns hatt unnser
+<lb n="4"/>mitburgerin <persName ref="stadtasg-actors-1512">Elisabetha Huenlin</persName>, <persName ref="stadtasg-actors-1513" role="testis">Jörgen Angelmüllers</persName>,
+<lb n="5"/>zaigern diz eeliche hausfraw, mit sampt irn verordneten
+<lb n="6"/>vögt unnd phlegern bericht unnd zuerkennen gegeben, wie
+<lb break="no" n="7"/>wol sie unnd ire mitverwanndten, weylunnd hauptman
+<lb n="8"/><persName ref="stadtasg-actors-1514">Hannsen Huenlins</persName> von <placeName ref="stadtasg-places-24">Lindaw</placeName> seligen gemaine erben, dess
+<lb n="9"/>erbfahls halben, so gemelter <persName ref="stadtasg-actors-1514">Huenlin</persName> inn <placeName ref="stadtasg-places-131">Frannckhreich</placeName> hinder
+<lb n="10"/>ime verlassen unnd euer ersam wyshait mitburger die Zolligkhover<note><persName ref="stadtasg-actors-1511">Christof Zollikofer</persName> und <persName ref="stadtasg-actors-1510">Lienhard Zollikofer</persName>.</note>
+<lb n="11"/>wechselweyse zuhannden gezogen, vor euer ersam wyshait gegen bemelten
+<lb n="12"/>Zolligkhovern inn rechtlicher anvorderung gestannden unnd
+<lb n="13"/>alldo ain rechtmessig urthail ausgesprochen unnd erganngen,
+<lb n="14"/>wie es mit erlegunng beruerts erbfahls unnd hinausgebung
+<lb n="15"/>der obligationen allerenndts gehalten werden sölle, alles
+<lb n="16"/>vermög unnd innhalt dess urthailbrieffs, so sie derhalben unnder
+<lb n="17"/>euer ersam wyshait secret innsigel beyhannden. So haben
+<lb n="18"/>doch aber sie unnd ir eewürt neben anndern irn mitverwandten
+<lb n="19"/>erben beruerten erbfahl von inen den Zolligkhovern bisher nit
+<lb n="20"/>erlanngen mögen, sonnder desselben neben dem verlust dess
+<lb n="21"/>interesse, dessen sie wol geniessen könnden, ettliche iar entrathen
+<lb n="22"/>unnd empören muessen, unnd
+<lb n="23"/>unns demnach umb diss unnser fürschrifft an euer ersam wyshait ganz
+<lb n="24"/>getrunngennlich angerüffen unnd gepetten, welche wir
+<lb n="25"/>ir zugethaner burgerlicher verwanndtnus nach pillicher weyse
+<lb n="26"/>nit zuverwägern genisst. Dieweyl
+<lb n="27"/>wir nun nit zweyveln, euer ersam wyshait seyen nit gesynnt, irn
+<lb n="28"/>mitburgern zugestatten, iemanndts das sein, so ime orden
+<lb break="no" n="29"/>licher und rechtsmessiger weyse zugehörig, zusperren unnd
+<lb n="30"/>vorzuhalten. So ersuchen wir dem allein
+<lb n="31"/>nach euer ersam wyshait ganntz freundtlich, sie wöllen ire mitburger die
+<pb facs="StadtASG_Missive_782_2080.JPG" n="2"/>
+<lb n="32"/>Zolligkhover guetlich dahin weysen unnd halten, gemelter unnserer
+<lb n="33"/>mitburgerin ir angepürennde erbschafft innhalt verganngner
+<lb n="34"/>urthail zusteen unnd widerfaren zulassen, auch darneben irem
+<lb n="35"/>eewurt alls irem gevollmechtigten anwald diss hilff unnd
+<lb n="36"/>befürderung beweysen, damit er dennselben
+<lb n="37"/>mit wenigstem uffhalten unnd costen von inen erlanngen
+<lb n="38"/>unnd zuhannden pringen mög. Darynnen wöllen
+<lb n="39"/>sich nun euer ersam wyshait nach unnserm sonndern vertrawen unnd
+<lb n="40"/>damit sich unnser mitburgerin diser unnser fürschrift frucht
+<lb break="no" n="41"/>barlich zuerfröwen hab, willfarig erweysen. Das
+<lb n="42"/>umb euer ersam wyshait alls unnser besonnder lieb unnd gut freund
+<lb n="43"/>erpietten wir unns inn dergleichen unnd mererm allzeit
+<lb n="44"/>gutwillig zuverdienen. Datum den <origDate when="1558-07-16">16 tag
+<lb n="45"/>iulii anno etc. 58</origDate>.
+<lb n="46"/><orgName ref="stadtasg-actors-68" role="issuer">Burgermaister unnd rath
+<lb n="47"/>der statt Überlingen</orgName>.
+<pb facs="StadtASG_Missive_782_2081.jpg" n="3"/>
+<pb facs="StadtASG_Missive_782_2082.jpg" n="4"/>
+<lb n="48"/>Den fursichtigen ersamen unnd weysen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister
+<lb n="49"/>unnd rath der statt sannt Gallen</orgName> unnsern besondern
+<lb n="50"/>lieben unnd gueten freunnden.
+</p>
+        </body>
+    </text>
+</TEI>

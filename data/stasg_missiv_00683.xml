@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00683">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 683</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_683_1633/1636</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Melchior Guldin, genannt Glaser aus St. Gallen, sendet Bürgermeister und Rat zu St. Gallen ein Probestück seiner Handwerkskunst, der Glasmalerei.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+<keywords>
+    <term ref="stadtasg-keywords-351">Handwerk</term>
+    <term ref="stadtasg-keywords-322">Geselle</term>
+    <term ref="stadtasg-keywords-359">Meister</term>
+    <term ref="stadtasg-keywords-548">Geschenk</term>
+    <term ref="stadtasg-keywords-316">Obrigkeit</term>
+    <term ref="stadtasg-keywords-123">Untertan</term>
+    <term ref="stadtasg-keywords-86">Schutz</term>
+    <term ref="stadtasg-keywords-527">Vater</term>
+    <term ref="stadtasg-keywords-585">Mutter</term>
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1372">Melchior Guldin</persName><placeName ref="stadtasg-places-133">Basel</placeName>                    <date>1549-10-17</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-05-05</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_683_1633.JPG" n="1"/>
+<p>
+<lb n="1"/>Min underthenig wilig und gehorsam dienst mit erbietung aller liebe
+<lb n="2"/>trüw und gehorsame ouch alles so ich an lyb und gut vermag zuvoran from
+<lb n="3"/>fürsichtig ersam und wysen insonders min gnedig liebe herren und getrüwen
+<lb n="4"/>väter. Es möcht on zwyffel euer ersam wyßheit verwunderen, warumb ich als ein
+<lb n="5"/>schlechter iunger und unervarner gsel an euer ersam wyßheit zeschryben mich under
+<lb break="no" n="6"/>wunden hette, der doch an alter, verstand, erfarung oder sunst an anderen derglichen
+<lb n="7"/>dingen kein ansächen oder achtung habe, das gar bilich diß min schryben nit on
+<lb n="8"/>ursach mer für ein freffel dan eer erbietung und gegen euer ersam wyßheit wilyger
+<lb n="9"/>underthenigkeit mocht geachtet und gehalten werden, ia so ichs alles by
+<lb n="10"/>mir selbs erwig, find ich minem verstand und kleinfiegen wesen in keinen
+<lb n="11"/>weg zuston und geburen, euer ersam wyßheit mit minen küntlichen <note>chundlich = kärglich, kümmerlich.</note> und geringen
+<lb n="12"/>schryben anzestrengen, die wil ich nit unwüsend bin, das euer ersam wyßheit vil
+<lb n="13"/>mit anderen höcher und gröseren geschefften und hendlen beladen ist. Doch
+<lb n="14"/>aber so ichs wütters min liebes vatterland und euer ersam wyßheit geneiten wilen
+<lb n="15"/>gegen iren underthonen ouch den geringsten vermißen, kan ich nit be
+<lb break="no" n="16"/>finden, das mich von dißem gegenwürtigen schryben möchte abwendig machen,
+<lb n="17"/>dan ich euer ersam wyßheit geneigt und gnädig hertz nit allein gegen minen vor
+<lb break="no" n="18"/>elteren, vatter und mutter, sunder ouch gegen mir kleinfügen inn allen
+<lb n="19"/>vetterlichen trüwen schutz und schirm gespürt und erfaren habe, welches mich
+<lb n="20"/>bilich zu demut und undertenigkeit ouch des lybs und gutz gegen euer ersam wyßhait
+<lb n="21"/>voran, darnach ouch gegen minem aller liebsten vatterland verbindung
+<lb n="22"/>reitzen söle. Und die wil ich yetz mols lybs halber abwesen bin und (wie bilich)
+<lb n="23"/>uff minem handwerckt, so ich von minem lieben vatter gelernet und mich
+<lb n="24"/>ietz under winden, durch gott und minen meister das glaßmolen zuleren
+<lb n="25"/>und mich etliche ior verbunden hab, hab ich denocht euer ersam wyßhait gedechtnus
+<lb n="26"/>nit ußgeschlagen, dan das ich offt mollen gedoch, wie ich min underthenig
+<lb n="27"/>gehorsame dienschafft und gut willig gemüt mit etwas anzeigens be
+<lb break="no" n="28"/>wyse, dardurch euer ersam wyßheit verstünd, mit was wilen doch min hertz gegen
+<lb n="29"/>ir gesinet were, hab aber doch nüt anders finden könen, das ich vermeint,
+<lb n="30"/>euer ersam wyßhait angenemer zesin und mir ouch baß gezimet, dan so ich euer ersam wyßhait
+<lb n="31"/>tat loblicher und von alter har erlangt, ouch bißhar nit eer und rum
+<lb n="32"/>gebrucht und gefurt eren zeichen als das erste muster und prob mines
+<lb n="33"/>lernens zuschickte, darus euer ersam wyßheit beide minen besten flys und undertenig
+<lb n="34"/>gemüt ouch hiemit uß kleinen das gröser nach meinen alerbesten
+<lb n="35"/>vermöge
+<pb facs="StadtASG_Missive_683_1634.JPG" n="2"/>
+<pb facs="StadtASG_Missive_683_1635.JPG" n="3"/>
+<lb n="36"/>vermögen abnemen und erkenen möchte. Unnd wiewol mir unver
+<lb break="no" n="37"/>borgen und unverhalten ist, dises min gab schlecht und gering sin ouch
+<lb n="38"/>ouch weniger dan, das sy euer ersam wyßheit vereerung wyß zugeschickt werde,
+<lb n="39"/>doch aber vertröst mich euer wyßheit angeborne frintlichkeit, welcher art und
+<lb n="40"/>natur ist, alles das ienig, so von geneitem und wol meinenden hertzen
+<lb n="41"/>got, obs schon gering und unachtbar ist, doch in gutem als für groß und
+<lb n="42"/>ettwas ansechlichs uff zenemen. Darumb ersame günstege, gebiedtende
+<lb n="43"/>lieben herren und getrüwen liebe vätteren ist min underthenig, demütig
+<lb n="44"/>und frintlich bit, euer ersam wyßheit wele diß min erste muster und prob frintlich
+<lb n="45"/>uffnemen, und so etwas gefelt oder un zierlich dorin befunden würde,
+<lb n="46"/>das selbig mir nit zu argem rechnen, sunder noch minen lerioren und
+<lb n="47"/>der iugend zu geben und hiemit min dienbarkeit erzeigen in besten gefalen
+<lb n="48"/>laßen, gutter zuversycht, es sole von tag zu tag gebesert werden, dan so ich
+<lb n="49"/>erfaren mit diser gab, euer ersam wyßheit kein mißfalen gethun haben, wirt
+<lb n="50"/>es ein ursach sin, das ich mich zu meren dienstbarkeit und emsiger
+<lb n="51"/>lernen hernoch beflysen wil und nütt underlaßen, dardurch ich verhoff,
+<lb n="52"/>euer ersam wyßheit zum hösten gedient sin, darmit ich euer ersam wyßheit stat ein zier
+<lb n="53"/>und minem lieben vatter ein er sin möge. Nit mer dan gott der almechtig
+<lb n="54"/>wöle euer ersam wyßheit mit sinen gnaden vätterlich regieren und erhalten, deren ich
+<lb n="55"/>mich sampt demm einen zum trüwlichesten wil alwegen befolen haben.
+<lb n="56"/>Geben zu <origPlace ref="stadtasg-places-133">Basel</origPlace>, den <origDate when="1549-10-17">17 tag octobris im 1549 iare etc.</origDate>
+<lb n="57"/>Euer ersam weißheit allzeit under
+<lb break="no" n="58"/>theniger und gehorsamer
+<lb n="59"/><persName ref="stadtasg-actors-1372" role="issuer">Mölcher Guldi</persName>, so
+<lb n="60"/>man nempt glaser
+<lb n="61"/>von <placeName ref="stadtasg-places-38">sanct Gallen</placeName>.
+<pb facs="StadtASG_Missive_683_1636.JPG" n="4"/>
+<lb n="62"/>Den fromen fürsichtigen ersamen
+<lb n="63"/>und wyßen <orgName ref="stadtasg-actors-148" role="recipient">burgermeister und rath
+<lb n="64"/>der stadt s. Gallen</orgName> minen in
+<lb break="no" n="65"/>sonders günstigen und gebietenden
+<lb n="66"/>lieben herren und getrüwen
+<lb n="67"/>vätterenn <placeName ref="stadtasg-places-38">s. Gallen</placeName>.
+</p>
+        </body>
+    </text>
+</TEI>

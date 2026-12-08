@@ -5,6 +5,34 @@ Jeden Monat zeigen wir ein Highlight aus unserer Edition und vermitteln einen ku
 
 2026
 
+Dezember:
+[[PDF](resources/pdfs/Sonderegger_Profit_und_Politik_mit_Wein_04-12-2026.pdf)]
+Missive Nr. 3815 (in Bearbeitung, Missive ist noch nicht ediert)
+
+November:
+[[PDF](resources/pdfs/Stadelmann_Viehseuche_oder_falsches_Geruecht_06-11-2026.pdf)]
+[[Missive Nr. 4057](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_04057)]
+
+Oktober: Als das St.Galler Spital Hans Riederer den Hof kündigte
+[[PDF](resources/pdfs/Sonderegger_Hofkuendigung_02-10-2026.pdf)]
+[[Missive Nr. 86](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_00086)]
+
+September: Abwesende Väter. Die Stadt springt ein
+[[PDF](resources/pdfs/Schoeb_Abwesende_Vaeter_04-09-2026.pdf)]
+[[Missive Nr. 574](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_00574)]
+
+August: Auf Friedensmission während der französischen Religionskriege
+[[PDF](resources/pdfs/Weidenmann_Friedensmission_07-08-2026.pdf)]
+[[Missive Nr. 1034](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_01034)]
+
+Juli: Aufstand! Unzufriedene Stadtbürger drohen der Obrigkeit während der Reformation
+[[PDF](resources/pdfs/Stadelmann_Aufstand_03-07-2026.pdf)]
+[[Missive Nr. 589](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_00589)]
+
+Juni: Es brennt!
+[[PDF](resources/pdfs/Schoeb_Es_brennt_05-06-2026.pdf)]
+[[Missive Nr. 1040](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_01040)]
+
 Mai: Der Nürnberger Bote, in der Donau ertrunken
 [[PDF](resources/pdfs/Stadelmann_In_der_Donau_ertrunken_01-05-2026.pdf)]
 [[Missive Nr. 4041](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_04041)]

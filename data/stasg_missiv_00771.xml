@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00771">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 771</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Zur Sache siehe auch die Missive Nr. <ref target="stasg_missiv_00779">779</ref>.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_771_2035/2038</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Zürich fordern Bürgermeister und Rat zu St. Gallen dazu auf, in einem Ehrverletzungsstreit zwischen dem Zürcher Bürger Felix Walder und seinem Sohn Konrad gegen den Schuhmacherknecht Ulrich Fierer und die St. Galler Bürgerin Helena Hagenbuch zu intervenieren.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+    <term ref="stadtasg-keywords-305">Ehre</term>
+<term ref="stadtasg-keywords-306">Ehrverletzung</term>
+<term ref="stadtasg-keywords-287">Beleidigung</term>
+<term ref="stadtasg-keywords-442">Leumund</term>
+<term ref="stadtasg-keywords-410">Schuhmacher</term>
+<term ref="stadtasg-keywords-124">Knecht</term>
+<term ref="stadtasg-keywords-45">Schmähung</term>
+<term ref="stadtasg-keywords-527">Vater</term>
+<term ref="stadtasg-keywords-175">Sohn</term>
+<term ref="stadtasg-keywords-298">Tochter</term>
+<term ref="stadtasg-keywords-25">Gericht</term>
+<term ref="stadtasg-keywords-351">Handwerk</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName>                    <date>1557-10-06</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-08</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_771_2035.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig diennst sampt was wir eeren
+<lb n="2"/>liebs unnd guots vermögend zuovor fromm fürsichtig
+<lb n="3"/>eersam unnd wyß insonnders guot fründ unnd gethrüw
+<lb n="4"/>lieb eydtgnossenn. Es hatt unnser gethrüwer lieber
+<lb n="5"/>burger und ratzdiener <persName ref="stadtasg-actors-1502">Felix Walder</persName> uns bericht, wie
+<lb n="6"/>üwer burgerin <persName ref="stadtasg-actors-1505">Helena Hagenbuochin</persName> im geschribenn,
+<lb n="7"/>das sy für komme, wie sin sun <persName ref="stadtasg-actors-1503">Cuonradt Walder</persName> iüngst zuo
+<lb n="8"/><placeName ref="stadtasg-places-38">sanct Gallenn</placeName> zuo einem schuomacher knecht by üch, <persName ref="stadtasg-actors-1504">Uolrich
+<lb n="9"/>Fierer</persName> genant, ettliche wort, die iro der dochter zuo nachteil
+<lb n="10"/>irer eeren unnd guoten lümbdens dienten, gerett, mitt
+<lb n="11"/>meldung irer unschuld, daruf von ime dem <persName ref="stadtasg-actors-1502">vatter</persName> begert,
+<lb n="12"/>an sinem sun <persName ref="stadtasg-actors-1503">Cuonradten</persName> zuerkennen, ob er die schmach
+<lb n="13"/>wort greth habe oder nitt unnd iro dasselb anzuozaigen,
+<lb n="14"/>wellichs er dem sun fürghalten. Der sige aber des gar nitt
+<lb n="15"/>gichtig noch bekanntlich, desshalb er der dochter dermassen
+<lb n="16"/>mit antwurt begegnet, das er achte, sy benügig und zuofri
+<lb break="no" n="17"/>den sin sölle. Über söllichs habe gedachter schuochknecht
+<lb n="18"/>dem unseren zwen schmechlich brief zuogeschriben, schelte
+<lb n="19"/>inn darinn zum höchsten siner eeren, vermeint, er sölle
+<lb n="20"/>zuo üch gen <placeName ref="stadtasg-places-38">sanct Gallen</placeName> kommen und sich der worten, die
+<lb n="21"/>er greth habe, versprechen, so er aber im siner wortenn
+<lb n="22"/>nitt gichtig sin welle, er im das nitt nachlassenn, so
+<lb n="23"/>waar inn gott unnd alle mentschen erschaffen habe,
+<lb n="24"/>daran er der vatter unnd sin fründtschafft nitt wenig
+<lb n="25"/>bedurens empfangen, dann darus abzuonemmen, das der
+<lb n="26"/>selb schuochknecht das, so er der tochter zuo nachteil irer
+<lb n="27"/>eeren ußgossenn, gern uff den guoten iüngling drechen und
+<lb n="28"/>sich hiemitt gegen iro beschönen welle. Uff die selbigen des
+<lb n="29"/>schuochknechts schribenn er sich gegen im von wegen sines
+<lb n="30"/>suns, nach desselben guoten lümbdens notturfft ouch zuo
+<lb n="31"/>widersprechen verursacht wordenn sige, mitt undertheniger
+<lb n="32"/>bitt, sinem sun zuobeschirmung unnd errettung siner eeren
+<lb n="33"/>beholffen unnd berathen zesind. Diewyl wir nun bemel
+<lb break="no" n="34"/>ten unnsern obersten diener unnd die sinen zuofürderenn
+<pb facs="StadtASG_Missive_771_2036.JPG" n="2"/>
+<lb n="35"/>gantz geneigt unnd dann der schuochknecht by üch
+<lb n="36"/>(da wir nit mögenn wüssen, ob er der üwer sige)
+<lb n="37"/>dem unnseren die schmach reden (des der unser
+<lb n="38"/>dheins wegs gstendig) mitt schand unnd tröw gschrifft
+<lb n="39"/>(welliche unnder uns eydtgnossen nitt brüchlich
+<lb n="40"/>noch erlidennlich sind) zuo zelegen unnd zuo einem
+<lb n="41"/>secher ime uß unnsern grichten nachzuofarenn, zuo machen
+<lb n="42"/>understadt, so ist an üch unnser gantz frünnt
+<lb break="no" n="43"/>lich bitt, ir wellind inbedennckung erzelter ursachenn
+<lb n="44"/>unnd das der unnser der dochter dhein uneer zuozelegen
+<lb n="45"/>ie begert, sonnders sich nach irer eeren notturfft
+<lb n="46"/>gegen iro anschuldigett hatt, vilgedachten schuoch
+<lb break="no" n="47"/>knecht <persName ref="stadtasg-actors-1504">Uolrichen Fierer</persName> dahin wysen, das er den unnsern
+<lb n="48"/>umb das, so er von im usegeben oder an in zuosprechen
+<lb n="49"/>zuo haben vermeint, fürderlich alhie vor uns, sinem
+<lb n="50"/>ordenlichen gricht rechtlich besuoche, alda im der unser
+<lb n="51"/>antwurt geben und guot fürderlich unverzogen recht
+<lb n="52"/>verlangen soll. Und üch harinn unserm sondern guoten
+<lb n="53"/>vertruwen nach bewysent, das wellen wir umb üch
+<lb n="54"/>unnd die üwern inn glichem und merem beschulden
+<lb n="55"/>und verdienen. Datum <origDate when="1557-10-06">mittwuchen den 6. octobris
+<lb n="56"/>anno etc. 57</origDate>.
+<lb n="57"/><orgName ref="stadtasg-actors-503" role="issuer">Burgermeister und rath
+<lb n="58"/>der statt Zürich</orgName>.
+<pb facs="StadtASG_Missive_771_2037.JPG" n="3"/>
+<pb facs="StadtASG_Missive_771_2038.JPG" n="4"/>
+<lb n="59"/>Den frommen fürsichtigen ersamen unnd
+<lb n="60"/>wysenn <orgName ref="stadtasg-actors-148" role="recipient">burgermeister und rath der
+<lb n="61"/>statt zuo sanct Gallen</orgName> unsern inson
+<lb break="no" n="62"/>ders guoten fründen unnd gethrüwen
+<lb n="63"/>liebenn eydtgnossenn.
+</p>
+        </body>
+    </text>
+</TEI>

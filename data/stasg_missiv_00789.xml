@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00789">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 789</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Französische Abschrift. Die Transkription und Auszeichnung wurden zurückgestellt.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_789_2107/2108</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Coignet informiert im Namen des Magistrates von Lyon Bürgermeister und Rat zu St. Gallen, dass der Königliche Lieutenant von Lyon über grosse Geldsummen, die St. Galler Untertanen aus Lyon abgeführt hätten, berichtet habe. Er fürchtet Betrug zum Schaden des Königs und bittet die St. Galler, als gute Freunde und Verbündete des Königs, dafür zu sorgen, dass solche Geschäfte ehrlich abgewickelt werden und keine St. Galler ihren Namen ausländischen Händlern leihen, die Geld aus den Königreichen abführen.</p>            </abstract>
+            <langUsage>
+                <language ident="fra">Französisch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-183">König</term>
+                    <term ref="stadtasg-keywords-347">Majestät</term>
+                    <term ref="stadtasg-keywords-127">Geld</term>
+                    <term ref="stadtasg-keywords-496">Betrug</term>
+                    <term ref="stadtasg-keywords-123">Untertan</term>
+                    <term ref="stadtasg-keywords91">Handel</term>
+                    <term ref="stadtasg-keywords-180">Kaufmann</term>
+                    <term ref="stadtasg-keywords-95">Warnung</term>
+                    <term ref="stadtasg-keywords-21">Rechtshilfe</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1544">Magistrat zu Lyon</orgName><placeName ref="stadtasg-places-53">Baden</placeName>                    <date>1558-12-15</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="open">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="open">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-11-23</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_789_2107.JPG" n="1"/>
+<p>
+<lb n="1"/>Magnifficques <orgName ref="stadtasg-actors-1544" role="issuer">seigneurs le lieutnant de Lyon</orgName> pour ce
+<lb n="2"/>De <origPlace ref="stadtasg-places-53">Badden</origPlace> ce <origDate when="1558-12-15">xv jour de decembre 1558</origDate>
+<lb n="3"/>tres bien bon amy a vou obeir
+<lb n="4"/>Coignet.
+<pb facs="StadtASG_Missive_789_2108.JPG" n="2"/>
+<lb n="5"/>A messieurs
+<lb n="6"/>Messieurs les <orgName ref="stadtasg-actors-148" role="recipient">bourguemaistre
+<lb n="7"/>et conseil de la ville de
+<lb n="8"/>st. Gall</orgName>.
+</p>
+        </body>
+    </text>
+</TEI>

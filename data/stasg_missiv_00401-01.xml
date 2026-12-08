@@ -38,7 +38,7 @@
             <correspDesc>
                 <correspAction type="sent">
                     <!-- Absender kann natuerlich auch mit orgName getaggt sein -->
-                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName>                    <date>1470-02-09</date>
+                    <orgName ref="stadtasg-actors-148" evidence="external">Bürgermeister und Rat zu St. Gallen</orgName>                    <date>1470-02-09</date>
                 </correspAction>
                 <correspAction type="received">
                     <orgName ref="stadtasg-actors-56">Bürgermeister und Rat zu Konstanz</orgName>                </correspAction>
@@ -61,9 +61,9 @@
         <body>
             <pb facs="StadtASG_Missive_401_817.JPG" n="1"/>
 <p>
-<lb n="1"/>Denen von <placeName ref="stadtasg-places-7">Costentz</placeName>.
+<lb n="1"/><orgName ref="stadtasg-actors-56" role="recipient">Denen von Costentz</orgName>.
 <lb n="2"/>Unser früntlich willig dienst zuovoran fürsichtigen wysen lieben und guoten fründ.
-<lb n="3"/>Üwer schriben uns yetzo getan, wie unser alter b<ex cert="medium">urgermaister</ex> <persName ref="stadtasg-actors-689">Hans Schürpff</persName> vor üch
+<lb n="3"/>Üwer schriben uns yetzo getan, wie unser alter b<ex>urgermaister</ex> <persName ref="stadtasg-actors-689">Hans Schürpff</persName> vor üch
 <lb n="4"/>erschinen und erlutt, wie uns fürkomen, daz üwer metzger kelber, emalenn und die gnug
 <lb n="5"/>alt syen, kouffen und verkouffen, daz doch uff innhalt üwer ordnung umbillich von
 <lb n="6"/>inen beschech, uff soelich anbringen ir nachfrag, ob dz von den üwern beschehen sie,

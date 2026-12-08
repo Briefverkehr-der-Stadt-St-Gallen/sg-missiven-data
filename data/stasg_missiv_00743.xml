@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00743">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 743</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+                <date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Die Transkription des französischen Briefs wurde zurückgestellt. Die beigelegte deutsche <ref target="stasg_missiv_00743-suppl-01">Übersetzung</ref> ist vorhanden.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_743_1895/1896</idno>
+                        <!--<idno type="archival">StadtASG/1/6/743</idno>-->
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_743_1895/1896</idno><altIdentifier type="filename"><idno>stasg_missiv_00743-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bernardin Bochetel, Abbé de Saint-Laurent, französischer Botschafter in Solothurn, bestätigt Bürgermeister und Rat zu St.Gallen, dass er die Informationen über die Schwierigkeiten der St.Galler Kaufleute in Toulouse erhalten habe, und versichert, dass er sich für eine gute Lösung einsetzen werde. Weiter berichtet er über Kampfhandlungen königlich französischer und kaiserlich-habsburgischer Truppen im Piemont. Der königliche Marschall Charles I. de Cossé, comte de Brissac, und Ludovic de Birague erobern zusammen die Festung Vignal kurz vor Beginn des Waffenruhe und wehren erfolgreich einen Gegenangriff ab.</p>            </abstract>
+            <langUsage>
+                <language ident='fra'>Französisch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-214">Krieg</term>
+<term ref="stadtasg-keywords-392">Belagerung</term>
+<term ref="stadtasg-keywords-180">Kaufmann</term>
+<term ref="stadtasg-keywords-129">Zoll</term>
+<term ref="stadtasg-keywords-147">Kaiser</term>
+<term ref="stadtasg-keywords-183">König</term>
+<term ref="stadtasg-keywords-347">Majestät</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- Absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1548">Bernardin Bochetel</persName><placeName ref="stadtasg-places-49">Solothurn</placeName>                    <date>1555-03-18</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="open">
+                <persName>Arman Weidenmann</persName> <persName>Stefan Sonderegger</persName>                 <date>2026-11-23</date>
+            </change>
+            <change type="tagging" status="open">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-25</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_743_1895.JPG" n="1" />
+<p>
+<pb facs="StadtASG_Missive_743_1896.JPG" n="2" />
+<lb n="1" />Votre humble amy et
+<lb n="2" />serviteur <persName ref="stadtasg-actors-1548" role="issuer">B. Bochetel</persName>.
+</p>
+        </body>
+    </text>
+</TEI>

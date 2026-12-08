@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00747">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 747</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Kontext: Hintergrund ist die Aufhebung des St. Katharinenklosters, welche im Januar 1555 durch einen Entscheid des eidgenössischen Schiedsgerichts in Baden beschlossen wurde. Damit endete ein Konflikt, der fast ein Vierteljahrhundert gedauert hatte. Die Buchmeisterin Regula Keller und die Laienschwester Katharina Täschler hatten sich seit 1528 vehement gegen die im Gefolge der Reformation erfolgte Aufhebung des Klosters gewehrt. Schliesslich einigte man sich darauf, dass die Stadt St. Gallen das Gebäude und den Klosterbesitz gegen eine Abfindung übernimmt und den Nonnen ein Leibding (Rente) bezahlt. Hier pochen die katholischen Orte auf die Erfüllung des Schiedsgerichtsentscheids. Siehe auch St. Katharinen: Frauenkloster, Bibliothek, Bildungsstätte - Gestern und Heute. Kathrin Eberhard et al. Herisau 2013, S. 66f. und 161f.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_747_1911/1914</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die fünf katholischen Orte Luzern, Uri, Schwyz, Unterwalden und Zug ermahnen Bürgermeister und Rat zu St. Gallen, Regula Keller und Katharina Täschler, den beiden letzten Frauen des im Gefolge der Reformation aufgehobenen Klosters St. Katharinen in der Stadt St. Gallen, ihre Abfindung gegen Quittung zukommen zu lassen. Obschon St. Gallen in dieser Sache bereits angeschrieben worden sei, sei bis jetzt weder an die beiden Frauen noch an deren Vögte eine Antwort ergangen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-364">Tagsatzung</term>
+                    <term ref="stadtasg-keywords-526">Ratsbote</term>
+                    <term ref="stadtasg-keywords-515">Klosteraufhebung</term>
+                    <term ref="stadtasg-keywords-363">Reformation</term>
+                    <term ref="stadtasg-keywords-265">Quittung</term>
+                    <term ref="stadtasg-keywords-606">Satisfaktion</term>
+                    <term ref="stadtasg-keywords-368">Schultheiss</term>
+                    <term ref="stadtasg-keywords-263">Vogt</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-777">Katholische Orte</orgName><placeName ref="stadtasg-places-53">Baden</placeName>                    <date>1555-11-02</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-18</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_747_1911.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser gannz früntlich willig diennst unnd was wir
+<lb n="2"/>eeren liebs unnd guots vermogen allezyt bevor fromm
+<lb n="3"/>fürsichtig wys sonders guot fründ unnd gethrüwen
+<lb n="4"/>lieben eydtgnossen. Wir habennt ab nechtsgehaltnem
+<lb n="5"/>tag zuo <placeName ref="stadtasg-places-53">Baden</placeName> üch geschriben unnd früntlich gepetten,
+<lb n="6"/>ir welten den beiden frowen <persName ref="stadtasg-actors-1474">Regula Kellerin</persName> unnd
+<lb n="7"/><persName ref="stadtasg-actors-1475">Kathrina Täschlerin</persName> den costen, so sy inn irer hand
+<lb break="no" n="8"/>lung erlitten, uß dem ynkommen deß <placeName ref="stadtasg-places-511">gotzhuß sanct
+<lb n="9"/>Kathrina</placeName> uff gepürliche quittung ouch erleggen
+<lb n="10"/>unnd darthuon. So werden wir doch bericht, das
+<lb n="11"/>inen den frowen nach iren vögten von üch nach
+<lb n="12"/>bißhar kein anntwurt unnd bescheid nit worden,
+<lb n="13"/>deß wir unns nit versechen und darumb nach
+<lb break="no" n="14"/>maln an üch unnser ganntz früntlich pitt, ir
+<lb n="15"/>wellen üch umb sovil nit beschweren und gemelten
+<lb n="16"/>frowen iren erlittnen costen (ouch glychfals wie
+<lb n="17"/>üch der üwer costen) uß dem inkhommen deß <placeName ref="stadtasg-places-511">gotts
+<lb break="no" n="18"/>hus sannct Kathrina</placeName> wenden unnd gelangen
+<lb n="19"/>laßen, diewyl sy sich doch dargegen erpietten,
+<lb n="20"/>üch darumb gnügsame quittung zuogeben, damit
+<lb n="21"/>ir die zuo khünfftiger zyt (so es von nöten were)
+<lb n="22"/>zuorzeigen haben unnd unns nachmaln harinn
+<lb n="23"/>nach unnserm wolverthruwen so guottlich
+<lb n="24"/>willfharen. Das werden unnser herren und
+<lb n="25"/>obren umb üch alls ir gethrüw lieb eydtgnoßen
+<lb n="26"/>ieder zyt früntlich haben zuerkhennen unnd
+<pb facs="StadtASG_Missive_747_1912.JPG" n="2"/>
+<lb n="27"/>wir das für unnsers personen umb üch früntlich
+<lb n="28"/>haben zuoverdienen. Datum unnd mitt deß frommen
+<lb n="29"/>eerenvesten fürsichtigen und wysen herr
+<lb n="30"/><persName ref="stadtasg-actors-1473" role="testis">Heinrichen Fläckenstains</persName>, alt schultheiß der
+<lb n="31"/>statt <placeName ref="stadtasg-places-69">Lutzernn</placeName> insigel, innammen unser aller
+<lb n="32"/>verschlossenn uff den <origDate when="1555-11-02">2ten tag novembris
+<lb n="33"/>anno etc. LVten</origDate>.
+<lb n="34"/>Von stett und lannden der <orgName ref="stadtasg-actors-777" role="issuer">fünff
+<lb n="35"/>ordten</orgName>, namlich <placeName ref="stadtasg-places-69">Lutzernn</placeName>, <placeName ref="stadtasg-places-70">Ury</placeName>,
+<lb n="36"/><placeName ref="stadtasg-places-71">Schwyz</placeName>, <placeName ref="stadtasg-places-72">Underwalden</placeName> und <placeName ref="stadtasg-places-10">Zug</placeName>,
+<lb n="37"/>raatsbotten diser zyt zuo <origPlace ref="stadtasg-places-53">Baden</origPlace>
+<lb n="38"/>inn <placeName ref="stadtasg-places-266">Ergöw</placeName> versampt.
+<pb facs="StadtASG_Missive_747_1913.JPG" n="3"/>
+<pb facs="StadtASG_Missive_747_1914.JPG" n="4"/>
+<lb n="39"/>Den frommen fürsichtigen und wysen <orgName ref="stadtasg-actors-148" role="recipient">burger
+<lb break="no" n="40"/>meister unnd raat der statt sant Gallen</orgName>
+<lb n="41"/>unnsern besonnders guotten fründen und
+<lb n="42"/>gethrüwen lieben eydtgnoßenn.
+</p>
+        </body>
+    </text>
+</TEI>

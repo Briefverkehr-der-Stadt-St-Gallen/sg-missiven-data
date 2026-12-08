@@ -41,7 +41,7 @@
             <correspDesc>
                 <correspAction type="sent">
                     <!-- Möchten wir dieses Organisation je einzeln so aufnehmen? -->
-                    <orgName ref="stadtasg-actors-534">Eidgenössische Räte</orgName>                    <date>1522-10-01</date>
+                    <orgName ref="stadtasg-actors-534">Eidgenössische Räte</orgName>   <placeName ref="stadtasg-places-29">Frauenfeld</placeName>                 <date>1522-10-01</date>
                 </correspAction>
                 <correspAction type="received">
                     <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>

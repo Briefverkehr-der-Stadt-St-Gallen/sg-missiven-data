@@ -10,9 +10,9 @@ Klingenberg, Daniel, Affären, Missbrauchsgerüchte und Bodenseepiraten, in: St.
 
 Mächler, Alina / Glaser, Elvira, Amtliche Kommunikation im Bodenseeraum. Frühneuhochdeutsche Missiven des 15. Jahrhunderts, in: Lenka Vaňková (Hg.), Kanzleien, Kanzleitypen, Kanzleinormen und Schreiberindividuen, Ostrava 2024, S. 159-176. [[PDF](resources/pdfs/Maechler_Amtliche_Kommunikation_2024.pdf)]
 
-Regionaljournal Ostschweiz, Historisches digitalisieren, 15. April 2024, abrufbar unter: [[Regionaljournal](https://www.srf.ch/audio/regionaljournal-ostschweiz/vogelgrippe-auf-dem-bauernhof-im-ernstfall-parat?id=12574394)]
+Regionaljournal Ostschweiz, Historisches digitalisieren, 15. April 2024, abrufbar unter: [[Audiobeitrag](https://stadtarchiv.ch/publikationen/multimediale-beitraege/)]
 
-Regionaljournal Ostschweiz, Das Stadtarchiv St. Gallen zeigt Erkenntnisse aus mittelalterlichen Briefen, 2. November 2025, abrufbar unter: [[Regionaljournal](https://www.srf.ch/audio/regionaljournal-ostschweiz/100-tage-vor-olympia?id=AUDI20251102_NR_0016#autoplay)]
+Regionaljournal Ostschweiz, Missiven – Schatzsuche im Archiv, Nicole Stadelmann, 2. November 2025, abrufbar unter: [[Audiobeitrag](https://stadtarchiv.ch/publikationen/multimediale-beitraege/)]
 
 Sonderegger, Stefan, Politik, Kommunikation und Wirtschaft über den See. Zu den Beziehungen im Bodenseegebiet im Spätmittelalter, in: Heimatkundliche Blätter für den Kreis Biberach 31/2008, S. 34–45. [[PDF](resources/pdfs/Sonderegger_Politik_Kommunikation_und_Wirtschaft_ueber_den_See_2008.pdf)]
 
@@ -27,6 +27,8 @@ Stadelmann, Nicole, Aus dem Stadtarchiv: «Betrug – Verzweiflung – Gefängni
 Stadelmann, Nicole, Austausch übers Wasser, Wirtschaftliche Beziehungen zwischen dem Nord- und Südufer des Bodensees, in: Huber-Rebenich Gerlinde / Rohr Christian / Stolz Michael (Hg.), Wasser in der mittelalterlichen Kultur: Gebrauch – Wahrnehmung – Symbolik, Berlin, Boston 2017, S. 206–220. [[PDF](resources/pdfs/Stadelmann_Austausch_uebers_Wasser_2017.pdf)]
 
 Stadelmann, Nicole, Ein Zürcher Knopfmacherlehrling gerät in St. Gallen auf Abwege, in: Mitarbeiterzeitschrift der Ortsbürgergemeinde St. Gallen 1/2019, S. 4–5. [[PDF](resources/pdfs/Stadelmann_Knopfmacherlehrling_2019.pdf)]
+
+Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen (Hg.), Briefe als Fenster in frühere Zeiten. Missiven des Monats, Herisau 2026. [[PDF](resources/pdfs/Missiven-des-Monats_2026.pdf)]
 
 Sutter, Claudia, Aus dem Stadtarchiv, in: Im grünen Ring 3/2013, S. 6–7. [[PDF](resources/pdfs/Sutter_Aus_dem_Stadtarchiv_2013.pdf)]
 

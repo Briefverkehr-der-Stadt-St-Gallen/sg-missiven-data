@@ -67,7 +67,7 @@
         <body>
             <pb facs="StadtASG_Missive_657_1527.JPG" n="1"/>
 <p>
-<lb n="1"/>Den ersamen unnd weisen <orgName ref="stadtasg-actors-148">burgermaister unnd rathe der statt zu
+<lb n="1"/>Den ersamen unnd weisen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd rathe der statt zu
 <lb n="2"/>sannt Gallen</orgName> unnsern besonndern lieben unnd gutten freunden em
 <lb break="no" n="3"/>pieten wir <orgName ref="stadtasg-actors-511" role="issuer">burgermaister unnd rathe der statt Lindaw</orgName> unnser freundt
 <lb break="no" n="4"/>lich willig diennst zuvor. Unnd demnach zuovernemen, das uff <date when="1547-03-16">heut</date>
@@ -106,7 +106,7 @@
 <lb n="36"/><persName ref="stadtasg-actors-1295">Erasmus Schuchmacher</persName> gethon, gehanndelt unnd erganngenn
 <lb n="37"/>were unnd iren allsdann der verhör unnd unnsers selbs wissens
 <lb n="38"/>khundtschafft der warhait mittailn. Alls nun daruff der genannt
-<lb n="39"/><persName>Jacob Grübel</persName> anzaigen lies, das er zu sollicher verhör von offtge
+<lb n="39"/><persName ref="stadtasg-actors-1294">Jacob Grübel</persName> anzaigen lies, das er zu sollicher verhör von offtge
 <lb break="no" n="40"/>nanntem <persName ref="stadtasg-actors-1295">Erasmus Schuchmachern</persName> unnd seinem vogthe zu an
 <lb break="no" n="41"/>waldt verordnet were unnd nit sonnders einret in die fürgestellten
 <lb n="42"/>gezeugen haben könndte, sonnder gestehen lassen müeste, das dieselb

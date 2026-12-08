@@ -7,7 +7,7 @@
                 <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
 <date>2024</date>
             </publicationStmt>
-            <notesStmt><note><p>Pergament. Zur Sache siehe auch die Missiven Nrn. 754 und 760 etc.</p></note></notesStmt>            <sourceDesc>
+            <notesStmt><note><p>Pergament. Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00754">754</ref>, <ref target="stasg_missiv_00759">759</ref>, <ref target="stasg_missiv_00760">760</ref>, <ref target="stasg_missiv_00764">764</ref> sowie <ref target="stasg_missiv_00765">765</ref> und <ref target="stasg_missiv_00769">769</ref> mit Beilagen.</p></note></notesStmt>            <sourceDesc>
                 <msDesc type="missiv">                    <msIdentifier>
                         <idno>StadtASG Missive_755_1963/1964</idno>
                     </msIdentifier>

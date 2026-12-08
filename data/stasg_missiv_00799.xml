@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00799">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 799</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_799_2143/2146</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die Räte zu Bischofszell schreiben Bürgermeister und Rat zu St. Gallen, dass sie den Brief betreffend den neu zu errichtenden Zoll und welche Meinung die St. Galler dazu zusammen mit dem Abt von St. Gallen und den Appenzellern an der eidgenössischen Tagsatzung in Baden vertreten werden, zur Kenntnis genommen haben. Die Wiler bedanken sich und werden ihren Stadtschreiber zur Unterstützung der Verhandlung nach Baden entsenden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+         <term ref="stadtasg-keywords-129">Zoll</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-217">Antwort</term>
+<term ref="stadtasg-keywords-159">Stadtschreiber</term>
+<term ref="stadtasg-keywords-364">Tagsatzung</term>
+<term ref="stadtasg-keywords-37">Verhandlung</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-532">Räte zu Bischofszell</orgName>                    <date>1559-06-07</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-09</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_799_2143.jpg" n="1"/>
+<p>
+<lb n="1"/>Frommen ernvesten fürsichtigen ersamen und wisen
+<lb n="2"/>insonders günstig lieb herren und getrüwen nachpuren üch seie unser früntlich und willig dienst bevor.
+<lb n="3"/>Wir haben uwer schriben den nüw uffgerichten zoll betreffende
+<lb n="4"/>sines innhalts, was ir sampt unserm gnedigen herren von
+<lb n="5"/><placeName ref="stadtasg-places-38">sant Gallen</placeName> und unseren herren von <placeName ref="stadtasg-places-8">Appenzell</placeName> hier inn
+<lb n="6"/>uff künfftiger tagleistung zuhandlen gesinnet, verstanden und
+<lb n="7"/>dancken euer ersam wyshait des sondern genaigten willens gegen
+<lb n="8"/>uns und haben daruff unsern stattschriber gen <placeName ref="stadtasg-places-53">Baden</placeName>
+<lb n="9"/>abgefertiget, der würdt an <date when="1559-06-07">hüt</date> anderer geschefften wegen
+<lb n="10"/>verryten, darbi im in bevelch geben, hierinn mit und
+<lb n="11"/>nebet üch vor unsern gnedigen herren den eidtgnossen
+<lb n="12"/>das best und was euch für gut würdt ansehen, helffen ver
+<lb break="no" n="13"/>handlen, welchem, ir beholffen umb unser pitt willen sin
+<lb n="14"/>wellen. Wolten wir üch zu begerter antwort nit
+<lb n="15"/>vorhalten und sind üch nachpürlichen fründtlichen willen und
+<lb n="16"/>dienst ieder zit zuerweysen genaigt. Datum den <origDate when="1559-06-07">7ten
+<lb n="17"/>tag brachmonats anno 59</origDate>.
+<lb n="18"/><orgName ref="stadtasg-actors-532" role="issuer">Räthe zu Bischoffzell</orgName>.
+<pb facs="StadtASG_Missive_799_2144.jpg" n="2"/>
+<pb facs="StadtASG_Missive_799_2145.jpg" n="3"/>
+<pb facs="StadtASG_Missive_799_2146.jpg" n="4"/>
+<lb n="19"/>Den frommen ernvesten fürsichtigen ersammen
+<lb n="20"/>und wysen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister und rathe der statt
+<lb n="21"/>sant Gallen</orgName> unsern günstigen herren
+<lb n="22"/>unnd getrüwen lieben nachburen.
+</p>
+        </body>
+    </text>
+</TEI>

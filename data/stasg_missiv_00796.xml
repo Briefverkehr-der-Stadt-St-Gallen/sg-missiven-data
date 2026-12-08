@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00796">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 796</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_796_2131/2134</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Lindau teilen Bürgermeister und Rat zu St. Gallen mit, dass ihre Metzger sie darum gebeten hätten, für das Fleisch etwas höhere Preise verlangen zu dürfen. Die Lindauer bitten deshalb die St. Galler, ihnen ihre Schätz- und Verkaufspreise des Fleisches mitzuteilen. Weiter bitten sie um Mitteilung, wieviel jedem Metzger erlaubt sei, wöchentlich zu schlachten.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+    <term ref="stadtasg-keywords-146">Metzger</term>
+<term ref="stadtasg-keywords-128">Fleisch</term>
+<term ref="stadtasg-keywords-622">Fleischkauf</term>
+<term ref="stadtasg-keywords-150">Fleischpreis</term>
+<term ref="stadtasg-keywords-166">Ochse</term>
+<term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+<term ref="stadtasg-keywords-92">Preis</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-511">Bürgermeister und Rat zu Lindau</orgName>                    <date>1559-04-21</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-09</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_796_2131.jpg" n="1"/>
+<p>
+<lb n="1"/>Unnser freundtlich willig diennst zuvor ersamen unnd
+<lb n="2"/>weisen lieben unnd gueten freund. Unnsere metzger
+<lb n="3"/>haben unns angepracht, welchermassen das flaisch
+<lb n="4"/>in grossen aufschlag erwachsen, dz sie auch dasselbig
+<lb n="5"/>nit mer wie von alterheer bekomen noch in demselben
+<lb n="6"/>werde unnd schatzung one iren grossen nachtail und
+<lb n="7"/>schaden hingeben könnden, mit vleissigem pitt, wir
+<lb n="8"/>welten hierinnen gepürlichs einsehen thun und inen
+<lb n="9"/>das flaisch etwas höher zuverkauffen bewilligen. Die
+<lb break="no" n="10"/>weil wir aber unns hierinnen gern unnsern ge
+<lb break="no" n="11"/>nachparten erbarn stetten gemäß ertzaigen und
+<lb n="12"/>ungern für anndere aufschleg bewilligen wölten,
+<lb n="13"/>so ist an euer ersam wyshait unnser freundtlich unnd nachpar
+<lb break="no" n="14"/>lich pitt, die welle unbeschwärdt sein, unns in schrifften
+<lb n="15"/>zuberichten, welchermassen sie in irer statt yeder
+<lb break="no" n="16"/>lay alls ochsen, rind, kalb, schäfin, kützin, schweinin
+<lb n="17"/>unnd annder flaisch hingeben unnd schätzen lassen,
+<lb n="18"/>deßgleichen in was gelt die inngeschlechter auch kuttlen,
+<lb n="19"/>leber, prat unnd rosen oder bluet würst gegeben,
+<lb n="20"/>ob auch iren metzgern zugelassen werde, lungken,
+<lb n="21"/>lebern, auch köpff unnd dergleichen unnder dem
+<lb n="22"/>flaisch außtzuhawen unnd hinzugeben unnd wievil
+<lb n="23"/>ainem yeden metzger bey inen wochenlichen zu
+<lb n="24"/>metzgen erlaupt seye, darmit wir unns gegen
+<lb n="25"/>den unnsern auch dester bas hierinnen zuhalten
+<lb n="26"/>wissen. Das wir umb euer ersam wyshait unnser lieb
+<pb facs="StadtASG_Missive_796_2132.jpg" n="2"/>
+<lb n="27"/>unnd guet freund inn sollichem unnd mererm hin
+<lb break="no" n="28"/>wider freundtlich unnd nachparlich zubeschulden und
+<lb n="29"/>zuverdiennen genaigt unnd willig sein wellen.
+<lb n="30"/>Datum den <origDate when="1559-04-21">21isten tag aprilis anno 59</origDate>.
+<lb n="31"/><orgName ref="stadtasg-actors-511" role="issuer">Burgermaister unnd rathe
+<lb n="32"/>der statt Lynndow</orgName>.
+<pb facs="StadtASG_Missive_796_2133.jpg" n="3"/>
+<pb facs="StadtASG_Missive_796_2134.jpg" n="4"/>
+<lb n="33"/>Den ersamen und weisen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister
+<lb n="34"/>unnd räth der statt zu sandt Gallen</orgName> unsern
+<lb n="35"/>lieben unnd gueten freundn.
+</p>
+        </body>
+    </text>
+</TEI>

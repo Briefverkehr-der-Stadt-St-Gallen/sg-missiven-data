@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00790">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 790</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Die erwähnte <ref target="stasg_missiv_00790-suppl-01">Liste</ref> ist vorhanden.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_790_2109/2114</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_790_2109/2114</idno><altIdentifier type="filename"><idno>stasg_missiv_00790-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc> 
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Hauptmann, Bürgermeister und Rat zu Konstanz informieren Bürgermeister und Rat zu St. Gallen über einen Einbruch in der Schreibstube ihres Spitals, bei dem Geld gestohlen wurde. Nun bittet Konstanz darum, dass man die St. Galler Goldschmiede, Händler und Wirte anweist, besonders aufmerksam zu sein und zu melden, falls ihnen etwas verdächtig vorkommt. Beigefügt ist eine Liste der gestohlenen Münzen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-354">Spital</term>
+<term ref="stadtasg-keywords-106">Diebstahl</term>
+<term ref="stadtasg-keywords-584">Fahndung</term>
+<term ref="stadtasg-keywords-36">Münze</term>
+<term ref="stadtasg-keywords-127">Geld</term>
+<term ref="stadtasg-keywords-478">Verzeichnis</term>
+<term ref="stadtasg-keywords-545">Goldschmied</term>
+<term ref="stadtasg-keywords-583">Krämer</term>
+<term ref="stadtasg-keywords-582">Wirt</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-587">Hauptmann, Bürgermeister und Rat zu Konstanz</orgName>                    <date>1559-01-07</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-11-23</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_790_2109.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freundtlich dienst zuvor fürsichtigen ersamen
+<lb n="2"/>weisen besonder lieben und guten freundt. Diser tagen ist
+<lb n="3"/>unserm spittal inn die schreibstuben nächtlicher weil ge
+<lb break="no" n="4"/>brochen und darauß gelt genomen worden, wie ir ausser
+<lb n="5"/>einligender vertzaichnus zuvernemen. Und da dann
+<lb n="6"/>zuvermuten, das solcher bößer mentsch sollich gelt, weil
+<lb n="7"/>es leicht zuerkennen, nit bei uns außgeben, sonder an frömbd
+<lb break="no" n="8"/>en orten ontzuwerden vorhabens sein möcht, so ist
+<lb n="9"/>unser freundtlich bitt an euch, ir welt bei ewern gold
+<lb break="no" n="10"/>schmiden, krömern und würten bevelch geben, ob ainer
+<lb n="11"/>oder mehr, der verdächtlich sein möcht mit sollichem gelt
+<lb n="12"/>zuo inen komen, sy euch desselben wis die beclaidet und
+<lb n="13"/>an der persone gestaltet berichten, damit ir uns desselben
+<lb n="14"/>hienach auf unsern costen berichten mögind. Solchs beger
+<lb break="no" n="15"/>en wir umb euch nachberlich zubeschulden. Datum den
+<lb n="16"/><origDate when="1559-01-07">7den ianuarii anno etc. 59.</origDate>
+<lb n="17"/><orgName ref="stadtasg-actors-587" role="issuer">Hauptman burgermaister
+<lb n="18"/>und rath der statt Costantz</orgName>.
+<pb facs="StadtASG_Missive_790_2110.JPG" n="2"/>
+<pb facs="StadtASG_Missive_790_2113.jpg" n="3"/>
+<pb facs="StadtASG_Missive_790_2114.jpg" n="4"/>
+<lb n="19"/>Den fürsichtigen ersamen weisen <orgName ref="stadtasg-actors-148" role="recipient">burgermaist
+<lb break="no" n="20"/>er unnd rath zu sanct Gallen</orgName> unnsern besond
+<lb break="no" n="21"/>ern lieben unnd guten freunden.
+</p>
+        </body>
+    </text>
+</TEI>

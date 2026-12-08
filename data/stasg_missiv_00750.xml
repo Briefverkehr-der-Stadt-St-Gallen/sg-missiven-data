@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00750">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 750</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_750_1933/1936</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Hauptmann, Bürgermeister und Rat zu Konstanz teilen Bürgermeister und Rat zu St. Gallen mit, dass die Meister und Meisterknechte des Schneiderhandwerks ein Gesuch um Lohnerhöhung gestellt hätten. Die Konstanzer fragen die St. Galler, ob bei ihnen eine Lohnordnung für das Schneiderhandwerk existiere. Sollte dies der Fall sein, bitten sie die St. Galler, ihnen diese mitzuteilen. Sollte keine solche Ordnung vorhanden sein, bitten sie um Mitteilung, wie hoch in St. Gallen der Lohn von Meistern und Meisterknechten des Schneiderhandwerks ist, wenn diese in Häusern von Kunden arbeiten.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+  <term ref="stadtasg-keywords-350">Schneider</term>
+<term ref="stadtasg-keywords-359">Meister</term>
+<term ref="stadtasg-keywords-493">Meisterknecht</term>
+<term ref="stadtasg-keywords-352">Lohn</term>
+<term ref="stadtasg-keywords-92">Preis</term>
+<term ref="stadtasg-keywords-494">Lohnordnung</term>
+<term ref="stadtasg-keywords-474">Hauptmann</term>
+<term ref="stadtasg-keywords-187">Kundschaft</term>
+<term ref="stadtasg-keywords-351">Handwerk</term>
+<term ref="stadtasg-keywords-105">Wein</term>
+<term ref="stadtasg-keywords-144">Getreide</term>
+<term ref="stadtasg-keywords-440">Korn</term>                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-587">Hauptmann, Bürgermeister und Rat zu Konstanz</orgName>                    <date>1556-03-14</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Nicole Stadelmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-18</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_750_1933.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser fründtlich dienst zuvor fürsichtigen ersamen
+<lb n="2"/>weysen besonnder lieben und guten fründt. Es haben
+<lb n="3"/>unsere maister des schnider handtwerchs an uns suppliciert
+<lb n="4"/>und gepetten, wir welten inen den lon, so man inen, den
+<lb n="5"/>maistern, ouch iren maister knechten, wann sy in des khunden
+<lb n="6"/>hauß arbaiten, bißher gegeben, umb ettwas erhöchen in be
+<lb break="no" n="7"/>dacht, das derzeyten alß sölcher lon namlich ainem maister,
+<lb n="8"/>wann er in des khunden huß arbaitet, des tags ain batzen
+<lb n="9"/>und aim maister knecht acht pfenig bestimpt gute
+<lb n="10"/>iar gwesen, wein, korn und ander getrait in geringem
+<lb n="11"/>gelt erkouft worden. Da wir nun nit wissen, was
+<lb n="12"/>by euch und andren orten der pruch, auch ob den maister
+<lb n="13"/>schneider handtwercks der lon by euch gemehret
+<lb n="14"/>oder wie es darmit gehalten, so wolen wir euch
+<lb n="15"/>darumb zuschryben freundtlich und nachbürlich
+<lb n="16"/>pittend, ob ir derweg ain ordnung gemacht, uns der
+<lb break="no" n="17"/>selben berichten, oder do ir derhalben dhain ordnung,
+<lb n="18"/>uns des lons, der sölchen maister und knechten, wann sy
+<lb n="19"/>in des khunden huß by euch arbaiten, diserzeyt gegeben
+<lb n="20"/>wurt, verstendig wir uns darnach ouch gegen unsern
+<lb n="21"/>maistern gerichten mögen. Sölchs steht uns umb euch
+<lb n="22"/>nachpeurlich zubeschulden. Datum den <origDate when="1556-03-14">14 tag martii anno
+<lb n="23"/>1556</origDate>.
+<lb n="24"/><orgName ref="stadtasg-actors-587" role="issuer">Hauptman, burgermaister und
+<lb n="25"/>rath der statt Costanntz</orgName>.
+<pb facs="StadtASG_Missive_750_1934.JPG" n="2"/>
+<pb facs="StadtASG_Missive_750_1935.JPG" n="3"/>
+<pb facs="StadtASG_Missive_750_1936.JPG" n="4"/>
+<lb n="26"/>Den fürsichtigen ersammen unnd weysen
+<lb n="27"/><orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd rath zu sant Gallen</orgName>
+<lb n="28"/>unseren besonndern lieben und guten fründten.
+</p>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00749-suppl-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 749 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+                <date>2026</date>
+            </publicationStmt>
+             <notesStmt><note><p>Beilage zur Missive Nr. <ref target="stasg_missiv_00749">749</ref>.</p></note></notesStmt> 
+                        <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_749_1919/1930</idno>
+                        <!--<idno type="archival">StadtASG/1/6/749-suppl-01</idno>-->
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die Brüder Josef und Georg Weickmann berichten Bürgermeister und Rat zu Ulm über die ungetreue Geschäftsführung ihres Angestellten in Lyon, Martin Hochreutiner, Bürger zu St. Gallen. Dieser hat dort in ihrem Namen zu seinen Gunsten einen Kredit aufgenommen. Nachdem sein Fehlverhalten bekannt wurde, versprach Hochreutiner für den entstandenen Schaden aus seinem Vermögen aufzukommen. Parallel dazu hatten die Weickmanns in St. Gallen die Schuldhaft von Hochreutiner und die Einziehung und Sicherstellung seiner Vermögenswerte gefordert. Beides wurde auf Betreiben von Hochreutiners Vogt Ambrosius Schlumpf unterlassen. Die Gebrüder Weickmann sind darüber verwundert und erklären in ihrem Bericht Punkt für Punkt, warum ihr Anspruch auf Schadensersatz gerechtfertigt ist und warum einer sofortigen Vermögensübertragung aus ihrer Sicht nichts im Wege steht.</p>            </abstract>
+            <langUsage>
+                <language ident='deu'>Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-454">Kopie</term> 
+<term ref="stadtasg-keywords-487">Bericht</term>
+<term ref="stadtasg-keywords-103">Urteil</term>
+<term ref="stadtasg-keywords-13">Schulden</term>
+<term ref="stadtasg-keywords-496">Betrug</term>
+<term ref="stadtasg-keywords-263">Vogt</term>
+<term ref="stadtasg-keywords-398">Diener</term>
+<term ref="stadtasg-keywords-314">Anwalt</term>
+<term ref="stadtasg-keywords-365">Transport</term>
+<term ref="stadtasg-keywords-495">Hab und Gut</term>
+<term ref="stadtasg-keywords-630">Bruder</term>
+<term ref="stadtasg-keywords-279">Herrschaft</term>
+<term ref="stadtasg-keywords-316">Obrigkeit</term>
+<term ref="stadtasg-keywords-210">Gefangenschaft</term>
+<term ref="stadtasg-keywords-93">Mündlich</term>
+<term ref="stadtasg-keywords-321">Schriftlich</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- Absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1551">Josef Weickmann</persName>   <persName ref="stadtasg-actors-1550">Georg Weickmann</persName>                 <date>1556-02-26</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName> <persName>Stefan Sonderegger</persName>                 <date>2026-11-23</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-25</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_749_1919.JPG" n="1" />
+<p>
+<lb n="1" />Edel eernvöst fürsichtig ersamm
+<lb n="2" />unnd weyß günstig unnd gepietend lieb
+<lb n="3" />herrn. Das schreiben, so derselben von einem
+<lb n="4" />ersammen rath zu <placeName ref="stadtasg-places-38">sannt Gallen</placeName> zukhommen
+<lb n="5" />unnd unns zugestöllt (dess wir unns auch
+<lb n="6" />gannz dienstlich und vleissig bedannckhen),
+<lb n="7" />haben wir alles innhalts mit fleyss abgeleesen
+<lb n="8" />unnd befunden, dz in demselben angezogen
+<lb n="9" />alls sollten wir iren mitburger <persName ref="stadtasg-actors-1552">Martin Hoch
+<lb break="no" n="10" />rütiner</persName> umb ain geltschuld, so er unns ze
+<lb break="no" n="11" />thun, in fanngkhnuß legen unnd so lanng
+<lb n="12" />enthalten, biß das er unns alle seine haab
+<lb n="13" />und guetter übergeben muessen, zudem
+<lb n="14" />auch der urthail oder erkhanndtnuß, so zwischen
+<lb n="15" />unnserm gewalthaber unnd dess <persName ref="stadtasg-actors-1552">Hoch
+<lb break="no" n="16" />reutiners</persName> vogt erganngen, nit volziehung
+<lb n="17" />gethon etc. Das alles haben wir mit etwas
+<lb n="18" />verwundertem befrembden vernommen,
+<lb n="19" />dann ir ersam weyßhait werden in sollichem
+<lb n="20" />vil zu milt bericht oder aber vorriger sachen
+<lb n="21" />unnd hanndlungen nit meer wol eingedenckh
+<lb n="22" />sein, sonnder haben die sachen vil ain
+<lb n="23" />annder unnd namblich ain solliche gelegen
+<lb break="no" n="24" />hait.
+<lb n="25" />Der gemelt <persName ref="stadtasg-actors-1552">Martin Hochreutinger</persName> ist ewan
+<lb n="26" />vil iar unnser diener gewesst, unnser
+<pb facs="StadtASG_Missive_749_1920.JPG" n="2" />
+<lb n="27" />armut unnd guten thail unnsers vermögens
+<lb n="28" />unnder sein hannden, auch wir sollichen
+<lb n="29" />glauben gehapt, das er, was er begert, auff
+<lb n="30" />denselben uffbringen unnd erlanngen
+<lb n="31" />mögen unnd wir unns aber nicht annders
+<lb n="32" />zu ime versehen noch verthuwt, dann das
+<lb n="33" />er unnsern nuzen und frommen schaffen
+<lb n="34" />und schaden warnen unnd wennden sölle,
+<lb n="35" />wie ain ieder gethrewer diener von pflicht
+<lb n="36" />und aller pillichait wegen zuthun schuldig.
+<lb n="37" />Das aber unangesehen, hat er ain merckhliche
+<lb n="38" />summa gelts auff unnsern namen und
+<lb n="39" />credit von anndern auffgebracht, dasselb
+<lb n="40" />ime selbst behalten unnd seinen nuzen
+<lb n="41" />schaffen oder sonnst verwenden wöllen,
+<lb n="42" />das ime mit eern nymmer verantwurtlich.
+<lb n="43" />Alls nun ich <persName ref="stadtasg-actors-1550">Jörg Weickhmann</persName> iungstver
+<lb break="no" n="44" />schiner augstmess selbst zu <placeName ref="stadtasg-places-196">Lion</placeName> gewest
+<lb n="45" />unnd unnsern schaden gespürt, desshalb
+<lb n="46" />rechnung an ine begert, er aber bey sich
+<lb n="47" />selbs mögen schliessen unnd wol gewisst,
+<lb n="48" />das es ime umb ain grosses fälen wurde,
+<lb n="49" />hat er sich inn die flucht begeben und haim
+<lb break="no" n="50" />lich darvon machen wöllen, unnd wa
+<lb n="51" />ime gelungen, hett er unns so ain treffen
+<pb facs="StadtASG_Missive_749_1921.JPG" n="3" />
+<lb break="no" n="52" />lichen ubermessigen schaden zugefuegt,
+<lb n="53" />dess wir aines sollichen die zeyt unnsers
+<lb n="54" />lebens nit mögen ersezt werden, aber
+<lb n="55" />gott der allmechtig hat doch sollichs verhuet
+<lb n="56" />unnd sovil gnad geben, das ich ine
+<lb n="57" />wider zur hannd gebracht. Unnd
+<lb n="58" />nachdem ich die grösse unnsers schadens
+<lb n="59" />gemerckht, ist mir derselb, wie guettlich
+<lb n="60" />zu glauben, zu herzen geganngen und
+<lb n="61" />nachgedennckhens gemacht, mich desselben
+<lb n="62" />zu erhollen, unnd desshalb weil er mein
+<lb n="63" />domesticus und verthruwter diener ge
+<lb break="no" n="64" />wesst, hab ich annder weg nit gewisst,
+<lb n="65" />dann mich dessen vor der oberkheit
+<lb n="66" />zubeclagen, welche ine dann nit alls
+<lb n="67" />umb geltschuld, sonnder alls umb solliche
+<lb n="68" />arglistige falsche ungethrewe hanndlung
+<lb n="69" />aines dieners und domestici fänngklich
+<lb n="70" />eingezogen. Unnd nachdem dieselb
+<lb n="71" />irer ordnung unnd gebrauch nach mit
+<lb n="72" />ime hanndlen lassen, hat er sollich sein
+<lb n="73" />verhanndlung bekhannt unnd sich der
+<lb n="74" />cession selbst erpotten unnd auch gepetten,
+<lb n="75" />die von ime anzenemmen, darzu er mich
+<lb n="76" />auch bewegt (da ich sonnst wol, soverr ich
+<pb facs="StadtASG_Missive_749_1922.JPG" n="4" />
+<lb n="77" />der strenng nach hanndlen wöllen, ain
+<lb n="78" />anndern weg wanndern mögen) und
+<lb n="79" />darauff ausserhalb der fanngkhnuß
+<lb n="80" />mir seine haab unnd guetter durch ein
+<lb n="81" />transporter übergeben unnd aber dasselbig
+<lb n="82" />mit nichten thun muessen, sonnder frey
+<lb break="no" n="83" />willig on allen zwang, tranng unnd selbst
+<lb n="84" />aignem anpieten wie dann solchs das
+<lb n="85" />instrument lauter zuerkhennen gibt.
+<lb n="86" />Nachdem nun sollicher transport allso frey
+<lb break="no" n="87" />willig geschehen unnd wir vermög der
+<lb break="no" n="88" />selben die transportierten guetter zube
+<lb break="no" n="89" />zalung unnsers ausstands und abganngs
+<lb n="90" />zu hannden und einziehen wöllen, hat ge
+<lb break="no" n="91" />dachter <persName ref="stadtasg-actors-1552">Martin Hochreutiner</persName> unns zu
+<lb n="92" />demselben zu meer bekrefftigung, gewalt,
+<lb n="93" />auch mit seiner hannd schreiben an
+<lb n="94" />seine vögt, brueder unnd freund, auch
+<lb n="95" />factor gegeben, unns selbige seine guetter
+<lb n="96" />ein zeantwurten.
+<lb n="97" />Darruff wir nun unnsern diener und
+<lb n="98" />gwalthaber <persName ref="stadtasg-actors-1553">Augustein Lidel</persName> erstens
+<lb n="99" />geen <placeName ref="stadtasg-places-38">sannt Gallen</placeName> verordnet, unnd
+<lb n="100" />wiewol denselb seinen vögten unnd
+<pb facs="StadtASG_Missive_749_1923.JPG" n="5" />
+<lb n="101" />freunden nit allain die transportten,
+<lb n="102" />sonnder auch dess genannten <persName ref="stadtasg-actors-1552">Martin
+<lb n="103" />Hochreutiners</persName> aigen hanndtschrifften,
+<lb n="104" />darinn er sy bitt begert, in auch bevilcht,
+<lb n="105" />ime sein haab unnd guettere zuzestöllen
+<lb n="106" />unnd einhenndig zemachen, so hat doch
+<lb n="107" />ain solchs bey inen nit statt haben wöllen,
+<lb n="108" />sonnder hat es unnser gewalthaber recht
+<lb break="no" n="109" />lich erlanngen muessen unnd ist gehandelt,
+<lb n="110" />wie die copi dess urteilbriefs edel eernvöst fürsichtig weysheit
+<lb n="111" />zugesanndt außweyßt unnd vermag.
+<lb n="112" />Unnd wiewol in zugestölltem ains erbarn
+<lb n="113" />raths zu <placeName ref="stadtasg-places-38">sannt Gallen</placeName> schreiben gemelt,
+<lb n="114" />das ir fürsichtig weysheit von dess <persName ref="stadtasg-actors-1552">Hochreutiners</persName> vogt und
+<lb n="115" />freundschafft bericht, das die sachen nit
+<lb n="116" />dermassen wie inen fürgeben gestaltet,
+<lb n="117" />so würdet doch ain sollichs mit ungrund
+<lb n="118" />und widerigem bericht dargethon, sonnder
+<lb n="119" />so hat unnser gewallthaber inen dazu
+<lb break="no" n="120" />malen die transporten frey fürgelegt,
+<lb n="121" />sy dieselben nach notturfft besichtiget und
+<lb n="122" />besehen, auch darauß den grund er
+<lb break="no" n="123" />ganngner hanndlung vernommen mögen,
+<lb n="124" />auff welcher innhalt derselb unnser ge
+<lb break="no" n="125" />walthaber gehanndelt, dann bemelter <persName ref="stadtasg-actors-1552">Hoch
+<pb facs="StadtASG_Missive_749_1924.JPG" n="6" />
+<lb break="no" n="126" />reutiner</persName> zumaln ledig gewest unnd unnsern
+<lb break="no" n="127" />halb an alle verrer hinderung seines ge
+<lb break="no" n="128" />fallens hanndlen und wandlen mögen,
+<lb n="129" />wie er noch thun mag.
+<lb n="130" />So wurdet auch von unns mit nichten gestanden,
+<lb n="131" />das der erganngen endurthail, so durch
+<lb n="132" />die herrn <orgName ref="stadtasg-actors-148">burgermaister und rathe zu
+<lb n="133" />sannt Gallen</orgName> gesprochen, in ainichem mangel
+<lb n="134" />gelaßen, dann so dieselb aigentlich besichtiget,
+<lb n="135" />so legt sie unns oder unnserm gewalthaber
+<lb n="136" />verrer oder weitter nit auff, dann das
+<lb n="137" />ir fürsichtig weysheit von dem tranßporten unnd dem
+<lb n="138" />gewallt abschrifft geben werden, deßgleichen
+<lb n="139" />das wir auch dem herrn <persName ref="stadtasg-actors-998">Ambrosio Schlumpfen</persName>
+<lb n="140" />alls dess <persName ref="stadtasg-actors-1552">Hochreutiners</persName> vogt biß weyhen
+<lb break="no" n="141" />nachten von dem vertrag, so zwischen unns
+<lb n="142" />und dem <persName ref="stadtasg-actors-1552">Hochreutiner</persName> nach entledigung
+<lb n="143" />der gefangkhnuß auffgericht glaubwürdig
+<lb n="144" />abschrifft schickhen söllen.
+<lb n="145" />Nun hat aber günstig gepietend herrn
+<lb n="146" />unnser anwald, wie er unns bericht,
+<lb n="147" />ainem erbarn rath die copien der
+<lb n="148" />tranßporten und gewalt instruments
+<lb n="149" />allßbald überraicht, im fall aber, da es
+<lb n="150" />nit geschehen, so seyen wir dess noch erpüttig
+<lb n="151" />zuthun.
+<pb facs="StadtASG_Missive_749_1925.JPG" n="7" />
+<lb n="152" />So haben wir dem herrn <persName ref="stadtasg-actors-998">Ambrosio Schlumpfen</persName>
+<lb n="153" />mündtlich, auch volgends schriftlich berichten
+<lb n="154" />lassen, das wir mit gedachtem <persName ref="stadtasg-actors-1552">Hochreutiner</persName>
+<lb n="155" />weder vor noch nach seiner erledigung dhain
+<lb n="156" />anndern vertrag auffgericht dann die
+<lb n="157" />tranßporten, desshalb wir ime dhain ab
+<lb break="no" n="158" />schrifft schickhen khönnden, sonnder hallten
+<lb n="159" />unns allain der transporten, dabey
+<lb n="160" />lassen wir es auch beleiben.
+<lb n="161" />Auß dem edel eernvöst fürsichtig weysheit unnd ein ieder ver
+<lb break="no" n="162" />stenndiger mit grund abzunemmen, das der
+<lb n="163" />urthail von unns nit mangel gelassen,
+<lb n="164" />sonders sovil sein sollen oder mögen, gnügsamm
+<lb n="165" />volzug und statt geschehen ist unnd desshalb
+<lb n="166" />unns unmöglich weitters dz unns die urtail
+<lb n="167" />aufflegt zuthun oder zuerstatten.
+<lb n="168" />Das aber iezo darein geflochten, das die
+<lb n="169" />rechnungen nit wie sich gepürt gegenain
+<lb break="no" n="170" />annder gestellt und der urtheil nit statt
+<lb n="171" />oder genuegen geschehen etc., das ist ettwas
+<lb n="172" />wundersam zu hören, dieweil doch die
+<lb n="173" />urtheil gar von khainer rechnung meldung
+<lb n="174" />thut oder mit dem wienigisten darinn
+<lb n="175" />nit gedacht wirt.
+<lb n="176" />Damit aber edel eernvöst fürsichtig weysheit darauff bericht
+<pb facs="StadtASG_Missive_749_1926.JPG" n="8" />
+<lb n="177" />unnd gnügsam erinnert werden, das
+<lb n="178" />wir unnserer sachen khain abscheuhen
+<lb n="179" />haben, so ist die warhait, das ich <persName ref="stadtasg-actors-1550">Jörig
+<lb n="180" />Weickhman</persName> alles das, so ich in <placeName ref="stadtasg-places-196">Lyon</placeName>
+<lb n="181" />diser von dem <persName ref="stadtasg-actors-1552">Hochrütiner</persName> unns zuge
+<lb break="no" n="182" />trochnen schädlichen beschwerlichen unnd
+<lb n="183" />unthreulichen hanndlung halb fürgenommen,
+<lb n="184" />mit ordenlichem rechten nach der herrschafft
+<lb n="185" />weesenlichem gebrauch gehanndelt unnd
+<lb n="186" />durch mich selbs nichts unnderzogen, sonnder
+<lb n="187" />ist dasselb och durch annder erbar leuth
+<lb n="188" />unnd beysein glaubwürdiger gezeugen
+<lb n="189" />geschehen.
+<lb n="190" />Unnd hat <persName ref="stadtasg-actors-1552">Martin Hochreutiner</persName> sein be
+<lb break="no" n="191" />khanndtnus vor den darzu von der ober
+<lb break="no" n="192" />khait verordneten gethon, unnd ich <persName ref="stadtasg-actors-1550">Jörig
+<lb n="193" />Weickhman</persName> die suma, was er uff unnser
+<lb n="194" />namen und glouben auffgebracht, ent
+<lb break="no" n="195" />richten und zufriden söllen muessen.
+<lb n="196" />Entgegen ist unns vom <persName ref="stadtasg-actors-1552">Hochreutiner</persName> die
+<lb n="197" />transportt seiner guetter, wie offt gemelt,
+<lb n="198" />geschehen denn wir unns nach bösstem
+<lb n="199" />fleyß unnderzogen und solicher tranßportierter
+<lb n="200" />gueter noch täglich dermassen zu under
+<lb break="no" n="201" />ziehen gedennckhen, damit wir bezalt
+<lb n="202" />werden.
+<pb facs="StadtASG_Missive_749_1927.JPG" n="9" />
+<lb n="203" />Das wir aber günstig gepietend herrn
+<lb n="204" />diser zeit aller sachen lautere rechnung
+<lb n="205" />thun söllen, ist unns weder mentschlich
+<lb n="206" />noch müglich, dann das so unns vom <persName ref="stadtasg-actors-1552">Hoch
+<lb break="no" n="207" />reutiner</persName> übergeben, sein zum thail ge
+<lb break="no" n="208" />legne guettere, waaren auch verthädingte
+<lb n="209" />schulden, da dann gar ungewiß, was uß
+<lb n="210" />den guetter unnd waaren erlösst oder
+<lb n="211" />von den schulden eingebracht wirdet oder
+<lb n="212" />werden mag. Wir wollten doch aber
+<lb n="213" />nichts liebers sehen, wünschen unnd begern,
+<lb n="214" />dann das sollichs alles zu gelt gemacht
+<lb n="215" />oder in sollicher richtigkhait were, das wir
+<lb n="216" />zu dem unnsern (welches wir mit grossem
+<lb n="217" />unnserm nachthail und schaden gerathen
+<lb n="218" />unnd fürsorgelich noch lanng entpören
+<lb n="219" />müessen) khommen unnd ordenliche rech
+<lb break="no" n="220" />nung thun möchten.
+<lb n="221" />Es soll auch edel eernvöst fürsichtig weysheit ain ersamer rath
+<lb n="222" />zu <placeName ref="stadtasg-places-38">sannt Gallen</placeName> und meniglich unns
+<lb n="223" />verthrowen, das wir in sachen nit feyren
+<lb n="224" />noch unnsern schaden mit willen lanng
+<lb n="225" />allso tragen, sonnder unnsers höchsten ver
+<lb break="no" n="226" />mögens fürdern unnd allen fleyss thun
+<lb n="227" />wöllen, damit es inn sollichen stannd ge
+<pb facs="StadtASG_Missive_749_1928.JPG" n="10" />
+<lb break="no" n="228" />bracht werde. So dz geschicht, gedennckhen
+<lb n="229" />wir dess <persName ref="stadtasg-actors-1552">Hochreutiners</persName> vögten, freunden,
+<lb n="230" />verwanndten unnd wer dess begert, alles
+<lb n="231" />unnsers empfangs unnd ausstannds
+<lb n="232" />erbare pilliche lautere volkhomne rechnung
+<lb n="233" />zuthun, unns dessen mit nichten verwidern
+<lb n="234" />tragen, auch desselben gar khain abscheuhen,
+<lb n="235" />dann wir nichts annders nur allain das,
+<lb n="236" />so unns von gott allem rechten und pillichait
+<lb n="237" />zusteet, begern oder suchen.
+<lb n="238" />Im fall aber da iemandt an sollichem
+<lb n="239" />zweyfeln unnd vermainen wöllte, das an
+<lb n="240" />sollichen transportierten und zugestöllten
+<lb n="241" />guettern ain grosser vorstannd vorhannden
+<lb n="242" />sein sollt, so mögen wir leiden unnd
+<lb n="243" />gern sehen, das unns dieselben unnsers auß
+<lb break="no" n="244" />stannds entrichten und hebigen willen machen,
+<lb n="245" />so wöllen wir derselben transportierten
+<lb n="246" />unnd zugestöllten guetter, sovil denn noch
+<lb n="247" />vorhannden (mit pillichem abschlag der ver
+<lb break="no" n="248" />kaufften unnd was wir daran einge
+<lb break="no" n="249" />nommen), gern abtretten und denselbigen
+<lb n="250" />auslöseen, lüfern unnd zustöllen.
+<lb n="251" />Sollichs alles edel eernvöst fürsichtig weysheit wir uff vil
+<lb break="no" n="252" />dachter herrn zu <placeName ref="stadtasg-places-38">sannt Gallen</placeName> schreiben
+<pb facs="StadtASG_Missive_749_1929.JPG" n="11" />
+<lb n="253" />unnserhalben zu nottürfftigem bericht
+<lb n="254" />unnderthenig anzeigen wöllen, bitten,
+<lb n="255" />sy wölle unns sollicher zulag damit günstig
+<lb break="no" n="256" />tlich entschuldigt haben. Das wöllen wir
+<lb n="257" />umb dieselb unnser günstig gepiettend herrn
+<lb n="258" />unnderthenig unnd mit fleiß zuverdienen
+<lb n="259" />so genaigt sein allß schuldig wir unns er
+<lb break="no" n="260" />khennen unnd thun unns derselben darmit
+<lb n="261" />bevelhen.
+<lb n="262" />Edel eernvöst fürsichtig weysheit
+<lb n="263" />unndertheniger gehorsammer
+<lb n="264" />rathsfreund und mitburger
+<lb n="265" /><persName ref="stadtasg-actors-1551" role="issuer">Joß</persName> und <persName ref="stadtasg-actors-1550" role="issuer">Jörig Weickh
+<lb break="no" n="266" />man</persName> gebrueder.
+<pb facs="StadtASG_Missive_749_1930.JPG" n="12" />
+<lb n="267" />Bericht
+<lb n="268" />herrn <persName ref="stadtasg-actors-1551" role="issuer">Josen</persName> und <persName ref="stadtasg-actors-1550" role="issuer">Jörgen</persName> der
+<lb n="269" />Weickhmann gebrueder.
+</p>
+        </body>
+    </text>
+</TEI>

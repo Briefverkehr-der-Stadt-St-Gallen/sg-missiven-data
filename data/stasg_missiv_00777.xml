@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00777">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 777</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_777_2061/2062</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Lindau antworten auf eine Anfrage von Bürgermeister und Rat zu St. Gallen, wie sie der Verschlechterung umlaufender fremder Münzen begegnet seien. Sie teilen mit, welche Münzsorten in Lindau verboten worden sind: die welschen Sechser mit dem Rollwagen, die Löwentaler, die Retzaner, zuvor zu zwei bzw. einem Batzen angenommen und ausgegeben, sowie alle übrigen neuen, unbekannten welschen Münzen. Verboten seien zudem sämtliche Nürnberger Pfennige und Heller sowie alle anderen Pfennige, von denen nicht vierzehn Stück auf einen Batzen gerechnet würden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+       <term ref="stadtasg-keywords-127">Geld</term>
+<term ref="stadtasg-keywords-376">Münzordnung</term>
+<term ref="stadtasg-keywords-36">Münze</term> 
+<term ref="stadtasg-keywords-422">Münzverschlechterung</term>
+<term ref="stadtasg-keywords-217">Antwort</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-511">Bürgermeister und Rat zu Lindau</orgName>                    <date>1558-03-21</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_777_2061.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freundtlich willig diennst zuvor ersamen
+<lb n="2"/>unnd weisen besonndern lieben und guoten freund.
+<lb n="3"/>Euer ersam wyshait schreiben unnd begern sie zu berichten, welcher
+<lb break="no" n="4"/>massen wir ordnung der welschen müntz halben
+<lb n="5"/>fürgenomen, haben wir alles innhalts vernommen
+<lb n="6"/>unnd geben derselben darauff freundlich unnd nach
+<lb break="no" n="7"/>parlich zuerkhennen, das wir die welschen sechser
+<lb n="8"/>mit dem rollwagen unnd auch die lewen deßgleichs
+<lb n="9"/>die retzaner, <!--Retz in Niederösterreich--> so vorheer für zwen unnd ains patzen
+<lb n="10"/>genommen unnd ausgegeben worden seind, unnd
+<lb n="11"/>alle anndere new welsche unbekannten müntzen,
+<lb n="12"/>darzu alle nürenberger pfening und haller, auch
+<lb n="13"/>alle andere pfening, dern nit vier zehen für ain
+<lb n="14"/>patzen geschlagen werden seind, allhie gar verpotten
+<lb n="15"/>haben. Das wir euer ersam wyshait als unnsern
+<lb n="16"/>besonndern lieben unnd guten freunden, dern
+<lb n="17"/>wir in merrerm freundtlich nachparlich lieb
+<lb n="18"/>unnd diennst zuerzaigen willig sein, auf ir
+<lb n="19"/>schreiben für antwort anzaigen wellen.
+<lb n="20"/>Datum den <origDate when="1558-03-21">21ten tag marty anno etc 58</origDate>.
+<lb n="21"/><orgName ref="stadtasg-actors-511" role="issuer">Burgermaister und
+<lb n="22"/>rathe der statt Lyndow</orgName>.
+<pb facs="StadtASG_Missive_777_2062.JPG" n="2"/>
+<lb n="23"/>Den ersamen unnd weisen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister
+<lb n="24"/>und rathe der statt zu sannt Gallen</orgName> unsern
+<lb n="25"/>besundern lieben und gueten freunden.
+</p>
+        </body>
+    </text>
+</TEI>

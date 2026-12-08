@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00757">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 757</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_757_1969/1976</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Christoph Gnestoff aus Augsburg mahnt in seiner Antwort auf einen Brief an Alexander Hienle in Lindau, dass er ihm die 42 bzw. 68 Kronen, für die Hienle eine Bürgschaft zugunsten der Herren Vogler und Schenck übernommen habe, immer noch nicht zugestellt habe. Gnesthoff gewährt eine letzte Fristerstreckung, danach lasse er sich aber weder durch eine schriftliche noch mündliche Botschaft umstimmen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-30">Zahlung</term>
+<term ref="stadtasg-keywords-13">Schulden</term>
+<term ref="stadtasg-keywords-20">Bürgschaft</term>
+<term ref="stadtasg-keywords-29">Mahnung</term>
+<term ref="stadtasg-keywords-161">Messe</term>
+<term ref="stadtasg-keywords-321">Schriftlich</term>
+<term ref="stadtasg-keywords-93">Mündlich</term>                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1484">Christoph Gnestoff</persName><placeName ref="stadtasg-places-135">Augsburg</placeName>                    <date>1556-10-19</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="stadtasg-actors-1485">Alexander Hienle</persName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Nicole Stadelmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-18</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_757_1969.JPG" n="1"/>
+<p>
+<lb n="1"/><origDate when="1556-10-19">Laus deo 1556, den 19 october</origDate> in <origPlace ref="stadtasg-places-135">Augspurg</origPlace>.
+<lb n="2"/>Gotes gnad zue vor erwirdig hochgelert günstiger her doctor. Wie
+<lb n="3"/>wol ich mich mit erstem poten, so von <placeName ref="stadtasg-places-24">Linda</placeName> kumen würd, versehen
+<lb n="4"/>meinem erstreckhten termin halber euer ersam wyshait würde mir
+<lb n="5"/>die bezalung der 42 und auch der 68 kronen zueschickhen,
+<lb n="6"/>bekumbt mir erst wider ein brief, darin ich vernomen,
+<lb n="7"/>die selb willens gwest, sambt dem iungen Fogler<note>Unklar, welche Person gemeint ist.</note> selbs her
+<lb n="8"/>zue reiten, mit mir abzuekumen, auch vernomen, was
+<lb n="9"/>euer ersam wyshait verhindert, mir ist eyr kranckheit tringlich laid,
+<lb n="10"/>vernim geren, sich doch got lob wider zuer pesserung schickht.
+<lb n="11"/>Yedoch als ir meldung thuet, habt euch mit dem gelt allain
+<lb n="12"/>pürgschafft weis eingelassen, darauff wiss euer ersam wyshait die
+<lb n="13"/>paid verschreibungen pringen, sollichs nicht mit sich der
+<lb n="14"/>halben het ich mich wol versehen, die heten mir sollich gelt,
+<lb n="15"/>weil die verschreibung austrücklich vermegen, das ir mir
+<lb n="16"/>sollich gelt wöllt bezallen, stet nit, das ir mir den
+<lb n="17"/>iungen Fogler und her Schenckhen<note>Unklar, welche Person gemeint ist.</note> yberweisen, und da
+<lb n="18"/>irs gleich thuet, so würd ichs nit annemen, als für schulder
+<lb n="19"/>dan ir kainer mir verschriben, on veracht die gueten heren,
+<lb n="20"/>der ich in warhayt nicht kenne, ich gun inen aller eren
+<lb n="21"/>und guets. Nun hete ich gleich nach verscheinung diser meiner
+<lb n="22"/>gesetzten zeit ein diener hinauff geschickht, dieweil ir als
+<lb n="23"/>melden, selbs her zue kumen, will ich noch <unclear>14</unclear> tag demselben
+<lb n="24"/>zuen yberflus auswarten, als dan so würde ich mich weder
+<lb n="25"/>brief noch mündliche potschaft lassen vorziehen, sunder fortschickhen,
+<lb n="26"/>dan wan eim ding gnueg und schier zue fill ist, soll man
+<lb n="27"/>sollichs auch nit bigeren, weiter zue ziehen, des prechte meer
+<lb n="28"/>fientschafft etc.
+<lb n="29"/>Alls euer er wird weiter melden weil der her Schenckh die,
+<lb n="30"/>die bezalung in <placeName ref="stadtasg-places-16">Franckfurt</placeName> nit thuen kunden, verhoffen
+<lb n="31"/>weil yetz in <placeName ref="stadtasg-places-384">Leibzig</placeName> mess beschehen, darauff wisse euer ersam wyshait,
+<lb n="32"/>das ich oder die meine in <placeName ref="stadtasg-places-384">Leibzig</placeName> nichts zue thuen noch
+<lb n="33"/>weniger wissen ghabt her Schenck, der kumen sol nun, wie
+<lb n="34"/>vorgemelt, mich will sollichs alls nit anfechten, mich gedünkt
+<lb n="35"/>ich verstee euer ersam wyshait schreiben, wahin sich dieselben wenden will,
+<lb n="36"/>ich wirds aber nit thuen, sunder wie euer ersam wyshait handschrifften
+<lb n="37"/>lauten, mich desselben hallten. Hab ich derselben nicht kunden
+<lb n="38"/>verhalten, sich vor costen, schaden, auch was daraus für geschray
+<lb n="39"/>erfolgen mocht, zue verhieten, dan ich west mich vor got und
+<lb n="40"/>der welt wol entschuldigen, damit endung und got dem
+<lb n="41"/>hern bifohlen. Datum supra.
+<lb n="42"/>Euer ersam wyshait
+<lb n="43"/>guetwilliger <persName ref="stadtasg-actors-1484" role="issuer">Cristoff Gnestoff</persName>.
+<pb facs="StadtASG_Missive_757_1970.JPG" n="2"/>
+<lb n="44"/>Dem erwirdigen und hochgelerthen
+<lb n="45"/>her <persName ref="stadtasg-actors-1485" role="recipient">Allixander Hienly</persName> der rechten
+<lb n="46"/>doctor meinem günstigen herren zuo
+<lb n="47"/><placeName ref="stadtasg-places-24">Linda</placeName>.
+</p>
+        </body>
+    </text>
+</TEI>

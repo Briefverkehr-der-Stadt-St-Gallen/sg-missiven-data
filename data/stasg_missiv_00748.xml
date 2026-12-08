@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00748">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 748</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_748_1915/1918</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Landammann und Rat zu Appenzell wenden sich in einem Rechtshilfeverfahren für ihren Landmann Konrad Stricker an Bürgermeister und Rat zu St. Gallen. Stricker wurde auf dem Jahrmarkt in Herisau durch einen gewissen Melchior Spring aus St. Gallen die rechte Hand abgeschlagen. Sie fordern die St. Galler dazu auf, dafür zu sorgen, dass der Geschädigte, der mittellos sei, vom Täter oder vielleicht von dessen Freunden, von denen etliche wohlhabend seien, Schadenersatz erhalte. Die St. Galler sollten ihnen zudem schriftlich mitteilen, wie es um das Vermögen des Täters stehe.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-179">Jahrmarkt</term>
+<term ref="stadtasg-keywords-84">Körperverletzung</term>
+<term ref="stadtasg-keywords-358">Schadenersatz</term>
+<term ref="stadtasg-keywords-550">Reparationszahlung</term>
+<term ref="stadtasg-keywords-21">Rechtshilfe</term> 
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-316">Obrigkeit</term>
+<term ref="stadtasg-keywords-321">Schriftlich</term>               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-506">Ammann und Rat zu Appenzell</orgName>                    <date>1555-12-04</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-18</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_748_1915.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig diennst sampt allem vermögen
+<lb n="2"/>erenn liebs unnd guotts zuovor from fürsichtig ersam
+<lb n="3"/>unnd wiß insonnders günstig guott fründ unnd thrüwen
+<lb n="4"/>liebenn nachpernn. Es ist vor unns erschinen der erber
+<lb n="5"/><persName ref="stadtasg-actors-1476">Cunratt Stricker</persName> unnser lanndtman unnd sich ser erklagt,
+<lb n="6"/>(wie ime bilich von nötten) nachdem im ietz verschiner
+<lb n="7"/><placeName ref="stadtasg-places-65">Herysower</placeName> iarmartt ainer der euweren, genempt <persName ref="stadtasg-actors-1477">Melcher
+<lb n="8"/>Spring</persName>, inns glaß ain glid, namlich die rechte hand, ab
+<lb break="no" n="9"/>gehowenn hab. Daruff so sye ime ernempter <persName ref="stadtasg-actors-1477">Melcher</persName>
+<lb n="10"/>von unnserem lannd enttwichenn und habe im um sinen
+<lb n="11"/>zuogefügten schadenn nüt abthrag gethon, sonnder nach
+<lb n="12"/>gar nüt gegebenn. Wiewol er sorgennt, das gennampter
+<lb n="13"/><persName ref="stadtasg-actors-1477">Melcher</persName> ietz diser zitt wenig hab unnd guott under handen
+<lb n="14"/>hab, hatt er unns ganntz früntlich und thrungenlich
+<lb n="15"/>gebetten, diewil er ain armer gsell und sich mitt
+<lb n="16"/>siner arbaitt thaiglich sölt ernerenn, ime har inn
+<lb n="17"/>behilflich zuo sin, darmit ime ietz older mittler zit
+<lb n="18"/>sin schadenn bezalt werde. So dan iedy oberkaitt dem
+<lb n="19"/>notthürfftigenn unnd begerenden in allen zimlichen und
+<lb n="20"/>bilichenn (sonders in söllichen) rechte zuo verhelfen scholdig
+<lb n="21"/>sind, lanngt haruf an euch unser höchst und nachpür
+<lb break="no" n="22"/>lich pitt, ir wellennd so gnaigt und willig sin unnd
+<lb n="23"/>unns nachpürlicher wis gschrifftlich lassen wissenn,
+<lb n="24"/>ob ernempter <persName ref="stadtasg-actors-1477">Melcher</persName> by euch nach etlich guott habe old
+<lb n="25"/>wie sin handel deshalb stannde. Dan fürwar (wie
+<lb n="26"/>uns dan fürkomen) so hatt genampter <persName ref="stadtasg-actors-1477">Melcher</persName> dem unsren
+<lb n="27"/>die hand abgehowenn und ganntz kain ursach darzuo gehept,
+<lb n="28"/>derhalb bilich, das er <persName ref="stadtasg-actors-1477">Melcher</persName> ime <persName ref="stadtasg-actors-1476">Cunnratten</persName> den schaden
+<lb n="29"/>abthrage. Und so dan gennampter <persName ref="stadtasg-actors-1477">Melcher</persName> sich under
+<lb break="no" n="30"/>ston wett, mit ime <persName ref="stadtasg-actors-1476">Cunnratten</persName> abzekomen, sond sine fründ
+<lb n="31"/>vilicht zuo hilf nemen, die dan etlich, so wir verstanden,
+<pb facs="StadtASG_Missive_748_1916.JPG" n="2"/>
+<lb n="32"/>wol habent sind, ir wellend als dan (als wir guotter
+<lb n="33"/>hofnung sind) an inen vermögenn, das sy wellend ansechen
+<lb n="34"/>den grosen schadenn, so der iren dem armen gsellen zuogfügt
+<lb n="35"/>hatt, unnd ime also behilflich sin. So wir euch
+<lb n="36"/>unserenn nachpürlichenn willen in guottem zuo erzögenn
+<lb n="37"/>habennd, sind wir urbiethung. Datto den <origDate when="1555-12-04">4 tag wolfmon
+<lb n="38"/>anno etc. 1555isten</origDate>.
+<lb n="39"/><orgName ref="stadtasg-actors-506" role="issuer">Lanndtaman und ratt
+<lb n="40"/>zuo Appenzell</orgName>.
+<pb facs="StadtASG_Missive_748_1917.JPG" n="3"/>
+<pb facs="StadtASG_Missive_748_1918.JPG" n="4"/>
+<lb n="41"/>Den frommen fürsichtigenn ersamenn
+<lb n="42"/>unnd wisenn <orgName ref="stadtasg-actors-148" role="recipient">burgermaister und ratt
+<lb n="43"/>zuo sannt Gallenn</orgName> unseren guotten fründen
+<lb n="44"/>unnd gethrüwenn lieben nachpern.
+</p>
+        </body>
+    </text>
+</TEI>

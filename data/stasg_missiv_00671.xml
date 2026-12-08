@@ -130,7 +130,7 @@
 <lb n="57"/>im XLVIII</origDate>.
 <pb facs="StadtASG_Missive_671_1591.JPG" n="3"/>
 <pb facs="StadtASG_Missive_671_1592.JPG" n="4"/>
-<lb n="58"/><persName ref="stadtasg-actors-1326">Michel von Landenbergß</persName>
+<lb n="58"/><persName ref="stadtasg-actors-1326" role="issuer">Michel von Landenbergß</persName>
 <lb n="59"/>sandtbrieff
 <lb n="60"/><date when="1548">1548</date>.
 </p>

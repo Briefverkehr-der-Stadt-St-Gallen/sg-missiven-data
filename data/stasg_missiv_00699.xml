@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00699">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 699</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_699_1705/1706</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Christoph Metzler von Andelberg, Bischof zu Konstanz und Herr der Reichenau, bittet Bürgermeister und Rat zu St. Gallen um die Erlaubnis, in einer hängigen Ehesache Zeugen durch einen eigenen Kommissar in der Stadt verhören zu lassen. Dies wurde dem Bischof entgegen altem Recht und Gebrauch bisher verweigert, obwohl es in diesem Fall um eine Eheangelegenheit handelt, die vor einem geistlichen Gericht verhandelt wird.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+<keywords>
+    <term ref="stadtasg-keywords-261">Geistliches Gericht</term>
+    <term ref="stadtasg-keywords-453">Ehegericht</term>
+    <term ref="stadtasg-keywords-71">Ehe</term>
+    <term ref="stadtasg-keywords-295">Kommissär</term>
+    <term ref="stadtasg-keywords-141">Befragung</term>
+    <term ref="stadtasg-keywords-336">Zeuge</term>
+    <term ref="stadtasg-keywords-337">Zeugenaussage</term>
+    <term ref="stadtasg-keywords-188">Bischof</term>
+    <term ref="stadtasg-keywords-250">Anfrage</term>
+    <term ref="stadtasg-keywords-280">Verweigerung</term>
+    <term ref="stadtasg-keywords-156">Recht</term>
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1373">Christoph Metzler von Andelberg</persName><placeName ref="stadtasg-places-243">Meersburg</placeName>                    <date>1551-07-06</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-05-13</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_699_1705.JPG" n="1"/>
+<p>
+<lb n="1"/><persName ref="stadtasg-actors-1373" role="issuer">Christoff</persName> vonn gots gnaden bischove zuo
+<lb n="2"/><placeName ref="stadtasg-places-7">Costannz</placeName> unnd herr der <placeName ref="stadtasg-places-183">Reichennaw</placeName> etc.
+<lb n="3"/>Unnsern günstigen gruos unnd willen zuovor ersame unnd
+<lb n="4"/>weyse besonndere liebe freünd. Wir seind bericht, wie
+<lb n="5"/>inn ainer an unserm gaistlichenn gericht rechtlich schwebenden
+<lb n="6"/>ehesach halben beweysung inn ewer statt zuothun anerbottenn
+<lb n="7"/>unnd ain comissary dieselbenn zuo verhören verordent worden,
+<lb n="8"/>das ir ime solliche verhöre gespertt, mit dem anhang, ir wellten
+<lb n="9"/>die zeügen selbst verhören unnd derselben sag beschreiben und
+<lb n="10"/>an unnser consistari unnder ewerm sigel verschlossen schicken
+<lb n="11"/>oder gestatten, das die zeügen für unnser consistari erfordert
+<lb n="12"/>unnd daselbst verhört würden etc. Unnd geben eüch dar
+<lb break="no" n="13"/>uff hiemit zuovernemen, das den rechten gemeß nit allain
+<lb n="14"/>bey unnserm, sonnder allen gaistlichenn gerichten von alter
+<lb break="no" n="15"/>heerkomen unnd gebreüchlich, wann in ainer rechthang
+<lb break="no" n="16"/>enden ehesach beweisung zuothun erbottenn unnd erkenndt,
+<lb n="17"/>das dieselbig durch ainen vom consistari geordneten comissari
+<lb n="18"/>uff sonnder recht gegründte, gebreüchliche unnd notturfftige
+<lb n="19"/>fragstuckh eingenomenn unnd im latein beschriben über
+<lb break="no" n="20"/>geben unnd daruff rechtlicher ordnung nach, wie sich gepürt,
+<lb n="21"/>fürgeschrittenn würdt, welches durch anndere verhöre nit be
+<lb break="no" n="22"/>schehen kan noch soll. Unnd die weil wir unns versehen,
+<lb n="23"/>ir seyen nit gemaint, dem gegründten ordenlichen weg
+<lb n="24"/>rechtens hierinn sein allte unnd notturftige breüch zuonemen,
+<lb n="25"/>zoverhindern oder zuoendern, so ist unnser güettlichs
+<lb n="26"/>gesynnen, ir wollent nochmals gestatten, das durch ainenn
+<lb n="27"/>unnsers consistariumbs geordneten comissari von ettlichen
+<lb n="28"/>ernentten personen bey eüch die zeügknus eingenomenn
+<lb n="29"/>unnd darmit das recht alltem brauch und der notturfft
+<lb n="30"/>nach gefürdert werde. Das wellen wir unns billich zuogeschehen
+<lb n="31"/>verlassen unnd eüch in allen gnedigst hinwider zuowillfarn geneigt
+<lb n="32"/>sein. Datum <origPlace ref="stadtasg-places-243">Mörspurg</origPlace> <origDate when="1551-07-06">monntags den sechsten iulii anno etc. 51</origDate>.
+<pb facs="StadtASG_Missive_699_1706.JPG" n="2"/>
+<lb n="33"/>Den ersamen unnd weysen unsern besondern lieben
+<lb n="34"/>freünden <orgName ref="stadtasg-actors-148" role="recipient">burgermaister und rath der statt zuo sandt
+<lb n="35"/>Gallenn</orgName>.
+</p>
+        </body>
+    </text>
+</TEI>

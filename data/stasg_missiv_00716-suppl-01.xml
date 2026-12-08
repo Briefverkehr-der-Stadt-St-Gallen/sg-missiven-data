@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00716-suppl-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 716 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Beilage zur Missive Nr. <ref target="stasg_missiv_00716">716</ref>. Kanzleivermerke am Ende der Missive.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_716_1771/1778</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Kaiser Karl V. schreibt an die Tagsatzung der Eidgenössischen Orte und ermahnt sie, dass sie einen gemeinsamen Vertrag zur Einschränkung des Solddienstes unterschrieben haben, insbesondere auch deshalb, weil er weitere Unruhen im Reich befürchtet, obwohl mit der Unterzeichnung des Passauer Vertrags der Fürstenaufstand formell beendet ist. Der Kaiser erwartet die Bestrafung jener, die sich nicht an das Solddienstverbot halten, sowie eine Antwort.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+    <term ref="stadtasg-keywords-364">Tagsatzung</term>
+<term ref="stadtasg-keywords-344">Solddienst</term>
+<term ref="stadtasg-keywords-168">Abschrift</term>
+<term ref="stadtasg-keywords-39">Vertrag</term>
+<term ref="stadtasg-keywords-213">Unruhe</term>
+<term ref="stadtasg-keywords-488">Neutralität</term>
+<term ref="stadtasg-keywords-147">Kaiser</term>
+<term ref="stadtasg-keywords-277">Herzog</term>
+<term ref="stadtasg-keywords-630">Bruder</term>
+<term ref="stadtasg-keywords-183">König</term>
+<term ref="stadtasg-keywords-348">Kurfürst</term>
+<term ref="stadtasg-keywords-275">Fürst</term>
+<term ref="stadtasg-keywords-409">Markgraf</term>
+<term ref="stadtasg-keywords-48">Feindschaft</term>
+<term ref="stadtasg-keywords-405">Reich</term>
+<term ref="stadtasg-keywords-163">Pferd</term>
+<term ref="stadtasg-keywords-83">Frieden</term>
+<term ref="stadtasg-keywords-520">Bündnis</term>
+<term ref="stadtasg-keywords-12">Gesandter</term>
+<term ref="stadtasg-keywords-384">Grafschaft</term>
+<term ref="stadtasg-keywords-316">Obrigkeit</term>
+<term ref="stadtasg-keywords-107">Strafe</term>
+<term ref="stadtasg-keywords-17">Schriftliche Antwort</term>    
+        </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1229">Karl V.</persName><placeName ref="stadtasg-places-487">Landau</placeName>                    <date>1552-09-24</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-750">Eidgenossenschaft</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-21</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_716_1773.JPG" n="1"/>
+<p>
+<lb n="1"/><persName ref="stadtasg-actors-1229" role="issuer">Karl</persName> von gottes gnaden römischer keysser
+<lb n="2"/>zuo allen zyten meerer des <orgName ref="stadtasg-actors-559">Rychs</orgName> etc.
+<lb n="3"/>Ersamen lieben gethrüwen, wir wellen üch gnediger meinung
+<lb n="4"/>nit verhallten, nachdem wir unns mit hertzog <persName ref="stadtasg-actors-1416">Moritz
+<lb n="5"/>von Sachsen</persName> und synen kriegsverwanndten, so den passowischen
+<lb n="6"/>vertrag<note>Passowischer vertrag = Passauer Vertrag vom 2. August 1552.</note> durch unsern früntlichen lieben bruder den römischenn
+<lb n="7"/>zuo <placeName ref="stadtasg-places-41">Hungern</placeName> und <placeName ref="stadtasg-places-42">Behem</placeName> könig<note>Gemeint ist König <persName ref="stadtasg-actors-1185">Ferdinand I.</persName>.</note> etc. unnd andere churfürsten, fürsten
+<lb n="8"/>und stennde des <orgName ref="stadtasg-actors-559">Rychs</orgName> ufgericht, angenommen, verglichen und
+<lb n="9"/>aber marggraaf <persName ref="stadtasg-actors-1405">Albrächt von Branndenburg</persName> unangesechen söllichs
+<lb n="10"/>verthrags inn synem fürgesezten muotwillen unnd sträfflicher
+<lb n="11"/>rebellion gegen uns vetharret und sich zuo unserm unentsagten
+<lb n="12"/>fyendt, dem könig<note>Gemeint ist König <persName ref="stadtasg-actors-752">Heinrich II.</persName>.</note> von <placeName ref="stadtasg-places-131">Franngkrych</placeName>, geschlagen, ouch wie zuo
+<lb break="no" n="13"/>muoten uff vertröstung desselben hilff und bystand nunmeer
+<lb n="14"/>vil guote zyt här im <orgName ref="stadtasg-actors-559">Heyligen Rych</orgName> vil grusamme, unmenntschliche
+<lb n="15"/>und inn der christenheyt zuo geschwygen inn der <orgName ref="stadtasg-actors-559">Tütschen Nation</orgName>
+<lb n="16"/>unerhörte tirany und lästerlichen muotwillen gegen des <orgName ref="stadtasg-actors-559">Heyligen
+<lb n="17"/>Rychs</orgName> gehorsammen stännden unverschulldter und ungewarnetter
+<lb n="18"/>sach erbärmklich getriben und geuebt unnd des noch ferrer ze
+<lb break="no" n="19"/>thuon und zuovollnbringen im mergk und stääter übung ist,
+<lb n="20"/>wie ir dann söllchs one zwyfel gnuogsamm vernommen haben
+<lb n="21"/>werdet, das wir uns demnach gägen söllchem unbillichen
+<lb n="22"/>tyrannischen und lästerlichen fürhaben mit eyner träffen
+<lb break="no" n="23"/>lichen anzal kriegsvolgk zuo rosß und fuos und synnem
+<lb n="24"/>gwalltigen gschütz gefasst gemacht und des gnedigen vorhabens
+<lb n="25"/>sygen, nachdem wir iensydt <placeName ref="stadtasg-places-92">Ryns</placeName> die sachen, so durch
+<lb n="26"/>gedachten marggraafen unnd syne anhänngige frantzosische
+<lb n="27"/>conspirations verwanndten unruowig gemacht worden, wider
+<lb break="no" n="28"/>umb inn ruow unnd friden gestellt, den stännden hiesydts
+<lb n="29"/><placeName ref="stadtasg-places-92">Ryns</placeName>, so glychs faals durch den franntzosen unnd obgedachten
+<lb n="30"/><persName ref="stadtasg-actors-1405">marggraafen</persName> bethrengt werden, mit verlychung des allmächtigen
+<lb n="31"/>hilff und rettung zethuon und bemelltem <persName ref="stadtasg-actors-1405">marggraafen</persName> der
+<lb n="32"/>gepür nach zuobegägenen, wie wir dann allbereyt mit
+<lb n="33"/>unserm gantzen here über <placeName ref="stadtasg-places-92">Ryn</placeName> gesetzt unnd hie ankommen.
+<lb n="34"/>Diewyl wir aber danneben gloublich bericht, wellchermaaßen
+<lb n="35"/>sich gedachter <persName ref="stadtasg-actors-1405">marggraaf</persName> gar nüwlichen mergken lassen, alls ob
+<lb n="36"/>er unsere nidere eerbland mit kriegsgwallt angryffen wollte
+<lb n="37"/>unnd sich daruff mit synem kryegsvolgk der statt <placeName ref="stadtasg-places-488">Didenhofen</placeName>
+<lb n="38"/>genechert, die selben berennen lassen inmaaßen, alls ob er sy
+<lb n="39"/>zuo belegern vorhabens und sich doch hernach zuo den frantzossen
+<lb n="40"/>und den stetten unnd flegken<note>Gemeint sind hier die drei Bistümer Metz, Toul und Verdun.</note> (die der <persName ref="stadtasg-actors-752">könig</persName> von <placeName ref="stadtasg-places-131">Frangkrych</placeName>
+<lb n="41"/>under dem schyn angemaasster fründtschafft durch listige
+<pb facs="StadtASG_Missive_716_1774.JPG" n="2"/>
+<lb n="42"/>hinderganngen den nechstvergangnen frueling ingenommen und dem <orgName ref="stadtasg-actors-559">Ryche</orgName>
+<lb n="43"/>entzogen ouch nach gwalltiger wyss under unträglicher dienstbar
+<lb break="no" n="44"/>keyt und dem <orgName ref="stadtasg-actors-559">Heyligen Rych</orgName> zuo meergklichem abbruch unnd nach
+<lb break="no" n="45"/>theyl inhallt) gewendet, wie ir villicht selb guot wüssens
+<lb n="46"/>habent mocht. Welcher maassen sich ouch der <persName ref="stadtasg-actors-752">könig</persName> von <placeName ref="stadtasg-places-131">Franck
+<lb break="no" n="47"/>rych</placeName> zuobesatzung und bewarung obbestimpter stette und flegken
+<lb n="48"/>die er allso, wie obstaat, dem <orgName ref="stadtasg-actors-559">Heyligen Rych</orgName> gewalltiger wyse vorzuo
+<lb break="no" n="49"/>hallten gedengkt, ouch zuo hilff, rettung und bystand des
+<lb n="50"/><persName ref="stadtasg-actors-1405">marggraafen</persName> sich umb füffthusennt eydtgnossen beworben
+<lb n="51"/>und die selben all bereytt an obgenannte orth fueren lassen,
+<lb n="52"/>dessglychen ouch die andern eydtgnossen, so er den iüngstver
+<lb break="no" n="53"/>schinen frueling inn synen dienst und besolldung angenomm
+<lb break="no" n="54"/>en hatt, wider unnsere eerbland geprucht habenn sölle.
+<lb n="55"/>Wiewol wir uns gäntzlich versechen, söllichs alles syge wider üwern
+<lb n="56"/>alls der oberkeyt willen unnd bevelch geschechen in bedengkung,
+<lb n="57"/>das ir sölliches vermög der pünndtnus, die ir mit <placeName ref="stadtasg-places-131">Frangkrych</placeName>
+<lb n="58"/>habt, nit alleyn nit schuldig, sonnder ouch der eerbeynung, so
+<lb n="59"/>wir mit üch haben, gantz und gar zuo wider ist, inmaassen ir von
+<lb n="60"/>üwern gsanndten so ir neben denen uss unnser graafschafft
+<lb n="61"/><placeName ref="stadtasg-places-281">Burgundi</placeName> von wägen ufrichtung der neutralitet in <placeName ref="stadtasg-places-131">Frangk
+<lb break="no" n="62"/>rych</placeName> abgeverttiget (dessen und sonst üwers wolhalltens wir uns
+<lb n="63"/>gegen üch gantz gnedigklich bedangken) söllichs alles, was sich ouch
+<lb n="64"/>daselbst wyter verlouff und wie hoch berürte eydtgnossen (so also
+<lb n="65"/>wir obluth inn des <persName ref="stadtasg-actors-752">küng</persName> von <placeName ref="stadtasg-places-131">Frangkrychs</placeName> dienst gewässen)
+<lb n="66"/>irer oberkeyt gepott und bevelch uberthretten und derhalben der ge
+<lb break="no" n="67"/>pür nach darumb zuostraafen weren one zwyffel gnuogsamlich
+<lb n="68"/>vernommen haben werdet.
+<lb n="69"/>So ist demnach unser gnedig, flyßig gesinen und begeren an üch,
+<lb n="70"/>ir wöllet inansächung des gnedigen nachpürlichen willens, dess
+<lb n="71"/>wir uns ieder zyt und an allen orten gegen üch beflyssen, ouch der
+<lb n="72"/>allten eerbeynung die wir, wie ir wüsst und erfaren habt, unsers
+<lb n="73"/>theylls ieder zyt ufrichtigklicht und on verbrochenlich gehallten
+<lb n="74"/>fürs erst die ihenigen, so obberürter maassen üwer gepott vherthrätten
+<lb n="75"/>und unserer eerbeynigung zuo wider gehandlet haben, wie sich gepürt
+<lb n="76"/>und ir billich thuon söllet, straafen und mit den anndern, so sich
+<lb n="77"/>ietzo von nüwem inn des <persName ref="stadtasg-actors-752">künigs</persName> von <placeName ref="stadtasg-places-131">Frangkrychs</placeName> dienst begeben
+<lb n="78"/>haben, sölliche fürsächung thuon, das sich niemannds von den
+<lb n="79"/>üwern unnder eynnichenn gesuochten schyn oder erdichten für
+<lb break="no" n="80"/>pilden, bewegen oder verfüren unnd sich allso widerumb, wie
+<lb n="81"/>hievor beschächen, wider uns, das <orgName ref="stadtasg-actors-559">Heylig Ryche</orgName> unnd unnsere
+<lb n="82"/>eerblannde gepruchen lasse, und üch sonst inn söllichem allem
+<lb n="83"/>der gepür nach und dermaassen verhallten, das wir sächen
+<lb n="84"/>mögen, das ir die eerbeynung und sonst alle guote nachpur
+<lb break="no" n="85"/>schafft üwers theyls mit flys und unverbrochenlich zuohallten
+<pb facs="StadtASG_Missive_716_1775.JPG" n="3"/>
+<lb n="86"/>bedacht sygent, wie wir uns dann dessen enntlich und gnädigklichen
+<lb n="87"/>zuo üch versächen und gethrösten unnd dagegen sollichs unnsers
+<lb n="88"/>theyls, wie bisher von unns eerberlich und redlich geschechenn
+<lb n="89"/>und ir im wergk befunnden und erkänth habt, ouch zuothuon gned
+<lb break="no" n="90"/>igklich bedacht sygen, unnd innsonnderheytt nit nachsechen
+<lb n="91"/>oder verhänngen, das sy ichts wider das <orgName ref="stadtasg-actors-559">Heylig Römisch Rych</orgName>, dessen
+<lb n="92"/>stännden und glider ouch unnsere eerblannd unnd lüthe für
+<lb break="no" n="93"/>nemmen unnd hanndlen, sonnder vil er üwere unnderthonen,
+<lb n="94"/>so obgemellter wyse sich inn des <persName ref="stadtasg-actors-752">könig</persName> von <placeName ref="stadtasg-places-131">Franngkrych</placeName> dienst
+<lb n="95"/>begeben, diewyl sy glycher wyse wie vor wider die gepür ze
+<lb break="no" n="96"/>hanndlen unnd sich zuoertzeigen durch listige practicierung
+<lb n="97"/>möchten gepracht werden, fürderlichen wider abverorderenn.
+<lb n="98"/>Daran thuot und bewysst ir uns zuo sampt der billicheytt
+<lb n="99"/>ein sonnder angenems gefallen in gnaaden und allem
+<lb n="100"/>guoten widerumb üch zuoerkennen. Unnd sygen hieruff
+<lb n="101"/>üwer fürderlichen zuverlesigen unnd schrifftlichen antwort
+<lb n="102"/>gewertigen. Geben inn unnser und des rychs
+<lb break="no" n="103"/>statt <origPlace ref="stadtasg-places-487">Lanndow</origPlace> am <origDate when="1552-09-24">XXIIIIten des monats septembris
+<lb n="104"/>anno etc. LII unnsers keysserthuoms im XXXIIten</origDate>.
+<lb n="105"/><persName ref="stadtasg-actors-1229" role="issuer">Carolus</persName>
+<lb n="106"/>Den eersammen unsern und des <orgName ref="stadtasg-actors-559">Rychs</orgName> lieben getrüwen und
+<lb n="107"/>allen orten gemeynner <orgName ref="stadtasg-actors-750" role="recipient">Eydtgnosschafft</orgName> oder der selben raths
+<lb n="108"/>und sanndtbotten samet unnd sonnderlich.
+<pb facs="StadtASG_Missive_716_1776.JPG" n="4"/>
+</p>
+        </body>
+    </text>
+</TEI>

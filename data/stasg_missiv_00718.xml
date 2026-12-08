@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00718">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 718</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00717">717</ref> und <ref target="stasg_missiv_00728">728</ref>.</p></note></notesStmt>  
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_718_1785/1788</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die in Tübingen Theologie Studierenden Joachim Gaisberg und Sebastian Uriel Appenzeller bitten Ambrosius Eigen, Bürgermeister zu St. Gallen, ihnen auch weiterhin Unterstützung zu gewähren. Entgegen den, in einem vorausgehenden Brief erhobenen Vorwürfe würden sie fleissig und unermüdlich studieren. Sie sind gerne bereit, jeweils eine halbjährliche Aufstellung ihrer Ausgaben zu senden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-603">Supplikation</term>
+<term ref="stadtasg-keywords-437">Kostenverzeichnis</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-435">Studium</term>
+<term ref="stadtasg-keywords-370">Buch</term>                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1417">Joachim Gaisberg</persName> <persName ref="stadtasg-actors-1415">Sebastian Uriel Appenzeller</persName> <placeName ref="stadtasg-places-489">Tübingen</placeName>                    <date>1553-03-09</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="stadtasg-actors-1288">Ambrosius Eigen</persName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-21</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_718_1785.JPG" n="1"/>
+<p>
+<lb n="1"/>Fürsichtige ersamme weise günstige gnaedige herren
+<lb n="2"/>insonders trüwe liebe vaetter euwer wyßhaitt sye unser gantz
+<lb n="3"/>willige geflißne schuldige unnd pflichtige dienst alzeit
+<lb n="4"/>in aller unnderthenigkait unnd gehorsamme zuovoran
+<lb n="5"/>beraidt etc. Fürsichtige weise insonders gnaedige herren
+<lb n="6"/>treüwe liebe vaetter, wir habend euwer wyßhaitt ernstlich schreiben
+<lb n="7"/>an unns klain fuegen gethuon auff den <date when="1553-03-08">8 tag marty</date>
+<lb n="8"/>underthenigklich unnd gehorsamklich empfangen unnd
+<lb n="9"/>vernommen, in welchem euwer wyßhaitt schriben hoch bedurtt
+<lb n="10"/>unnd an angezögt, das unns ring geachtenn
+<lb n="11"/>warlich seer bekümmeret unnd hertzlichen bekrenckt, wo wir
+<lb n="12"/>mitt wortten geschrifftlicher weiß oder anderem, so unns
+<lb n="13"/>underthenigen nit gezimpt, gegen euwer wyßhaitt herfürgethuon
+<lb n="14"/>habend, bittend och euwer wyßhaitt gantz demuotig ernstlich mit
+<lb n="15"/>aller underthenigkait unnd gehorsamme, welle sollichs
+<lb n="16"/>unns armen waislin ins arg nit rechnen, sonder gnaedig
+<lb break="no" n="17"/>klich unnd vaetterlich verzeichen unnd zuguottem haltten.
+<lb n="18"/>Unnd diewil euwer wyßhaitt unser gnaedig herren unnd vaetter bege
+<lb break="no" n="19"/>rend unnd wellend by disem botten, was sy unns ernstlich
+<lb n="20"/>gebotten hab, zuo studieren widerumb belesen, so schickend
+<lb n="21"/>wir den selbigen brieff in disem brieff gantz gehorsam
+<lb break="no" n="22"/>klich. Demnach diewil euwer wyßhaitt gentzlich befelch ist, das
+<lb n="23"/>wir theologiam studieren unnd lernen sollend, der selbigen
+<lb n="24"/>mit allem fleiß unnd ernst obzuligen sampt den sprachen
+<lb n="25"/>unnd anderen notwendigen künsten, erzogen wir alweg
+<lb n="26"/>unns gehorsamcklich mit sonderem fleiß unnd ernst, dem
+<lb n="27"/>nach zuokommen, ist och unnser will unnd mainung, euwer
+<lb n="28"/>wyßhaitt in allem dem, was sy unns gebietund alzeitt willig und
+<pb facs="StadtASG_Missive_718_1786.JPG" n="2"/>
+<lb n="29"/>gehorsamklich nach zuokommen unnd in kainem gantz
+<lb n="30"/>widersezen noch zuo wideren als wenig, als unns die ge
+<lb break="no" n="31"/>schrifft lertt ungehorsamklich zuo leben, unnd ist och unnser
+<lb n="32"/>iüngst schriben mit sinn also gewesen, vermogend die wortt
+<lb n="33"/>anders, ist doch unnser mainnung nit gesin. Diewil aber
+<lb n="34"/>euwer wyshaitt unns nit wil an disem ortt zuo studieren
+<lb n="35"/>verbunden haben, dz wir in diser facultet alhie verkürtzt
+<lb n="36"/>möchtind werden, so sollend wir wil der sterben zuo <placeName ref="stadtasg-places-133">Basel</placeName>
+<lb n="37"/>(als ir bericht synd) nachgelassen, widerumb unverzogen
+<lb break="no" n="38"/>lich in unnser altte herberg unnd studia verfügen, dem
+<lb n="39"/>wellend wir och fleissig nach kommen, dan daselbig wir in
+<lb n="40"/>diser obgemeltten facultet vil mer nutz schaffen weder
+<lb n="41"/>alhie unnd ia och umb ain ringeren pfennig da wonen
+<lb n="42"/>mögend, so habend wir och, als ich hoff, unns da gehaltten,
+<lb n="43"/>das man unns och hieb unnd werd widerumb empfachen
+<lb n="44"/>unnd uns der massen exerzieren unnd üben mit dispu
+<lb break="no" n="45"/>tieren unnd allem dem, so ainem theologo zuo statt und
+<lb n="46"/>zuthun von nötten ist. Witter so ist euwer wyßhaitt will unnd
+<lb n="47"/>mainung, sy welle aller bücher, so wir bisher koufft und
+<lb n="48"/>fürhin zu unnseren notwendigen studys auß irem kosten koffen
+<lb n="49"/>würdind, alle halbe iar uff lengist mit iren tittlen und
+<lb n="50"/>nammen, och was sy kostend, mit sampt anderem stucken
+<lb n="51"/>in unseren rechnungen zuo schicken. Dem wellend wir och
+<lb n="52"/>gantz fleissig nachkommen unnd alß euwer wißhaitt
+<lb n="53"/>zum nechsten, so ihenen müglich ist, dz register all unser
+<lb n="54"/>bücher, wie unnd was sy kostend, zuo schicken, sampt was wir
+<lb n="55"/>hie notwendig verbrucht habend. Wellend also euwre wißhaitt
+<lb n="56"/>demuotigklich fleissig in aller underthenigkait unnd ge
+<lb break="no" n="57"/>horsame bitten, welle unns alles zuo guotten halttend
+<lb n="58"/>unnd unnseren armen waißlinen gnaedige herren und
+<pb facs="StadtASG_Missive_718_1787.JPG" n="3"/>
+<lb n="59"/>treüwe liebe vaetter wie bißher, des wir unns genzlich vertrö
+<lb break="no" n="60"/>sten. Hiemit bewar der almechtig gott euwre wißhaitt in langem
+<lb n="61"/>und gluckseligem leben unnd regierung. Geben
+<lb n="62"/>zuo <origPlace ref="stadtasg-places-489">Tubingen</origPlace>, auff den <origDate when="1553-03-09">9 tag marty anno 53</origDate>.
+<lb n="63"/>Euwre wyßhaitt
+<lb n="64"/>underthenig unnd
+<lb n="65"/>gehorsamme son
+<lb n="66"/><persName ref="stadtasg-actors-1417" role="issuer">Joachimus Gaisberg</persName>
+<lb n="67"/><persName ref="stadtasg-actors-1415" role="issuer">Sebastian Uriel Appenzeller</persName>.
+<pb facs="StadtASG_Missive_718_1788.JPG" n="4"/>
+<lb n="68"/>Dem fürsichtigenn ersammen unnd
+<lb n="69"/>weisen herrn <persName ref="stadtasg-actors-1288" role="recipient">Ambrosio Aigen</persName> buergermai
+<lb break="no" n="70"/>ster der statt zu <placeName ref="stadtasg-places-38">Sanntgallen</placeName> unserem
+<lb n="71"/>gebiettundenn herren zuo <placeName ref="stadtasg-places-38">Santgallen</placeName>
+<lb n="72"/>zuo überantwurtten. <placeName ref="stadtasg-places-38">Santgallen</placeName>.
+</p>
+        </body>
+    </text>
+</TEI>

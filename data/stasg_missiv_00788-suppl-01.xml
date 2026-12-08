@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00788-suppl-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 788 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <notesStmt><note><p>Beilage zur Missive Nr. <ref target="stasg_missiv_00788">788</ref>. Die Auszeichnung wurde zurückgestellt.</p></note></notesStmt><sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_788_2103/2104</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Statthalter, Vogt und Gericht zu Staufen senden an Bürgermeister und Rat zu St. Gallen eine Liste der Unkosten, die sie im Fall des psychisch erkrankten St. Gallers Bernhard Weber hatten.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-53">Krankheit</term>
+<term ref="stadtasg-keywords-174">Rechnung</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-67">Bekleidung</term>
+<term ref="stadtasg-keywords-2">Geleit</term>
+<term ref="stadtasg-keywords-564">Fenster</term>
+<term ref="stadtasg-keywords-377">Bader</term>
+<term ref="stadtasg-keywords-373">Schreiber</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1524">Statthalter, Vogt und Gericht zu Staufen</orgName>                    <date>1558-11-14</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="open">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-10-19</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_788_2103.jpg" n="1"/>
+<p>
+<lb n="1"/>Umbcosten, so auff <persName ref="stadtasg-actors-1525">Bernharten
+<lb n="2"/>Webern</persName> von <placeName ref="stadtasg-places-38">sanct Gallennn</placeName>,
+<lb n="3"/>so unbesindt worden, gangen
+<lb n="4"/>in anno LVIIIten.
+<lb n="5"/>Item so hat Barthlime Schaffhaußer
+<lb n="6"/>Joachim unnserm botten weytters
+<lb n="7"/>für sein ganng unnd arbayt, uber
+<lb n="8"/>das so ime zue sanct Gallen
+<lb n="9"/>wordenn, gebenn I gulden.
+<lb n="10"/>Item dem bader für drey
+<lb n="11"/>fennster zemachen geben, so der
+<lb n="12"/>arm mentsch verschlagen,
+<lb n="13"/>I gulden VI d.
+<lb n="14"/>Item mer dem Schinderhanßer
+<lb n="15"/>von aim fennster zemachen
+<lb n="16"/>II batzen IIII d.
+<lb n="17"/>Item dem Hürtten, das er
+<lb n="18"/>ime ain nacht gewachet
+<lb n="19"/>hatt, VI d.
+<lb n="20"/>Item dem Hertter unnd seiner
+<lb n="21"/>frauwen, so taglich umb inne
+<lb n="22"/>unnd vil arbait mit ime haben
+<lb n="23"/>müeßen, VI plaphart.
+<pb facs="StadtASG_Missive_788_2104.JPG" n="2"/>
+<lb n="24"/>Item bey dem würt zue der
+<lb n="25"/>Kronnen in seiner krannckhait
+<lb n="26"/>verzert XVIII batzen.
+<lb n="27"/>Item dem stattknecht,
+<lb n="28"/>so sonderlich gar vil große
+<lb n="29"/>mühe unnd arbayt mit ime
+<lb n="30"/>gehapt, auch für ain pfundt
+<lb n="31"/>liechter, so mit ime verbrent
+<lb n="32"/>wordenn, 4 batzen V d.
+<lb n="33"/>Item mer hat gemelter Barthlime
+<lb n="34"/>Schaffhußer ausgeben umb ain par
+<lb n="35"/>wullin hoßen und ain wullin
+<lb n="36"/>hembdt XXIII batzen.
+<lb n="37"/>Mer ime Bernharten umb
+<lb n="38"/>ain par schuech geben 4 batzen 8 d.
+<lb n="39"/>Item mer ime Bernharten umb
+<lb n="40"/>ain liderin huetlin geben
+<lb n="41"/>III batzen.
+<lb n="42"/>Item dem schreyber für
+<lb n="43"/>sein arbayt geben III batzen.
+</p>
+        </body>
+    </text>
+</TEI>

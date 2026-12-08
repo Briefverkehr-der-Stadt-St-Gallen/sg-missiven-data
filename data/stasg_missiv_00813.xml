@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00813">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 813</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Pergament. Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00734">734</ref> mit Beilagen, <ref target="stasg_missiv_00745">745</ref> und <ref target="stasg_missiv_00793">793</ref>. Kontext: Katharina Wolf, ledig Wahraus, ist die Schwiegermutter von Leonhard Beck von Beckenstein. Ob die Tochter, also Becks Ehefrau, den gleichen Namen wie die Mutter führt, ist unklar. Frühneuhochdeutsch "Hausfrau" bedeutet auch "Hausherrin; Vorsteherin eines Haushalts", es könnte hier also auch die Schwiegermutter gemeint sein.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_813_2203/2204</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Pergament</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die Räte zu Augsburg bitten Bürgermeister und Rat zu St. Gallen, dass sich der St. Galler Gesandte bei der Tagsatzung in Baden für die Umsetzung des Urteils in der Sache von Katharina Wolf und Leonhard Beck von Beckenstein, einsetzt.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+   
+<term ref="stadtasg-keywords-21">Rechtshilfe</term>
+<term ref="stadtasg-keywords-103">Urteil</term>
+<term ref="stadtasg-keywords-364">Tagsatzung</term>
+<term ref="stadtasg-keywords-474">Hauptmann</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1187">Räte zu Augsburg</orgName>                    <date>1560-09-04</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-12</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_813_2203.JPG" n="1"/>
+<p>
+<lb n="1"/>Den ersamen unnd weysen <orgName ref="stadtasg-actors-148" role="recipient">burgermayster und rathe der stat zu sant Gallen</orgName> unsern lieben und gueten freunden empieten wir die
+<lb n="2"/><orgName ref="stadtasg-actors-1187" role="issuer">rathgeben der stat Augspurg</orgName> unser freuntlich willig dienst zuvor ersam und weys lieb und guet freundt. Nachdem ir vor uns
+<lb n="3"/>durch den <persName ref="stadtasg-actors-1449">von Beckhenstain</persName>, auch sein hausfrauen <persName ref="stadtasg-actors-1446" cert="medium">Katharina Wölffin</persName> und derselben curatores pfleger und freundt beruembt, wie ir
+<lb n="4"/>an iren anligenden sachen und handlungen inen allzeit so günstig und getreulich fürdersam und behilfflich gewesen, das es inen offtermals
+<lb n="5"/>zu guetem erschaffenn und dann die gedacht frau und ire curatores neulich ir rechtsach, wie sy uns berichtend, unser hauptman
+<lb n="6"/><persName ref="stadtasg-actors-1456">Wolfen Grebell</persName> zue <placeName ref="stadtasg-places-105">Fuessach</placeName> erobert, aber die execution der urtl sich etwas verziehen will, so biten wir euch gantz freundtlich, ir wel
+<lb break="no" n="7"/>let sy die frauen abermaln in günstigem bevelch haben, sy diser unser fürschrifft geniessen lassen unnd durch euer gesannten
+<lb n="8"/>zu <placeName ref="stadtasg-places-53">Badenn</placeName> bey den herrn rathspoten der <orgName ref="stadtasg-actors-1458">acht orthen</orgName> die handhabung und execution der frauen erlangter urtl sovil müglich freunt
+<lb break="no" n="9"/>lich befurdern helffen. Das begern wir umb euch gantz freuntlich zuvverdienen. Datum <origDate when="1560-09-04">mitwuch den vierten septembris anno etc. LX</origDate>.
+<pb facs="StadtASG_Missive_813_2204.JPG" n="2"/>
+<lb n="10"/>Den ersamen unnd weysen <orgName ref="stadtasg-actors-148" role="recipient">burgermayster
+<lb n="11"/>unnd rathe der statt zu sanct Gallen</orgName>
+<lb n="12"/>unsern lieben und guetten freunden.
+</p>
+        </body>
+    </text>
+</TEI>

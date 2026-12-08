@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00713-suppl-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 713 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Beilage zur Missive Nr. <ref target="stasg_missiv_00713">713</ref>. Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00705">705</ref> und <ref target="stasg_missiv_00709">709</ref>.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_713_1759/1760</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die Beilage ist ein Dankesschreiben für 50 erhaltene Gulden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-214">Krieg</term>
+<term ref="stadtasg-keywords-570">Not</term>
+<term ref="stadtasg-keywords-13">Schulden</term>
+<term ref="stadtasg-keywords-392">Belagerung</term>
+<term ref="stadtasg-keywords-12">Gesandter</term>
+<term ref="stadtasg-keywords-359">Meister</term> 
+<term ref="stadtasg-keywords-604">Beilage</term>    
+<term ref="stadtasg-keywords-461">Armut</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>           </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1412" evidence="external">Rat und Zunftmeister zu Magdeburg</orgName>                    <date>1552-07-20</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148" evidence="external">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-07-21</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+<p>
+<pb facs="StadtASG_Missive_713_1759.JPG" n="1"/>
+<lb n="1"/>Das auch ewir gestrengenn ernthvesten fuersichtigenn hochwohlgeboren iüngst bemeltem magistro unserm
+<lb n="2"/>gesandtenn fünfftzigk guldenn müntze zuogestaltt, alhie dem
+<lb n="3"/>armuth zuvorreichenn, hatt bemelter magister dieselbigen
+<lb n="4"/>alhie zu nottorfftt der armenn uberanthwortt, des wir
+<lb n="5"/>uns vonn wegenn der armenn gantz fleissigk bedangkenn,
+<lb n="6"/>zweiffels an der liebe godt württ sulchs ewir gestrengenn ernthvesten fuersichtigenn hochwohlgeboren
+<lb n="7"/>im andernn reichlich erstatenn, unnd da wirs auch vor
+<lb break="no" n="8"/>dienenn kontenn, wollenn wir alletzeitt geflissenn und
+<lb n="9"/>willigh seynn. Datum ut in literis.<note>Datum: <origDate when="1552-07-20">20. Juli 1552</origDate>.</note>
+<pb facs="StadtASG_Missive_713_1760.JPG" n="2"/>
+</p>
+        </body>
+    </text>
+</TEI>

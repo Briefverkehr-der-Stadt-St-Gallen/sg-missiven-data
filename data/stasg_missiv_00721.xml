@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00721">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 721</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_721_1797/1800</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Nachdem sich einige St. Galler Textilkaufleute über eine Erhöhung des Zoll- und Gredgeldes in Überlingen beschwert haben, bitten Bürgermeister und Rat zu Überlingen Bürgermeister und Rat zu St. Gallen ihre Kaufleute zu beruhigen und sie über die tatsächlichen Umstände aufzuklären. Es handle sich nicht um eine neue Ordnung, sondern um die Durchsetzung der bisherigen, damit alle Kaufleute gleich behandelt würden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-129">Zoll</term>
+<term ref="stadtasg-keywords-142">Ordnung</term>
+<term ref="stadtasg-keywords-91">Handel</term>
+<term ref="stadtasg-keywords-180">Kaufmann</term>
+<term ref="stadtasg-keywords-164">Tuch</term>
+<term ref="stadtasg-keywords-80">Gredhaus</term>
+<term ref="stadtasg-keywords-258">Leinwand</term>                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-68">Bürgermeister und Rat zu Überlingen</orgName>                  <date>1553-06-13</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-24</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_721_1797.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freundtlich willig diennst unnd
+<lb n="2"/>was wir ehrn liebs unnd guts vermögen
+<lb n="3"/>zuvor ersamen unnd weisen besonnder lieben
+<lb n="4"/>unnd gueten freundt. Wir habenn euwer
+<lb n="5"/>ersam wyshait schreiben, unns verscheiner tagen vonn
+<lb n="6"/>wegen derselben gewannd unnd tuchleutt
+<lb n="7"/>beschwerungen unnd beclagter newerung, uff
+<lb break="no" n="8"/>geschlagnen unnd erhöherten zolls halbenn
+<lb n="9"/>zuo kommen, empfanngen unnd innhalts ver
+<lb break="no" n="10"/>nomen. Unnd geben euwer ersam
+<lb n="11"/>wyshait hinwider ganntz freundtlicher mainung
+<lb n="12"/>zu erkennen, das wir biss daher weder
+<lb n="13"/>euwer ersam wyshait mitburger noch iemandts anndern
+<lb n="14"/>mit ainichen newerungen oder beschwerden
+<lb n="15"/>zubeladen niemaln vorhabenns gewosst
+<lb n="16"/>sein auch dasselbig hinnfurter zuthuenn nit
+<lb n="17"/>minder genaigt. Das aber ain zeitt her von
+<lb n="18"/>dem centner gewannd oder tuchs acht
+<lb n="19"/>phennig zollgelts (von welchen hievor
+<lb n="20"/>pallenn weise allain zwen bemisch für alles
+<lb n="21"/>gegeben) ervordert worden. Isst sollichs durch
+<lb n="22"/>dhain neuwfürgenomme ordnung oder darumb
+<lb break="no" n="23"/>en beschechen, das wir euwer ersam wyshait mitburger
+<lb n="24"/>unnd kauffleutt dardurch zubeschwären
+<lb n="25"/>bedacht, sondern merern thails daher ervollgt,
+<lb n="26"/>dieweyl bey etlichen unnsern hievor gehapten
+<lb n="27"/>grödtmaistern unnd zollern inn irem einziehen
+<lb n="28"/>des zoll unnd grödtgelts uss saumsal unnd
+<lb n="29"/>vergessenhaitt allerlay manngels befunden
+<lb n="30"/>unnd ietzigen unnsern grödtmaistern unnd
+<lb n="31"/>zollern vonn unnd mit ernnst bevelchen
+<pb facs="StadtASG_Missive_721_1798.JPG" n="2"/>
+<lb n="32"/>worden ist, ob habennder irer ord
+<lb break="no" n="33"/>nung zuhallten, welche dises unnd
+<lb n="34"/>merers mit sich brinngt unnd zuerkenn
+<lb break="no" n="35"/>en gibt, habenn sie derselben wie pillich
+<lb n="36"/>gelebt unnd den zoll, auch das grödtgeltt
+<lb n="37"/>von euwer ersam wyshait mitburgernn unnd anndern
+<lb n="38"/>gleichlich eingezogen unnd desshalbenn bey
+<lb n="39"/>iemanndts ainiche spörrung oder pilliche
+<lb n="40"/>verwiderung gespurt unnd befunden.
+<lb n="41"/>Sollten wir nun von euwer ersam wyshait mitburgern
+<lb n="42"/>das allt beruempt zollgelt von ieder
+<lb n="43"/>ballen innsonders gerait nemmen und
+<lb n="44"/>sie bey demselben (welches alles uss erzellten
+<lb n="45"/>unnserer dienner unfleiss unnd wider ir
+<lb n="46"/>ordnung herfleusst) bleiben lassenn,
+<lb n="47"/>könnden euwer ersam wyshait alls die hoch unnd mer
+<lb n="48"/>verstenndigen leuchtlich erwegen, was
+<lb n="49"/>hochenn unnd grossenn einganngs unns
+<lb n="50"/>dasselbig bey anndern zu unns wanndlen
+<lb break="no" n="51"/>den kauffleutten unnd frömbden genach
+<lb break="no" n="52"/>berten personnen prinngen unnd gebenn
+<lb n="53"/>wuerd. Dieweyll nun in
+<lb n="54"/>ermelter unserer ordnnung verstendt
+<lb break="no" n="55"/>lich begriffen, das von aim ieden centner
+<lb n="56"/>insonnders vier phennig zu zoll unnd
+<lb n="57"/>vier pfennig zu grödtgeltt wie von allter
+<lb n="58"/>her gegeben werden soll unnd muss, haben
+<lb n="59"/>euwer ersam wyshait uss dem allem ainiche newer
+<lb break="no" n="60"/>ung zuspurn, sonnder vil mer erzöltten
+<lb n="61"/>unfleiss unnd hinlässigkait abzunemen.
+<pb facs="StadtASG_Missive_721_1799.JPG" n="3"/>
+<lb n="62"/>Bitten derhalben euwer ersam wyshait ganntz
+<lb n="63"/>nachbarlich unnd freundtlich, sie wöllen
+<lb n="64"/>die iren mit angeregter warhaffter
+<lb n="65"/>unnd gegrundter erzelung von iren be
+<lb break="no" n="66"/>clagten beschwerden guetlich abweissenn
+<lb n="67"/>unnd dahin halten, sich an unnserm zoll
+<lb n="68"/>wie anndere (zuverhuetung allerlay
+<lb n="69"/>eingriffs) der gebür zuerzaigen unnd zu be
+<lb break="no" n="70"/>fleissen, so wir dann
+<lb n="71"/>euwer ersam wyshait auch dero kauffleutten unnd
+<lb n="72"/>mittburgern iederzeitt nachberlich freundt
+<lb break="no" n="73"/>lich unnd willfartlich erscheinen unnd
+<lb n="74"/>mögliche gutte befurderung beweisenn
+<lb n="75"/>könnden. Wöllen wir unns zu
+<lb n="76"/>demselben hiemit ganntz freundtlich
+<lb n="77"/>unnd guttwillig anerpotten haben, denen
+<lb n="78"/>wir dises zu wideranndtwurt nit ver
+<lb break="no" n="79"/>hallten söllen. Datum den <origDate when="1553-06-13">13ten tag
+<lb n="80"/>iunii anno etc 53</origDate>.
+<lb n="81"/><orgName ref="stadtasg-actors-68" role="issuer">Burgermaister und ratt
+<lb n="82"/>der statt Uberlingen</orgName>.
+<pb facs="StadtASG_Missive_721_1800.JPG" n="4"/>
+<lb n="83"/>Den fromen fürsichtigen ersamen
+<lb n="84"/>unnd weisen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd
+<lb n="85"/>ratt der statt zu sannt Gallen</orgName> unnsern
+<lb n="86"/>besonndern liebenn unnd gueten
+<lb n="87"/>freunden
+</p>
+        </body>
+    </text>
+</TEI>

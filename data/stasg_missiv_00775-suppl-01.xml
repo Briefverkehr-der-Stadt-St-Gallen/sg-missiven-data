@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00775-suppl-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 775 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Kopie. Beilage zur Missive Nr. <ref targt="stasg_missiv_00775">775</ref>. Die Auszeichnung wurde zurückgestellt.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_775_2053/2056</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Überlingen schreiben an Bürgermeister und Rat zu St. Gallen, dass auf ihren Wochen- und Jahrmärkten zunehmend schlechte italienische Münzen, insbesondere zwei neue Batzen, vorkämen. Die Annahme und Weitergabe dieser und anderer, im Schreiben erwähnter Münzen, solle von der Obrigkeit gegen Strafe wie auch andernorts im Reich verboten werden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+     <term ref="stadtasg-keywords-127">Geld</term>
+<term ref="stadtasg-keywords-36">Münze</term>
+<term ref="stadtasg-keywords-422">Münzverschlechterung</term>
+<term ref="stadtasg-keywords-552">Qualitätskontrolle</term>
+<term ref="stadtasg-keywords-423">Böser Pfennig</term>
+<term ref="stadtasg-keywords-126">Reichsstadt</term>
+<term ref="stadtasg-keywords-405">Reich</term>
+<term ref="stadtasg-keywords-143">Markt</term>
+<term ref="stadtasg-keywords-179">Jahrmarkt</term>
+<term ref="stadtasg-keywords-631">Wochenmarkt</term>
+<term ref="stadtasg-keywords-316">Obrigkeit</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-68">Bürgermeister und Rat zu Überlingen</orgName>                    <date>1558-02-28</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="open">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_775_2053.JPG" n="1"/>
+<p>
+<lb n="1"/>Nachdem meine herrn burgermaister unnd ain
+<lb n="2"/>ersamer rath diser dess hailligen reychsstatt
+<lb n="3"/>Überlingen inn gründtliche unnd grosse erfarung
+<lb n="4"/>komen, wie sollicher auch der täglich augenschein
+<lb n="5"/>zuerkennen gibt, das allerlai italianische welsche
+<lb n="6"/>müntzen, sonnderlich die zwen batzen alhie inn diser
+<lb n="7"/>statt fürnemblich uff dem iar unnd wochenmarckten
+<lb n="8"/>hauffenweyse unnd überflüssig einreysen, wölche doch
+<lb n="9"/>dess pris unnd werdts bei weytem nit sein, darfür
+<lb n="10"/>sie dann diser zeit alhie unnd annderstwo empfanngen
+<lb n="11"/>unnd widerumb usgegeben werden, so sein
+<lb n="12"/>demnach bemelte meine herrn (wie dann an anndern
+<lb n="13"/>umbligennden orten im Hailligen Römischen Reych
+<lb n="14"/>gleichsfals beschehen) gemainem nutzen zufür stannd
+<lb n="15"/>unnd gutem bewägt unnd verursacht werden, solliche
+<lb n="16"/>italianische newfürkomne welsche müntzen alle unnd
+<lb n="17"/>iede sonnderlich aber die bestimpten newen zwen
+<lb n="18"/>batzen allerdings zuverpietten. Unnd ist
+<lb n="19"/>hierauff ains ersamen raths ernnstliche mainung
+<lb n="20"/>unnd bevelch, setzen unnd wöllen auch, das gleich
+<lb n="21"/>ietzt unnd hinfüran inn irer statt, oberkait und
+<lb n="22"/>gerichten die berüerten newfürkomne zwen batzen
+<lb n="23"/>unnd annder dergleichen welsche müntzen fürnemb
+<lb break="no" n="24"/>lich die Miranndulaner <!-- Mirandola, Provinz Modena --> sechs kreutzerer unnd dann
+<lb n="25"/>die Lothringer müntz mit dem tölchlin (welche gemainlich
+<lb n="26"/>unnder der Basler müntz ir ganngennschafft hat und
+<lb n="27"/>hivor auch verpotten werden) unnd dann neben
+<lb n="28"/>denn selben all Wiener, Nürmberger, Nördlinger
+<lb n="29"/>unnd schwartz katzen pfening auch anndere denselben
+<lb n="30"/>gleich unnd gmes kaine darvon gar mit nichten be
+<lb break="no" n="31"/>dingt, noch usgeschlossen nit mer usgegeben, noch inn
+<lb n="32"/>ainicher bezalung genommen werden, sonnder ganntz
+<lb n="33"/>unnd gar mitainannder zunemmen unnd uszugeben
+<lb n="34"/>(bey hoher ains ersammen raths straff) verpotten
+<lb n="35"/>auch dhain bezalung haissen noch sein, doch sonnst
+<pb facs="StadtASG_Missive_775_2054.JPG" n="2"/>
+<lb n="36"/>all annder gut welsch müntzen als Venediger gantze
+<lb n="37"/>unnd halbe martzellen item realen, dessgleichen
+<lb n="38"/>Bononier <!-- Bologna --> drey batzen unnd sechs kreutzerer mit dem
+<lb n="39"/>löwen unnd annder derselben ander guete gleich sollen hierunder
+<lb n="40"/>nit gemaint, sonnder menigelichem inn irem
+<lb n="41"/>press unnd werdt wie bisher zunemen unnd uszugeben
+<lb n="42"/>unverpotten sein.
+<lb n="43"/>Diewyl auch wissennd unnd offenbar, das mer
+<lb break="no" n="44"/>angeregte bose pfening merenthails inn den
+<lb n="45"/>brieflin und bletzlin unnder der zal aines guldins
+<lb n="46"/>oder pfund pfenings vertriben unnd vermenngt
+<lb n="47"/>werden. So ist zum anndern mal ains
+<lb n="48"/>ersamen raths ernnstlicher bevelch, das dieselben
+<lb n="49"/>Wiener, Nürmberger, Nördlinger unnd annder
+<lb n="50"/>dergleichen böss pfennig (wie oblaut) nit mer uss
+<lb break="no" n="51"/>gegeben noch genomen, noch vil weniger vorgehörter
+<lb n="52"/>weyse inn die briefflin unnd bletzlin unnder annder
+<lb n="53"/>gut pfening vermischt werden. Dann ob iemandts
+<lb n="54"/>dasselbig verprechen unnd nit halten, sonnder wie
+<lb n="55"/>vorsteet, die berüerten verpottnen pfening usgeben
+<lb n="56"/>unnd nemmen ald unnder annder gut pfening
+<lb n="57"/>vermenngen wurd, deren ieder, namblich der
+<lb n="58"/>geber unnd nemer, sollen von iedem guldin oder
+<lb n="59"/>pfund pfening innsonnders funff schilling
+<lb n="60"/>pfening zu straff verfallen sein. Darnach
+<lb n="61"/>wüsse sich meniglich zurichten unnd vor nachtail
+<lb n="62"/>auch beruerter straf zuuhueten.
+<lb n="63"/>Datum <origDate when="1558-02-28">monntags nach dem
+<lb n="64"/>sonntag invocavit anno
+<lb n="65"/>1558</origDate>.
+<pb facs="StadtASG_Missive_775_2055.JPG" n="3"/>
+<pb facs="StadtASG_Missive_775_2056.JPG" n="4"/>
+</p>
+        </body>
+    </text>
+</TEI>

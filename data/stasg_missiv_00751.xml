@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00751">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 751</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_751_1937/1940</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Schultheiss und Rat zu Sursee bitten Bürgermeister und Rat zu St. Gallen, ihren Beisassen Franz Schultheiss bei der Erbangelegenheit vom kürzlich in St. Gallen verstorbenen Mann seiner Tante zu unterstützen. Die St. Galler hätten ihnen geschrieben, wenn Schultheiss nicht innert 14 Tagen nach St. Gallen komme, werde ihm nichts zuteil. Nun sei aber der Brief erst nach Ablauf dieser Frist, nämlich am 26. April, übergeben worden, weshalb sie die St. Galler bitten, die Erbteilung nun vorzunehmen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+  <term ref="stadtasg-keywords-82">Tod</term>
+<term ref="stadtasg-keywords-5">Erbe</term>
+<term ref="stadtasg-keywords-21">Rechtshilfe</term>
+<term ref="stadtasg-keywords-59">Frist</term>
+<term ref="stadtasg-keywords-413">Nichte</term>
+<term ref="stadtasg-keywords-251">Stadtrecht</term> 
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-321">Schriftlich</term>
+<term ref="stadtasg-keywords-368">Schultheiss</term>               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1487">Schultheiss und Rat zu Sursee</orgName>                    <date>1556-04-29</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_751_1937.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnseren früntlichen gruß unnd willigen diennst zevor
+<lb n="2"/>edelvest fürsichtig fromm wysen lieben unnd gutten fründen
+<lb n="3"/>unnd getrüwen eidtgnossen. Wyr fügen uwer wyshait zu wissen,
+<lb n="4"/>das uff hüt vor unns erschinen ist <persName ref="stadtasg-actors-1488">Frannts Schulltheis</persName>, unnser
+<lb n="5"/>lieber bysäß, unnd unns bericht, wie sinen basinen man kurtzer
+<lb n="6"/>verschiner zit by üch mit todt abgangen, dem unnd uns allen
+<lb n="7"/>gott der allmechtig gnedig sin wölle, ouch unns ein brieff
+<lb n="8"/>nue von <placeName ref="stadtasg-places-225">Rapperschwil</placeName> sinem fründ dem <persName ref="stadtasg-actors-1489">Jacob Thumisen</persName> har
+<lb break="no" n="9"/>geschriben, welches inhallt lutet, so er nit in vierzehen tagen
+<lb n="10"/>zu üch gen <placeName ref="stadtasg-places-38">sant Gallen</placeName> komme, so werde im nüt me, welches
+<lb n="11"/>datum vor <date when="1556-03-08">mitterfasten</date> ist unnd nue aber erst uff <date when="1556-04-26">sonntags
+<lb n="12"/>iubilate</date> überantwortet worden, unns uff solichs angesucht
+<lb n="13"/>unnd früntlich gebetten, wir wellent nue an uwer ersam wyshait, damit
+<lb n="14"/>unnd er hierin nit verkürtzt, schrifftliche fürderung zugeben
+<lb n="15"/>geruchen. Diewyl wir nue sin bit unnd beger nit unzimlich
+<lb n="16"/>befinden, ouch in dem unnd anderem nue wyllfaren unnd sonnst
+<lb n="17"/>fürderung unnd geneigten willen von sines erbaren wanndels
+<lb n="18"/>wegen zubewysen wolgeneigt sind unnd er nit gehindert, diewil
+<lb n="19"/>nue sollichs erst kundt gethan, deß glichen unnser stattrecht
+<lb n="20"/>ist, das ein erbfall iar und tag soll anstan ungeteillt, biß die
+<lb n="21"/>rechten erben komen, deßglichen von zwenntzig guldin einen zu
+<lb n="22"/>abzug, bitten wyr haruff mit sonnderem flyß früntlich,
+<lb n="23"/>das uwer ersame liebe gedachten <persName ref="stadtasg-actors-1488">Franntz Schulltheis</persName> den unnseren
+<lb n="24"/>in söllicher notturfft unnd gescheffte umb unnseren willen gün
+<lb break="no" n="25"/>stlichen unnd früntlichen befolhen haben darum unnd daran
+<lb n="26"/>sin wöllen, damit nue söllich erbteil unverzogennlich widerfare
+<lb n="27"/>unnd werde, wie nue von billicheit unnd rechts wegen werden unnd
+<lb n="28"/>widerfaren sölle, wie unns nit zwyfflet, das uwer wyshait der gerechtig
+<lb break="no" n="29"/>keit zu fürderung für sich selbß gern thun, unnd in darzu un
+<lb break="no" n="30"/>sers früntlichen fürbits geniessen lassen. Das wellen wir in des
+<lb n="31"/>glich unnd mehrem allzit unverdrossenlich früntlich unnd
+<lb n="32"/>willig gern verdienen, hiemit uwer wyshait gott dem allmechtigen
+<lb n="33"/>befohlen haben. Datum uff <origDate when="1556-04-29">mittwuchen vor Philippi et
+<lb n="34"/>et Jacobi anno XVc unnd LVI iar</origDate>.
+<lb n="35"/><orgName ref="stadtasg-actors-1487" role="issuer">Schulltheis unnd rhatt
+<lb n="36"/>der statt Sursee</orgName>
+<lb n="37"/>im <placeName ref="stadtasg-places-266">Ergöw</placeName>.
+<pb facs="StadtASG_Missive_751_1938.JPG" n="2"/>
+<pb facs="StadtASG_Missive_751_1939.JPG" n="3"/>
+<pb facs="StadtASG_Missive_751_1940.JPG" n="4"/>
+<lb n="38"/>Den edlen erunvesten fürsichtigen frommen
+<lb n="39"/>ersamen wysen <orgName ref="stadtasg-actors-148" role="recipient">burgermeister unnd rhadt
+<lb n="40"/>der statt sannt Gallen</orgName> unnseren
+<lb n="41"/>innsonders lieben gutten fründen unnd ge
+<lb break="no" n="42"/>trüwen eidtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

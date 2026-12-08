@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00691-suppl-02">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 691 Beilage 2</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+                <date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Abschrift. Beilage zur Missive Nr. <ref target="stasg_missiv_00691">691</ref>. Die vollständige Auszeichnung wurde zurückgestellt.</p></note></notesStmt>           <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_691_1671/1674</idno>
+                        <!--<idno type="archival">StadtASG/1/6/691-suppl-02</idno>-->
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Verhörprotokoll des Webers Jakob Beerle. Dieser soll gemäss Johann Muntprat, Statthalter der königlichen Hauptmannschaft, Bürgermeister und Rat zu Konstanz, in Kilchzarten zwei Häuser angezündet haben und sich nun in St. Gallen aufhalten.</p>            </abstract>
+            <langUsage>
+                <language ident='deu'>Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+   <term ref="stadtasg-keywords-62">Brandstiftung</term>
+<term ref="stadtasg-keywords-141">Befragung</term>
+<term ref="stadtasg-keywords-250">Anfrage</term>
+<term ref="stadtasg-keywords-604">Beilage</term>
+<term ref="stadtasg-keywords-220">Landstreicher</term>
+<term ref="stadtasg-keywords-456">Weber</term>
+<term ref="stadtasg-keywords-197">Geständnis</term>
+<term ref="stadtasg-keywords-582">Wirt</term>
+<term ref="stadtasg-keywords-333">Wirtshaus</term>
+<term ref="stadtasg-keywords-263">Vogt</term>
+<term ref="stadtasg-keywords-623">Dorf</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- Absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1353">Johann Muntprat von Spiegelberg</persName>                    <date>1551-02-12</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>                 <date>2026-11-23</date>
+            </change>
+            <change type="tagging" status="open">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-25</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_691_1671.JPG" n="1" />
+<p>
+<lb n="1" />Uff den <origDate when="1551-02-12">12 februarii anno etc. 1551</origDate> hatt <persName ref="stadtasg-actors-1377">Ja
+<lb break="no" n="2" />cob Berli</persName> uff nachvolgennde ime
+<lb n="3" />fürgehaltne articul bekennt und gesagt
+<lb n="4" />wievolgt etc.
+<lb n="5" />Erstlich, er ziehe hin unnd wider, werckhe aber nit
+<lb n="6" />unnd hab für unnd für gelt zu zechen etc. hab ouch
+<lb n="7" />sein frowen von ime gethon unnd ain andere an
+<lb n="8" />sich gehennckt etc.
+<lb n="9" />Daruff er gesagt, er ziehe umb wie ain annderer biderman,
+<lb n="10" />das aber sein wyb nit mer by ime sige, war dann
+<lb n="11" />dieselbig vor ainem iar verschinen selber von ime
+<lb n="12" />geloffen, do hab er besehen, wo er seine kind ver
+<lb break="no" n="13" />dinge, wie er dann gethon unnd sige darnach gen <placeName ref="stadtasg-places-133">Ba
+<lb break="no" n="14" />sel</placeName> komen und umb weber arbait gesehen, ouch by Al
+<lb break="no" n="15" />bon Suter zu Betzingen<note>Stadtteil von <placeName ref="stadtasg-places-325">Reutlingen</placeName></note> und Barthle Schuber
+<lb n="16" />ain zeytlang gewerckt, darnach syge sein weyb
+<lb n="17" />alhie bey dem Schoder wider zu ime kumen, seygen
+<lb n="18" />also sy mitt ain andern hinweg unnd in ain dorff,
+<lb n="19" />Lehen genant, ain mylwegs von <placeName ref="stadtasg-places-342">Freyburg</placeName>, gezogen,
+<lb n="20" />daselbsten er kranckh worden, auch da dannen in dz
+<lb n="21" />dorff Kilchart, da selbsten sy zue ersten in dz würts
+<lb break="no" n="22" />huß, so des vogts huß sig, kumen. Nach gennds in ain
+<lb n="23" />annder würtshuß zu ainem württ, hab ain kropff, da
+<lb break="no" n="24" />rinn sy gezecht, sey sein frow unnd der württ
+<lb n="25" />von ime uß der stuben gangen, welchs ime <persName ref="stadtasg-actors-1377">Berli</persName>
+<lb n="26" />nit gefallen, ouch gedacht, es gannge nitt recht zue,
+<pb facs="StadtASG_Missive_691_1672.JPG" n="2" />
+<lb n="27" />seyge er ouch hinuß getretten, den württ und den knecht
+<lb n="28" />ouch sein <persName ref="stadtasg-actors-1377">Berlins</persName> frowen by ain andern in ainem stadel
+<lb n="29" />erwüscht, da hab er sein frowen geschlagen, syg sy wider
+<lb n="30" />von ime geloffen, hab ouch angehalten, das der knecht
+<lb n="31" />unnd der württ gefanngen werdind, aber der knecht sige
+<lb n="32" />enntrunnen, der württ aber gen <placeName ref="stadtasg-places-342">Freyburg</placeName> gefürtt
+<lb n="33" />worden, den man daselbsten gestrafft etc. Darnach
+<lb n="34" />seyge er wider von <placeName ref="stadtasg-places-342">Freyburg</placeName> gleich den nechsten namlich
+<lb n="35" />an <date when="1551-09-29">sanct Michels abenndt</date> heruff gen <placeName ref="stadtasg-places-38">sanct Gallen</placeName>
+<lb n="36" />zogen unnd by vier wochen von <placeName ref="stadtasg-places-38">sanct Gallen</placeName> alher
+<lb n="37" />zue dem arzet kumen.
+<lb n="38" />Darnach ist er gefragt, was er für gesellen bey ime zue <placeName ref="stadtasg-places-342">Frey
+<lb break="no" n="39" />burg</placeName> gehapt, item ob er nitt Jacoben Stroli von <placeName ref="stadtasg-places-271">Immen
+<lb break="no" n="40" />statt</placeName> und Hannsen im <placeName ref="stadtasg-places-103">Thurgow</placeName> kenne, item ob er nitt
+<lb n="41" />zue Jacoben Stroli zue Husen<note>Vermutlich Hausen im Wiesental.</note> am <placeName ref="stadtasg-places-92">Ryn</placeName> von ersten komen
+<lb n="42" />seyg etc.
+<lb n="43" />Uff dz hatt er gesagt, er habe dhaine gesellen gehapt dann
+<lb n="44" />allain ain weber gsellen, der mitt ime in diennst ge
+<lb break="no" n="45" />arbaitet bey Betzingen und <placeName ref="stadtasg-places-185">Schaffhusen</placeName> seind dörffer,
+<lb n="46" />haisset Hanns, syge uß dem <placeName ref="stadtasg-places-167">Württenberger land</placeName>, item er
+<lb n="47" />kenne weder den Stroli noch Hannsen im <placeName ref="stadtasg-places-103">Thurgow</placeName>, syg
+<lb n="48" />ouch nie zue deren kainen komen etc.
+<lb n="49" />Weyther ist er gefragt, ob der württ, der mit seiner frowen
+<lb n="50" />zueschaffen gehapt haben solt, nitt Mentz haisse, item ob er
+<lb n="51" />ime nit getrowet, er welle ime sein hauß anzünden
+<lb n="52" />und ain roten gügelhan uffs huß setzen unnd ob er und
+<pb facs="StadtASG_Missive_691_1673.JPG" n="3" />
+<lb n="53" />seine gesellen sein württshuß nitt verbrennt haben, auch
+<lb n="54" />locher mit nepper gemacht und angezündt etc.
+<lb n="55" />Darzue er geantwurt, er moge nit wüssen, wie der württ
+<lb n="56" />haisse, er habe aber ain kropff unnd hab ouch ime
+<lb n="57" />nye getrowt unnd dz huß etc. nitt angezündt noch holffen
+<lb n="58" />anzünden etc.
+<lb n="59" />Nach solchem ist er gefragt, wann er von <placeName ref="stadtasg-places-342">Freyburg</placeName> heruß
+<lb n="60" />gen <placeName ref="stadtasg-places-38">sanct Gallen</placeName> komen unnd ob er sid ie zue <placeName ref="stadtasg-places-38">sanct
+<lb n="61" />Gallen</placeName> gewesen syg oder nitt, unnd by wem unnd wo
+<lb n="62" />er die zeyt zue <placeName ref="stadtasg-places-38">sanct Gallen</placeName> gewesen.
+<lb n="63" />Daruff er gesagt, er sige umb <date when="1551-09-29">sanct Michels tag</date> heruff
+<lb n="64" />zogen unnd gen <placeName ref="stadtasg-places-38">sanct Gallen</placeName> zue Rosen Berlinen
+<lb n="65" />komen, es hab ouch ine Gallus Berli in dz
+<lb n="66" /><placeName ref="stadtasg-places-8">Appenzeller land</placeName> geschickt zue seiner besin, darinn
+<lb n="67" />er 3 tag gewesen vor wyhennechten. Item er hab
+<lb n="68" />ouch ungefar 3 tag im <placeName ref="stadtasg-places-64">Reinthal</placeName> die butten tragen Jacoben
+<lb n="69" />Stuber württs schwager zue <placeName ref="stadtasg-places-119">Balgach</placeName>, aber
+<lb n="70" />Gallus unnd Hanß, die Belin haben ine zue Hansen
+<lb n="71" />Eberlin am scheren verdingt in die cost unnd 7 <choice><abbr>s.</abbr><expan>Schilling</expan></choice> <choice><abbr>d.</abbr><expan>Denar</expan></choice> die wochen
+<lb n="72" />geben unnd hab also diewyl so vast er mögen gewerckt,
+<lb n="73" />er sige ouch mitt Gallusen Berlin uff <date when="1551-10-16">sanct
+<lb n="74" />Gallen tag</date> widerumb gen <placeName ref="stadtasg-places-38">sanct Gallen</placeName> zogen
+<lb n="75" />und von dannen by 4 wochen alher kumen zum
+<lb n="76" />artzet.
+<pb facs="StadtASG_Missive_691_1674.JPG" n="4" />
+</p>
+        </body>
+    </text>
+</TEI>

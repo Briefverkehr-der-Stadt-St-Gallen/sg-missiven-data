@@ -45,7 +45,7 @@
             <correspDesc>
                 <correspAction type="sent">
                     <!-- absender kann natuerlich auch mit orgName getaggt sein -->
-                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                    <date>1473-06-25</date>
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38" evidence="external">St. Gallen</placeName>                    <date>1473-06-25</date>
                 </correspAction>
                 <correspAction type="received">
                     <persName ref="stadtasg-actors-603">NN</persName>               </correspAction>

@@ -76,10 +76,10 @@
         <body>
             <pb facs="StadtASG_Missive_680_1621.JPG" n="1"/>
 <p>
-<lb n="1"/>Den ersamen weysen <orgName ref="stadtasg-actors-148">burgermaister und rath zu sanct
-<lb n="2"/>Gallen</orgName> ennpieten wir <persName ref="stadtasg-actors-1353">Hanns Mundtprat</persName>, romisch kuniglicher magister,
+<lb n="1"/>Den ersamen weysen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister und rath zu sanct
+<lb n="2"/>Gallen</orgName> ennpieten wir <persName ref="stadtasg-actors-1353" role="issuer">Hanns Mundtprat</persName>, romisch kuniglicher magister,
 <lb n="3"/>unnsers aller gnedigisten herren verwalter der hauptmanschafft,
-<lb n="4"/>auch <orgName ref="stadtasg-actors-56">burgermaister und rath der statt Costanz</orgName> unnser
+<lb n="4"/>auch <orgName ref="stadtasg-actors-56" role="issuer">burgermaister und rath der statt Costanz</orgName> unnser
 <lb n="5"/>frünndtlich diennst voran. Unnd daby zuvernemen, das
 <lb n="6"/>an <date when="1549-03-06">heutt</date> dato <persName ref="stadtasg-actors-1354">Hanns Syber</persName> von <placeName ref="stadtasg-places-185">Schafhausen</placeName> als anwaldt
 <lb n="7"/><persName ref="stadtasg-actors-1355">Alexannder Payers</persName> unns fürgepracht hatt, als in der

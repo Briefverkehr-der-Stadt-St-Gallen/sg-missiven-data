@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00791">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 791</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_791_2115/2116</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Ulm wenden sich im Namen ihrer Mitbürger Bartholome Mersch und Heinrich Zeller, Gerber, an Bürgermeister und Rat zu St. Gallen. Der St. Galler Bürger Konrad Engwiler schuldet den Ulmer Gerbern Geld für gelieferte Stierhäute. Nun soll Engwiler dem Ulmer Boten Jörg App, Zeiger des Briefes, den Betrag auszahlen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-518">Leder</term>
+<term ref="stadtasg-keywords-30">Zahlung</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-351">Handwerk</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-510">Bürgermeister und Rat zu Ulm</orgName>                    <date>1559-01-10</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-04</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_791_2115.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freundtlich willig dienst zuvor ersammen und weysen lieben
+<lb n="2"/>freund. Unns haben unsere burger <persName ref="stadtasg-actors-1535">Barthlome Mersch</persName> und <persName ref="stadtasg-actors-1534">Hainrich
+<lb n="3"/>Zeller</persName>, beede gerber hanndtwerkhs, zuerkhennen geben, wie ihne eurer weyshait
+<lb n="4"/>mitburger <persName ref="stadtasg-actors-1536">Cuonrath Engweyler</persName> vermög zweyer besigelter handtschrifften,
+<lb n="5"/>namblich ime <persName ref="stadtasg-actors-1535">Barthlome Merschen</persName> umb viertzig stierheut zu zwen guldin
+<lb n="6"/>zehen kreutzern, sechsundachtzig guldin zehen batzen, und dann ime
+<lb n="7"/><persName ref="stadtasg-actors-1534">Hainrichen Zellern</persName> umb vierundviertzig stierheut zu zwen guldin ain
+<lb n="8"/>batzen, neuntzig guldin vierzehen batzen zuthun und schuldig seygen, die
+<lb n="9"/>er umb <date when="1558-07-25">Jacobi verschiners 58sten iars</date> entrichten und bezalen söllen, sie
+<lb n="10"/>aber von ime über manigfaltig ir guetlich ervordern und sein beschehen
+<lb n="11"/>glaublich versprechen und zusagen bißdaher nit bekhommen mögen mit
+<lb n="12"/>bitlichem ansuchen, ihne derwegen an eure weyshait mit fürschrifft furderstonn zuer
+<lb break="no" n="13"/>scheinen verhoffenlich deren nit genug zu geniessen. Derweyl wir nun
+<lb n="14"/>den unsern zugethoner burgerlicher verwandtnuß halben zuo befürdernus
+<lb n="15"/>und allem gutenn schuldigclich und wol genaigt, so ersuchen wir eure weyshait gantz
+<lb n="16"/>freundtlich und fleyssig, sie wöllen mit irem burger ernstlich verschaffen,
+<lb n="17"/>die unsern irs außstannds obgemelt one allen lenngern verzug gutwillig
+<lb n="18"/>zuentrichten und das gelt zaigern ditz unsern beywohnern <persName ref="stadtasg-actors-1537">Jörgen Appen</persName>, dem
+<lb n="19"/>potten, der dasselbig zu empfahen von ihnen bevelch hat zu zestöllen, dann sie
+<lb n="20"/>den leuthen hin und wider auch zu thun, die von ihne bezallt sein wöllen, alles
+<lb n="21"/>mit so freundtlicher willfahrung, wie zu euer weyshait unser sonder vertrauen steet, da
+<lb break="no" n="22"/>mit uch die unsern diser unser fürschrifft nutzbarlich beruemen mögen, begern
+<lb n="23"/>wir umb sie unser bsonder gut freund in gleichem und mehrerm gutwillig
+<lb n="24"/>und freundtlich zuverdienen. Datum <origDate when="1559-01-10">zinstags den 10ten ianuarii anno etc. 59</origDate>.
+<lb n="25"/><orgName ref="stadtasg-actors-510" role="issuer">Burgermaister und rathe
+<lb n="26"/>zu Ulm</orgName>.
+<pb facs="StadtASG_Missive_791_2116.JPG" n="2"/>
+<lb n="27"/>Den ersamen und weysen <orgName ref="stadtasg-actors-148" role="recipient">burger
+<lb break="no" n="28"/>maister und rathe der statt zu sant
+<lb n="29"/>Gallen</orgName> in <placeName ref="stadtasg-places-287">Schweytz</placeName> unsern bsondern
+<lb n="30"/>guten freunden.
+</p>
+        </body>
+    </text>
+</TEI>

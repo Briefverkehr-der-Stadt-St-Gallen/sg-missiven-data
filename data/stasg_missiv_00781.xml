@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00781">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 781</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Zur Sache siehe auch die Missive Nr. <ref target="stasg_missiv_00782">782</ref>.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_781_2075/2078</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgemeister und Rat zu Lindau schreiben Bürgermeister und Rat zu St. Gallen im Konflikt ihrer Bürgerinnen, den Schwestern Anna und Rosina Hunlin, gegen die St. Galler Bürger Christof und Lienhard Zollikofer. Sie bitten die St. Galler, sich dafür einzusetzen, dass die Zollikofer das ergangene Urteil und die ihnen angebotene Kaution akzeptieren.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+  <term ref="stadtasg-keywords-134">Kaution</term>
+<term ref="stadtasg-keywords-103">Urteil</term>
+<term ref="stadtasg-keywords-22">Konflikt</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-511">Bürgermeister und Rat zu Lindau</orgName>                    <date>1558-07-10</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu zu St. Gallen</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-10-05</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_781_2075.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freunndtlich willig diennst zuvor er
+<lb break="no" n="2"/>samen unnd weisen besonndern lieben und guetn
+<lb n="3"/>freund. Unnser burgere <persName ref="stadtasg-actors-1508">Anna</persName> unnd <persName ref="stadtasg-actors-1509">Rosina
+<lb n="4"/>die Hunlinen</persName>, schwestern, haben unns ange
+<lb break="no" n="5"/>pracht, wie das sie gegen unnd wider euer ersam weishait
+<lb n="6"/>mitburgere <persName ref="stadtasg-actors-1511">Christoff</persName> unnd <persName ref="stadtasg-actors-1510">Liennhardt die
+<lb n="7"/>Zollikofer</persName> vor derselben euer ersam weishait in recht gestanden
+<lb n="8"/>unnd gegen ain annder so weit procediert
+<lb n="9"/>haben, das letstlich zwischen inen ain urthail
+<lb n="10"/>eröffnet worden sey, dern sie nu iresthails
+<lb n="11"/>ain benuegen zethun sich erpotten, auch dar
+<lb break="no" n="12"/>auff alls bald zuerstattung auferlegter
+<lb n="13"/>caution etliche euer ersam weishait stattliche burger
+<lb n="14"/>fürgeschlagen, welche aber bemelte Zollikofer<note><persName ref="stadtasg-actors-1511">Christof Zollikofer</persName> und <persName ref="stadtasg-actors-1510">Lienhard Zollikofer</persName>.</note>
+<lb n="15"/>neben verwiderung der letstern urthail
+<lb n="16"/>nit annemen. Dernhalben und darmit
+<lb n="17"/>sie dann bei beruerter urthail gehanndthapt
+<lb n="18"/>unnd gepürenndet caution, die sie auch
+<lb n="19"/>bekomen mugen, von inen angenomen
+<lb n="20"/>werden, päthen sie unns, wir wolten inen
+<lb n="21"/>deshalb unnser fürschrifft an euer ersam weishait mit
+<lb break="no" n="22"/>thailen unnd geben. Dieweil wir dann
+<lb n="23"/>die unnsern zu aller pillichait zu fürdern
+<pb facs="StadtASG_Missive_781_2076.JPG" n="2"/>
+<lb n="24"/>nit allain schuldig, sonder auch wolgenaigt sind,
+<lb n="25"/>so haben wir inen sollich ir begern fueglich
+<lb n="26"/>nit waigern mugen, unnd ist darauff
+<lb n="27"/>an dieselb euer ersam weishait unnser freundtlich und
+<lb n="28"/>vleissig pitt, sie wolle beruerte unnsere
+<lb n="29"/>mittburgere sampt irn mitverwannten
+<lb n="30"/>in günstigem bevelch haben, sie bei irer
+<lb n="31"/>selbst letstgegebnen urthail hanndthabenn
+<lb n="32"/>unnd die Zollikofer<note><persName ref="stadtasg-actors-1511">Christof Zollikofer</persName> und <persName ref="stadtasg-actors-1510">Lienhard Zollikofer</persName>.</note> dahin weisen, das sie
+<lb n="33"/>sich mit zimblicher caution, so sie bekomen
+<lb n="34"/>mugen, benuegen lassen, inn bedennckhung
+<lb n="35"/>das niemannd unmögliche ding auferlegt
+<lb n="36"/>werden soll. Das wollen umb euer ersam weishait
+<lb n="37"/>wir inn sollichem unnd mererm gern
+<lb n="38"/>freundtlich unnd nachparlich beschulden und
+<lb n="39"/>verdiennen. Datum den <origDate when="1558-07-10">10ten tag iulii
+<lb n="40"/>anno etc. 58</origDate>.
+<lb n="41"/><orgName ref="stadtasg-actors-511" role="issuer">Burgermaister und
+<lb n="42"/>rath der statt Lindow</orgName>.
+<pb facs="StadtASG_Missive_781_2077.jpg" n="3"/>
+<pb facs="StadtASG_Missive_781_2078.jpg" n="4"/>
+<lb n="43"/>Den ersamen unnd weisen <orgName ref="stadtasg-actors-148" role="recipient">burger
+<lb break="no" n="44"/>maister unnd rathe der statt zu sandt
+<lb n="45"/>Gallen</orgName> unnsern besundern lieben und
+<lb n="46"/>gueten freunden.
+</p>
+        </body>
+    </text>
+</TEI>

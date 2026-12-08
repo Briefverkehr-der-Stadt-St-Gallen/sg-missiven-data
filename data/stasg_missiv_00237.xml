@@ -57,7 +57,7 @@
             <correspDesc>
                 <correspAction type="sent">
                     <orgName ref="stadtasg-actors-530">Bürgermeister und Rat zu Basel</orgName>
-                    
+                    <persName ref="stadtasg-actors-378">Hans Rot</persName>
                     <date>1451-02-19</date>
                 </correspAction>
                 <correspAction type="received">
@@ -82,7 +82,7 @@
             <pb facs="StadtASG_Missive_237_475.JPG" n="1"/>
             <p>
                 <lb n="1"/>Unser fruntlich willig dienst alezyt bevor ersamen wisen besunder lieben
-                und guten frunde. Uns kompt fur, wie <persName ref="stadtasg-actors-374"><lb n="2"/>Ulrich
+                und guten frunde. Uns kompt fur, wie <lb n="2"/><persName ref="stadtasg-actors-374">Ulrich
                     Schmitter</persName>, unser burger, uns vor uch und den uwern merglich
                 verungelimphet und verclagt habe, über <lb n="3"/>dz im des nit not getan, er uns
                 ouch sin burgrecht nit uffgeben hat, darumbe er uns eyds und eren halp anders <lb n="4"/>denn uns zeverclagen schuldig gewesen und noch ist, dazu er solichs so
@@ -93,7 +93,7 @@
                 kommen, mit warheit underricht werde, so begerent wir uch gütlich ze vernemen, dz
                 eyn frowe <lb n="8"/>by uns, genant <persName ref="stadtasg-actors-375">Margret von Kilchen</persName>, wilent
                 <persName ref="stadtasg-actors-376">Werlins von Kilchen</persName> seligen witwe, des benanten
-                <persName ref="stadtasg-actors-374">Ulrich Schmitters </persName><lb n="9"/>husfrowen mit dem geistlichen
+                <persName ref="stadtasg-actors-374">Ulrich Schmitters</persName><lb n="9"/>husfrowen mit dem geistlichen
                 gericht by uns fürgenomen und gemeynt hat, sy ze beclagen umb etlich scheltwort <lb n="10"/>oder hinderrede, die sy ir zugeleit haben solle, ir an ir ere rürende.
                 Also hat ir <persName ref="stadtasg-actors-374">Ulrich Schmitters</persName> frowe da nit <lb n="11"/>wollen
                 antwurten, sunders er het an uns begert, wir sollent die <orgName ref="stadtasg-actors-572">von
@@ -155,7 +155,7 @@
                 willig sin, und sye uch der sache <lb n="48"/>halp uczit begegenet und für begegenen
                 wurde, begerent wir uns verschriben wißen ze laßen. Geben <lb n="49"/>uff
                 <origDate when="1451-02-19">fritag post Valentini anno domini etc. Lprimo</origDate>. <lb n="50"/><persName ref="stadtasg-actors-378" role="issuer">Hanns Rote</persName>, ritter,
-                <orgName ref="stadtasg-actors-530">burgermeister <lb n="51"/>und der rate zu Basel</orgName>. <pb facs="StadtASG_Missive_237_476.JPG" n="2"/>
+                <orgName ref="stadtasg-actors-530" role="issuer">burgermeister <lb n="51"/>und der rate zu Basel</orgName>. <pb facs="StadtASG_Missive_237_476.JPG" n="2"/>
                 <lb n="52"/>Den ersamen wisen unsern besunder lieben und guoten <lb n="53"/>frunden
                 dem <orgName ref="stadtasg-actors-148" role="recipient">burgermeister und dem rate zu sant <lb n="54"/>Gallen</orgName>. </p>
         </body>

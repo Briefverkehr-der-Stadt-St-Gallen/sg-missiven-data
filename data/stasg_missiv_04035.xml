@@ -63,7 +63,7 @@
         <body>
             <pb facs="StadtASG_Missive_4035_16287.jpg" n="1"/>
 <p>
-<lb n="1"/>Von gottes genaden <persName ref="stadtasg-actors-847">Maximilian</persName>, pfalzgraf bey
+<lb n="1"/>Von gottes genaden <persName ref="stadtasg-actors-847" role="issuer">Maximilian</persName>, pfalzgraf bey
 <lb n="2"/><placeName ref="stadtasg-places-143">Rhein</placeName>, herzog in obern unnd nidern <placeName ref="stadtasg-places-132">Bayrn</placeName> etc., des
 <lb n="3"/><orgName ref="stadtasg-actors-559">Heiligen Römischen Reichs</orgName> erztruchseß und curfürst.
 <lb n="4"/>Unnsern grueß zuvor fürsichtig ersamb und weise besonder

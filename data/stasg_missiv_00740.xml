@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00740">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 740</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_740_1881/1882</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Zürich bitten Bürgermeister und Rat zu St. Gallen darum, Jakob Fribold die entzogene Spitalpfründe wieder zu gewähren, obschon er sich ordnungswidrig verheiratet hatte.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+  <term ref="stadtasg-keywords-645">Gnadenbrief</term>
+<term ref="stadtasg-keywords-349">Heirat</term>
+<term ref="stadtasg-keywords-302">Pfründner</term>
+<term ref="stadtasg-keywords-354">Spital</term>
+               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName>                    <date>1554-12-15</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148" evidence="external">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>2026-08-11</persName>
+                <date>Alina Mächler</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_740_1881.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig dientst unnd was wir eeren liebs
+<lb n="2"/>unnd guotz vermögent zuovor fromm fürsichtig ersam
+<lb n="3"/>wyß besonnders guot fründt und getrüw lieb eydtgnossen.
+<lb n="4"/>Wir vernemmen, wellicher maß der üwer <persName ref="stadtasg-actors-1445">Jacob
+<lb n="5"/>Fribolt</persName> verschinner zyt wider die ordnung sich mit eynem
+<lb n="6"/>wyb vereelichet, dardurch er syn pfruondt inn üwerm
+<lb n="7"/>spittal verwürckt. Unnd wiewol wir glyche satzung ha
+<lb break="no" n="8"/>ben unnd desshalb üch ungern bekümberen, diewyl
+<lb n="9"/>aber gemelts <persName ref="stadtasg-actors-1445">Fribolten</persName> vatter selig sich inn unnserem
+<lb n="10"/>erlittnen unfal eerlich unnd redlich gehalten, dannen
+<lb n="11"/>har wir bewegt, sollichs umb gemelten <persName ref="stadtasg-actors-1445">Jacoben</persName> zuo beschul
+<lb break="no" n="12"/>den unnd ine zuo befürderen sonnders geneigt. So
+<lb n="13"/>langt an üch unnser besonnders getrüw lieb eydtgnossen
+<lb n="14"/>unnser gantz früntlich bitt, ir wellind die gefassst un
+<lb break="no" n="15"/>gnad gegen genanntem <persName ref="stadtasg-actors-1445">Jacoben Friboldt</persName> lassen fallen,
+<lb n="16"/>ime umb unnsert willen verzyhen unnd inn vori
+<lb break="no" n="17"/>gen stand der pfruondt widerumb inn bedenckung gestaltsame
+<lb n="18"/>der sach und handlung setzen unnd ine diser unnserer
+<lb n="19"/>bitt geniessen lassen unnd bevolhen haben,
+<lb n="20"/>der hoffnung, er werde sich hinfüro dermaß halten, das
+<lb n="21"/>ir synethalb geruewiget sin sollen. Sollichs stadt unns
+<lb n="22"/>umb üch gantz vlyssig zuo verdienen. Damitt üch
+<lb n="23"/>gott bevelhende. Datum den <origDate when="1554-12-15">XV. decembris
+<lb n="24"/>anno etc. LIIII</origDate>.
+<lb n="25"/><orgName ref="stadtasg-actors-503" role="issuer">Burgermeister und rath
+<lb n="26"/>der statt Zürich</orgName>.
+<pb facs="StadtASG_Missive_740_1882.JPG" n="2"/>
+</p>
+        </body>
+    </text>
+</TEI>

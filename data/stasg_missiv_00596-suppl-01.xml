@@ -58,7 +58,7 @@
                     <orgName ref="stadtasg-actors-1183">Bürgermeister und Rat zu Minden</orgName><placeName ref="stadtasg-places-401">Minden</placeName>                    <date>1538-10-09</date>
                 </correspAction>
                 <correspAction type="received">
-                    <orgName ref="stadtasg-actors-530">Bürgermeister und Rat zu Basel</orgName>                </correspAction>
+                    <orgName ref="stadtasg-actors-530" evidence="external">Bürgermeister und Rat zu Basel</orgName>                </correspAction>
             </correspDesc>
         </profileDesc>
         <revisionDesc>
@@ -89,7 +89,7 @@
 <lb n="9"/>theyls ist nach allem fürbringen zuo recht erkandt.
 <lb n="10"/>Nach dem die gemelten beclagten den ußgangen
 <lb n="11"/>verkündten und gerichtlich reproducierten executorialen
-<lb n="12"/>da inen bey keyserlicher mayestatt<note>Gemeint ist Kaiser <persName ref="stadtasg-actors-1229">Karl V.</persName>.</note> und des rychs aucht
+<lb n="12"/>da inen bey keyserlicher mayestatt<note>Gemeint ist Kaiser <persName ref="stadtasg-actors-1229">Karl V.</persName>.</note> und des <orgName ref="stadtasg-actors-559">Rychs</orgName> aucht
 <lb n="13"/>gebotten worden einem davor gegen inen usgann
 <lb break="no" n="14"/>gen keyserlichem mandat alles inhalts in einer darin
 <lb n="15"/>bestimpten zytt gentzlich zuo geläben, ouch alles das
@@ -142,7 +142,7 @@
 <lb n="60"/>was recht ist, bishar kein volg und gehor
 <lb break="no" n="61"/>sam gethan, das die selben beclagten uff und
 <lb n="62"/>um solliche ir ungehorsame in <persName ref="stadtasg-actors-1229">keyserlicher mayestatt</persName> und
-<lb n="63"/>des rychs aucht gesprochenn unnd erclärt
+<lb n="63"/>des <orgName ref="stadtasg-actors-559">Rychs</orgName> aucht gesprochenn unnd erclärt
 <lb n="64"/>werden söllen, als wir ouch hiemit diser
 <lb n="65"/>urtheyl sprechen, erclären und darüber
 <lb n="66"/>notturfftig brieffe erkhennen.
@@ -151,14 +151,14 @@
 <lb n="69"/>drissig unnd gemeind der statt Minden</orgName>
 <lb n="70"/>an disem keyserlichen camergricht uff becla
 <lb break="no" n="71"/>gung unnd ervolgung der clerisey gedachter
-<lb n="72"/>statt <placeName ref="stadtasg-places-401">Minden</placeName> umb ir begangen ungehorsam
-<lb n="73"/>willen in <persName ref="stadtasg-actors-1229">romischer keyserlicher mayestatt</persName> unnd des rychs
+<lb n="72"/>statt <origPlace ref="stadtasg-places-401">Minden</origPlace> umb ir begangen ungehorsam
+<lb n="73"/>willen in <persName ref="stadtasg-actors-1229">romischer keyserlicher mayestatt</persName> unnd des <orgName ref="stadtasg-actors-559">Rychs</orgName>
 <pb facs="StadtASG_Missive_596_1276.JPG" n="4"/>
 <lb n="74"/>aucht mit urtheyl unnd recht gesprochenn und
 <lb n="75"/>erclaert worden sygen, darumb an
 <lb n="76"/>statt <persName ref="stadtasg-actors-1229">roemischer keyserlicher mayestatt</persName> so verkünden
 <lb n="77"/>wir die selbenn inn soellich <persName ref="stadtasg-actors-1229">keyserlicher mayestatt</persName> unnd
-<lb n="78"/>des rychs aucht setzen sie uß dem fridenn
+<lb n="78"/>des <orgName ref="stadtasg-actors-559">Rychs</orgName> aucht setzen sie uß dem fridenn
 <lb n="79"/>in den unfriden unnd erlouben hiemit ir
 <lb n="80"/>lyb, hab unnd gueter der gedachten clerisey
 <lb n="81"/>unnd aller mengklichen.

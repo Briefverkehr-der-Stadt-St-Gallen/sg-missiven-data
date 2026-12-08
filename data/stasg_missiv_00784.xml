@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00784">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 784</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_784_2087/2090</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Hauptmann, Bürgermeister und Rat zu Konstanz erkundigen sich im Namen ihrer Metzger, welche über Fleischmangel und die Preise klagen, bei Bürgermeister und Rat zu St. Gallen über deren Metzgerordnung und Fleischpreise. Dabei zählen sie verschiedene Fleischerzeugnisse, unter anderem ungarische Ochsen, und deren Metzgerpreise in Konstanz auf und bitten die St. Galler darum, ihnen mit dem Boten, Zeiger des Briefes, eine Antwort zuzustellen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-146">Metzger</term>
+<term ref="stadtasg-keywords-92">Preis</term>
+<term ref="stadtasg-keywords-128">Fleisch</term>
+<term ref="stadtasg-keywords-166">Ochse</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+<term ref="stadtasg-keywords-351">Handwerk</term>
+<term ref="stadtasg-keywords-359">Meister</term>
+<term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-587">Hauptmann, Bürgermeister und Rat zu Konstanz</orgName>                    <date>1558-08-06</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-10-05</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_784_2087.JPG" n="1"/>
+<p>
+<lb n="1"/>Unser fründtlich dienst zuvor fürsichtigen ersamen
+<lb n="2"/>weisen besonnder lieben und guten fründt. Unsere mainst
+<lb break="no" n="3"/>er metzger handtwerchs sind vor uns ietzo ettliche mal
+<lb n="4"/>erscheinen und uns des mangels, so sich nit allain im
+<lb n="5"/>rind, sonder ouch bratflaisch zutregt, nach lengs ver
+<lb break="no" n="6"/>stendigt in dem uns ouch bericht, weyl sei unsere mainst
+<lb break="no" n="7"/>er das gut rindflaisch ain pfund des schwären gwichts
+<lb n="8"/>da viertzig lot ain pfund halten umb fünf pfening und
+<lb n="9"/>das kue und kalbenlen flaisch umb neun haller unnd
+<lb n="10"/>das bratflaisch ouch umb neun haller alles unser wer
+<lb break="no" n="11"/>ung geben, mögen sei nit besteen, sonder nit ain geringen
+<lb n="12"/>schaden an irem metzgen liden müssen, so doch umb
+<lb n="13"/>uns bei andern erbern stetten die gedachten maister
+<lb n="14"/>ain guten vorthail, dann in ettlichen stetten den maist
+<lb break="no" n="15"/>ern uf ain ungerischen ochsen zehen batzen mehr oder
+<lb n="16"/>minder zue ainer zubuß geben, bei andern stetten
+<lb n="17"/>inen vergunt, lungg und leberen von den rindern nebennt
+<lb n="18"/>dem rindflaisch ußzuwegen, deßglichen lasse man
+<lb n="19"/>ouch an etlichen orten schefe blutwürst machen und nebent
+<lb n="20"/>dem bratflaisch hingeben und khöpf und gstell nebent
+<lb n="21"/>dem bratflaisch ußwegen, unnd dann an ettlichen orten
+<lb n="22"/>werde das flaisch umb sechs pfening ringer werung
+<lb n="23"/>das pfundt verkhouft, daselbs aber das pfund nit
+<lb n="24"/>mer dann zwai und dryssig lott haltet und derglichen etc.,
+<lb n="25"/>das also die maister an denselben orten nit umb ain
+<lb n="26"/>gerings baß alß sei bei uns zue khommen und irs schadens
+<lb n="27"/>ergetzt werden mögen. Diewyl uns aber also im
+<lb n="28"/>sied und bratflaisch ain ufschlag zethun beschwärlich,
+<lb n="29"/>so gelangt an euch unser nachbürlich pitt, ir wellen
+<lb n="30"/>uns berichten, uf was maß ewere maister des metzger
+<lb n="31"/>handtwerchs das flaisch ußwegint und verkhoufint,
+<lb n="32"/>wie sei das pfund des guten rindflaisch, derglichen
+<lb n="33"/>das küe und kalbellen flaisch, auch das lemerin
+<lb n="34"/>flaisch ußwegen und geben, auch bei was pfund und
+<lb n="35"/>wievil das pfund lot halte, derglichen was sei für
+<pb facs="StadtASG_Missive_784_2088.JPG" n="2"/>
+<lb n="36"/>ain vorthail mit lungg und leberen, lemeri, khoupff
+<lb n="37"/>und gstell haben, auch was inen uff die küeen, ochsen
+<lb n="38"/>für gelt geben werd, damit wir uns gegen inen un
+<lb break="no" n="39"/>sern maistern der gepüer halten khönnen. Begern ouch
+<lb n="40"/>von euch bei zögern diß unserm potten üwer schriftliche
+<lb n="41"/>antwurt, sölchs wir umb euch nachbürlich beschulden.
+<lb n="42"/>Datum den <origDate when="1558-08-06">6ten augusti anno etc. 58</origDate>.
+<lb n="43"/><orgName ref="stadtasg-actors-587" role="issuer">Houptman, burgermaister unnd
+<lb n="44"/>rath der statt Costanntz</orgName>.
+<pb facs="StadtASG_Missive_784_2089.jpg" n="3"/>
+<pb facs="StadtASG_Missive_784_2090.jpg" n="4"/>
+<lb n="45"/>Den fürsichtigen ersamen weisen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister
+<lb n="46"/>und rath zu sant Gallen</orgName> unnsern besondern lieben
+<lb n="47"/>unnd guten freunnden.
+</p>
+        </body>
+    </text>
+</TEI>

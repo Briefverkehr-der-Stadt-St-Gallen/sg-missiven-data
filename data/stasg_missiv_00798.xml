@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00798">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 798</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Das erwähnte <ref target="stasg_missiv_00798-suppl-01">Verhörprotokoll</ref> ist vorhanden.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_798_2137/2142</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                     <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_798_2137/2142</idno><altIdentifier type="filename"><idno>stasg_missiv_00798-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc> 
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Ammann und Gericht des Gotteshauses zu Kreuzlingen antworten Bürgermeister und Rat zu St. Gallen auf ein Rechtshilfegesuch mit beigelegtem Verhörprotokoll. In einem Wirtshaus in Kreuzlingen hat ein Hans Sydler oder Kesswiler zusammen mit einem Hafner aus Überlingen nicht ganz weisse Leinwand verkauft. Dies erscheint verdächtig, so dass auf Bitte von St. Gallen der Wirt sowie weitere Personen durch den Ammann von Kreuzlingen einvernommen werden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-21">Rechtshilfe</term>
+<term ref="stadtasg-keywords-258">Leinwand</term>
+<term ref="stadtasg-keywords-141">Befragung</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+<term ref="stadtasg-keywords-333">Wirtshaus</term>
+<term ref="stadtasg-keywords-187">Kundschaft</term>
+<term ref="stadtasg-keywords-25">Gericht</term>
+<term ref="stadtasg-keywords-201">Abt</term>
+<term ref="stadtasg-keywords-115">Kloster</term>
+<term ref="stadtasg-keywords-337">Zeugenaussage</term>
+<term ref="stadtasg-keywords-582">Wirt</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-791">Kreuzlingen Augustinger Chorherrenstift</orgName>                    <date>1559-05-24</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-629">Statthalter und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-23</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_798_2137.jpg" n="1"/>
+<p>
+<lb n="1"/>Den ernvesten fürsichtig ersam und weysen <abbr>n.</abbr> <orgName ref="stadtasg-actors-629" role="recipient">statthalter
+<lb n="2"/>unnd rath der statt sant Gallen</orgName> unsern gönstigen herren
+<lb n="3"/>und nachbauren empitten wir <orgName ref="stadtasg-actors-791" role="issuer">aman und gericht deß
+<lb n="4"/>gotzhauß zu Kreutzlingen</orgName> unser freundtliche willige und
+<lb n="5"/>nachparliche dienst unnd darbey zuvernemen. Alsdann
+<lb n="6"/>der beschaiden <persName ref="stadtasg-actors-1538">Sebastian Mörli</persName>, zaiger briefs, diser tagen mit
+<lb n="7"/>ainem offnen unnd under euer fürsichtig ersam wyshait secret insigell
+<lb n="8"/>besigelten compasbrief vor uns erschinen deß inhalths
+<lb n="9"/>und begerens, dieweil vor ettlich verschinen wochen
+<lb n="10"/>inn dem würtzhauß zu <placeName ref="stadtasg-places-255">Creutzlingen</placeName> ainer, genant
+<lb n="11"/>Hans Sydler oder Kessweyler, unnd mit ime ain Hafner<note>Unklar, welche Personen hier gemeint sind, daher wird auf eine Auszeichnung verzichtet.</note>
+<lb n="12"/>von <placeName ref="stadtasg-places-4">Überlingen</placeName> gewesen und alda etlich leinwath, so nit
+<lb n="13"/>gar weyß unnd bey hundert eln ungevar verkauft und
+<lb n="14"/>die eln umb siben kreutzer gegeben und biß im zechen
+<lb n="15"/>gulden darauß erlößt haben soltendt, das wir
+<lb n="16"/>derhalben den würth, auch sein hausfolckh und wer be
+<lb break="no" n="17"/>rüerter sachen halb wissens wagen möcht, rechtlicher
+<lb n="18"/>ordnung nach examinieren, befragen und euch ir sag
+<lb n="19"/>verschriben in glaublicher versigelter urkundt zuokomen
+<lb n="20"/>lassen wöllendt, alles verrer inhalths ermelths com
+<lb break="no" n="21"/>pasbriefs. Demselbigen nach und
+<lb n="22"/>dieweil kundtschaft der warhait niemandt vertzigen werden
+<lb n="23"/>soll, so haben wir euer ernvest fürsichtig ersam wyshait gethonem pitt gemäß
+<lb n="24"/>nachbemelte personen nach form rechtens und unsers ge
+<lb break="no" n="25"/>richts gebrauch ordenlich verhört und auf fürgelesnen com
+<lb break="no" n="26"/>pasbrief ire sagen und ihe ains in abwesen deß andern
+<lb n="27"/>verschriben und aufmerckhen lassen. Inmassen
+<lb n="28"/>wir euer ernvest und fürsichtig ersam wyshait dieselbigen hierinn beyligendt
+<lb n="29"/>verwart und verschlossen zuschickhen. Dann euer ernvest
+<lb n="30"/>und fürsichtig ersam wyshait inn dergleich und mererm freundtliche
+<lb n="31"/>willige und nachparliche dienst zubewaisen sein wir genaigt.
+<lb n="32"/>Geben unnd auf mein aman und deß gerichts underthä
+<lb break="no" n="33"/>nigs gethon pit mit deß eerwürdigen herren herrn
+<lb n="34"/><persName ref="stadtasg-actors-755" role="testis">Georgen</persName> apts deß gotzhauß <placeName ref="stadtasg-places-255">Creutzlingen</placeName> unsers gnädigen
+<pb facs="StadtASG_Missive_798_2138.jpg" n="2"/>
+<lb n="35"/>und der enden ordenlichen gerichtsherren insigell, doch
+<lb n="36"/>irn gnaden dem gotzhauß und nachkomen an allen irn
+<lb n="37"/>freyhaiten, rechten und gerechtigkhaiten auch uns aman
+<lb n="38"/>und gericht, unsern erben und nachkomen in allweg
+<lb n="39"/>unvergriffen und unschädlich beschähen <origDate when="1559-05-24">mitwoch den 24isten
+<lb n="40"/>may anno etc. 59</origDate>.
+<pb facs="StadtASG_Missive_798_2141.jpg" n="3"/>
+<pb facs="StadtASG_Missive_798_2142.jpg" n="4"/>
+<lb n="41"/>Den ernvesten fürsichtig ersamen und weisen
+<lb n="42"/><ex>nomen nominandum</ex> <orgName ref="stadtasg-actors-629" role="recipient">statthalter unnd rath der statt sannt
+<lb n="43"/>Gallen</orgName> unnsern gönstigen herren unnd nach
+<lb break="no" n="44"/>paurnn.
+</p>
+        </body>
+    </text>
+</TEI>

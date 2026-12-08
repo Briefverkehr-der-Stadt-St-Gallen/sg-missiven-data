@@ -8,6 +8,7 @@
                 <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
 <date>2024</date>
             </publicationStmt>
+                            <note><p>Zur Sache siehe auch die Missive Nr. <ref target="stasg_missiv_00023">23</ref>.</p></note>
             <sourceDesc>
                 <msDesc type="missiv">
                     <msIdentifier>
@@ -86,7 +87,7 @@
                 mit dem rechten <lb n="15"/>und in dem rechten ze beliben und recht zuo im hab in
                 alder <lb n="16"/>mas, als er zuo mir het, wen er mich des wisti. Bit ich üwer <lb n="17"/>wishait mit ernst, dz ir mich üch lasend befolhen sin in der <lb n="18"/>sach, als ich üch woll truw. Üwer verschribnen aintwurt <lb n="19"/>bi disem
                 boten. Geben ain <origDate when="1421-10-06">naechsten mentag nach sant Mich <lb break="no" n="20"/>els tag im XXI iar</origDate>. Versigelt mit mins
-                bruoders <persName ref="stadtasg-actors-123">Estrichen</persName>
+                bruoders <persName ref="stadtasg-actors-123" role="testis">Estrichen</persName>
                 <lb n="21"/>insigel, gebresten des min. <lb n="22"/><persName ref="stadtasg-actors-12" role="issuer">Uolrich Gnaepser</persName> üwer <lb n="23"/>burger. <pb facs="StadtASG_Missive_9_18.JPG" n="2"/>
                 <lb n="24"/>Den wisen fürsichtigen <lb n="25"/>dem <orgName ref="stadtasg-actors-148" role="recipient">burgermaister und <lb n="26"/>aim rat ze sant Gallen</orgName>. </p>
         </body>

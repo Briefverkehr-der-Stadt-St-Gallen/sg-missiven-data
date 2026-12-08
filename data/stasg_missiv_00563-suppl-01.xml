@@ -43,10 +43,10 @@
             <correspDesc>
                 <correspAction type="sent">
                     <!-- absender kann natuerlich auch mit orgName getaggt sein -->
-                    <persName ref="stadtasg-actors-1159">Georg Göldli</persName>                    <date>1531-04-20</date>
+                    <persName ref="stadtasg-actors-1159" evidence="external">Georg Göldli</persName>                    <date>1531-04-20</date>
                 </correspAction>
                 <correspAction type="received">
-                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName><placeName ref="stadtasg-places-32">Zürich</placeName></correspAction>
+                    <orgName ref="stadtasg-actors-503" evidence="external">Bürgermeister und Rat zu Zürich</orgName> </correspAction>
             </correspDesc>
         </profileDesc>
         <revisionDesc>

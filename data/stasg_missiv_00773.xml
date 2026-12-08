@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00773">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 773</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_773_2043/2046</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Schultheiss und Rat zu Wil wenden sich im Namen ihres Bürgers Rochus Renner, Zeiger dieses Briefes, an Bürgermeister und Rat zu St. Gallen. Rochus Renner habe in Bern beim Färbermeister Hans Maler gearbeitet. Dieser wurde von etlichen St. Galler Bürgern und Färbermeistern verleumdet, wodurch Renner grosser Schaden entstand. Die Wiler senden den St. Gallern eine Stellungnahme aus Bern zu und fordern die St. Galler dazu auf, sich für Schadenersatz und die Rehabilitierung zu sorgen, damit der schuldlose Rochus Renner wieder arbeiten könne. Sie bitten zudem um Rückgabe der Missive aus Bern.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+  <term ref="stadtasg-keywords-44">Verleumdnung</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-322">Geselle</term>
+<term ref="stadtasg-keywords-358">Schadenersatz</term>
+<term ref="stadtasg-keywords-359">Meister</term>
+<term ref="stadtasg-keywords-351">Handwerk</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+<term ref="stadtasg-keywords-368">Schultheiss</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-517">Schultheiss und Rat zu Wil</orgName>  <placeName ref="stadtasg-places-102">Wil im Thurgau</placeName>                  <date>1557-12-24</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-08</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_773_2043.JPG" n="1"/>
+<p>
+<lb n="1"/>Erenvesten frommen fürnemmen ersamen und wysen be
+<lb break="no" n="2"/>sonnders lieben herren guot fründ und getrüwen nach
+<lb break="no" n="3"/>paren unsser früntlich gruoz und was wyr eren liebs
+<lb n="4"/>und guoz vermögent sye üch ieder zitt berait zuovor. Unnd
+<lb n="5"/>fügent üch hiemitt zuovernemmen, das verschiner zitt unnd
+<lb n="6"/>tagen <persName ref="stadtasg-actors-1506">Rochus Renner</persName>, unsser burger, zögere diss brieffs, für unns kommen und
+<lb n="7"/>uns anzaigt, wie er dermaln by ainem verbermaister
+<lb n="8"/>in der statt <placeName ref="stadtasg-places-13">Bern</placeName>, mitt nammen <persName ref="stadtasg-actors-1507">Hanßen Maler</persName>, dienstlich
+<lb n="9"/>gwässen, und als er von ime widerumb alhar zuo uns
+<lb n="10"/>gen <placeName ref="stadtasg-places-102">Wyl</placeName> kommen, sye derselbig syn maister <persName ref="stadtasg-actors-1507">Hans Maler</persName>
+<lb n="11"/>zuo <placeName ref="stadtasg-places-13">Bern</placeName> durch ettlich üwer burger und verbermaister
+<lb n="12"/>verlümbdet worden, als ob derselbig des ferberhandt
+<lb break="no" n="13"/>wärch nit redlich nach genoss syn sölle. Also unns
+<lb n="14"/>gemelter <persName ref="stadtasg-actors-1506">Rochus Renner</persName> fürgeben und an uns begert,
+<lb n="15"/>das wir ime an <orgName ref="stadtasg-actors-514">schulthais und rath zuo Bern</orgName>, diewyl
+<lb n="16"/>derselbig maister <persName ref="stadtasg-actors-1507">Hans Maler</persName> inne der halb betragen und
+<lb n="17"/>ime für geben, das nit sye, fürschrifft zuogeben, damit
+<lb n="18"/>ime dem armen gesellen widerumb geholffen werde,
+<lb n="19"/>das er den maistern dess ferbens handtwärchs, wohin
+<lb n="20"/>er kome, widerumb arbaitten und wärchen dörffe. Und
+<lb n="21"/>diewyl ime ain grosser costen uff die sach gegangen und
+<lb n="22"/>aber er kain schuld daran trage, ouch erlegt werde,
+<lb n="23"/>und also für inne, <persName ref="stadtasg-actors-1506">Rochus Renner</persName>, an <orgName ref="stadtasg-actors-514">schulthais und
+<lb n="24"/>rath zuo Bern</orgName>, wie billich geschryben, uff sölichs uns
+<lb n="25"/>ain missive von <orgName ref="stadtasg-actors-514">schulthais und rath zuo Bern</orgName> usgangen
+<lb n="26"/>zuokommen, dieselbige gemelter <persName ref="stadtasg-actors-1506">Rochus Renner</persName> uns über
+<lb break="no" n="27"/>antwurt, dieselbigen missive wir üch mit sampt disser
+<lb n="28"/>zuoschickent, was ir darinn finden, des werdent ir dar
+<pb facs="StadtASG_Missive_773_2044.JPG" n="2"/>
+<lb break="no" n="29"/>durch gnuogsam bericht und verstenndiget. Ist ouch hieruff
+<lb n="30"/>an üch unnsser ganz früntlich und nachpürlich pitt, die
+<lb break="no" n="31"/>wyl gemelter <persName ref="stadtasg-actors-1506">Rochus Renner</persName> von den üwern also hin und
+<lb n="32"/>har gewysen und also ime ain grosser costen dardurch
+<lb n="33"/>begegnet und widerfaren ist, der ime, diewyl er sust ain
+<lb n="34"/>armer gesell, als ir sechend, zuo schwär sye, ir wel
+<lb break="no" n="35"/>lent ime beholffen und beraten syn und nun den üw
+<lb break="no" n="36"/>ern, so daran schuld tragent, sovil verschaffen, damitt
+<lb n="37"/>ime sölicher ufferlouffner costen und schaden wider
+<lb break="no" n="38"/>umb ersezt und erlegt werde, und ime dahin zuover
+<lb break="no" n="39"/>helffen, damit er, wohin er kome, widerumb uff dem
+<lb n="40"/>handtwärch wärchen dörffe. Wo dann wir semlichs
+<lb n="41"/>umb üch in aller nachparschaftt beschulden und ver
+<lb break="no" n="42"/>dienen könnent, wöllent wyr ieder zitt genaigt und
+<lb n="43"/>guott wyllig syn. Dattum zuo <origPlace ref="stadtasg-places-102">Wyl im Thurgöw</origPlace> <origDate when="1557-12-24">frytag
+<lb n="44"/>vor der hayllig aubent zuo wyennecht anno ettcetera
+<lb n="45"/>LVII iare</origDate>.
+<lb n="46"/><orgName ref="stadtasg-actors-517" role="issuer">Schulthais und rath der statt
+<lb n="47"/>zuo Wyl im Thurgöw</orgName>.
+<lb n="48"/>Unnd wellendt uns dissere hie biligend missiff uns
+<lb n="49"/>von <placeName ref="stadtasg-places-13">Bern</placeName> zuogesandt widerumb überantwurten
+<lb n="50"/>und one verzug zuo schickenn ettcetera.
+<pb facs="StadtASG_Missive_773_2045.JPG" n="3"/>
+<pb facs="StadtASG_Missive_773_2046.JPG" n="4"/>
+<lb n="51"/>Denn erenvesten frommen fürsychttigenn
+<lb n="52"/>ersammen und wysen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister
+<lb n="53"/>unnd rath der statt zuo sant Gallenn</orgName>
+<lb n="54"/>unssern besondern guotten fründenn
+<lb n="55"/>unnd getrüwen lieben nachpurenn.
+</p>
+        </body>
+    </text>
+</TEI>

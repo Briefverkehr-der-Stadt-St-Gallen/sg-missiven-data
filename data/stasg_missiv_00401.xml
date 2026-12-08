@@ -62,7 +62,7 @@
         <body>
             <pb facs="StadtASG_Missive_401_817.JPG" n="1"/>
 <p>
-<lb n="1"/>Denen von <placeName ref="stadtasg-places-21">Nueremberg</placeName>
+<lb n="1"/><orgName ref="stadtasg-actors-571" role="recipient">Denen von Nueremberg</orgName>.
 <lb n="2"/>Ex parte <persName ref="stadtasg-actors-893">Er
 <lb break="no" n="3"/>hardi Gaiser</persName>.
 <lb n="4"/>Fürsichtigen wysen lieben herren und guoten fründ unser etc. Als ir uns denn

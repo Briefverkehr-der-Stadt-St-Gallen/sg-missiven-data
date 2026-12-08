@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00700">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 700</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_700_1707/1710</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Zürich bitten Bürgermeister und Rat zu St. Gallen Jacob Graf und Heinrich Grüter als Rechtsvertreter von Hans Rudolf Lavater, Bürgermeister zu Zürich, und Marx Stapfer, Bürger zu Zürich, anzuerkennen. Letztere erheben Anspruch auf einen Teil des Erbes des verstorbenen St. Galler Bürgers Heinrich Graf.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+<keywords>
+    <term ref="stadtasg-keywords-21">Rechtshilfe</term>
+    <term ref="stadtasg-keywords-5">Erbe</term>
+    <term ref="stadtasg-keywords-307">Erbstreit</term>
+    <term ref="stadtasg-keywords-237">Rechtsanspruch</term>
+    <term ref="stadtasg-keywords-82">Tod</term>
+    <term ref="stadtasg-keywords-283">Vollmacht</term>
+    <term ref="stadtasg-keywords-314">Anwalt</term>
+    <term ref="stadtasg-keywords-630">Bruder</term>
+    <term ref="stadtasg-keywords-609">Schwager</term>
+    <term ref="stadtasg-keywords-65">Fürbitte</term>
+    <term ref="stadtasg-keywords-15">Unterstützung</term>
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName>
+                                        <date>1551-07-24</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                  </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2019-11-15</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-15</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_700_1707.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig diennst, sampt was wir
+<lb n="2"/>eeren liebs unnd guts vermogent zuo vor, from
+<lb n="3"/>fürsichtig wyß. Innsonnders guotem fründt
+<lb n="4"/>unnd gethruwenn liebenn eydtgnossenn,
+<lb n="5"/>unnser gethruwen lieber burgermeyster herr
+<lb n="6"/><persName ref="stadtasg-actors-1396">Hanns Rudolff Lafater</persName> unnd unnser bürger
+<lb n="7"/><persName ref="stadtasg-actors-1397">Marx Stapffer</persName> habenn unns fürbringen lassen,
+<lb n="8"/>wie <persName ref="stadtasg-actors-1398">Heinrich Graff</persName> üwer burger verschiner
+<lb n="9"/>zyt todes verscheÿdenn unnd sy nebent anndern
+<lb n="10"/>vermeint, alda sins verlasßnen guots ouch erben
+<lb n="11"/>zesin, sige inen von ettlichen dargegen so vil
+<lb n="12"/>intrag begegnet, das sy achten nun me nütz
+<lb n="13"/>annders dann das recht ze bruchen sin, deß
+<lb break="no" n="14"/>halbenn sy iren lieben bruoder unnd schwägern
+<lb n="15"/><persName ref="stadtasg-actors-1399">Jacob Grafen</persName> unnd <persName ref="stadtasg-actors-1400">Heinrichen Grüter</persName> gewalt
+<lb n="16"/>unnd bevelch semlich recht inn irem unnd
+<lb n="17"/>ir selbe nammen zevolfüren geben unnd uns
+<lb n="18"/>daruf ganntz früntlich gepätten, inen nit für
+<lb break="no" n="19"/>schrifft gegen üch erschießlich zuo sin, guoter hoff
+<lb break="no" n="20"/>nung dero wol zuo geniesßen unnd
+<lb n="21"/>so wir dann die unnsern zuo fürdern ganntz ge
+<lb break="no" n="22"/>neigt, lanngt an üch unser früntlich
+<lb n="23"/>pitt, ir wellennt gemelten gesetzten gwalthabern
+<lb n="24"/>inn diser sach behelffen, berathen unnd daran
+<lb n="25"/>sin, das sy zuo fürderlichem unnd unvertzog
+<lb break="no" n="26"/>nem rechten komen, unnd inen das dartzuo
+<lb n="27"/>sy fuog unnd recht habenn verlannge, wie
+<lb n="28"/>wir dann üch hiertzuo geneigt unnd willig
+<lb n="29"/>sin wüsßennt. Unnd üch harinn unnserm
+<lb n="30"/>sonnders verthruwen nach bewÿsen, stat uns
+<lb n="31"/>üch inn semlichen unnd annderm iederzyt
+<lb n="32"/>ganntz früntlich zu verdiennen.
+<lb n="33"/>Den <origDate when="1551-07-24">XXIIII höwmonats anno etc. 51</origDate>.
+<lb n="34"/><orgName ref="stadtasg-actors-503" role="issuer">Buorgermeyster unnd rath
+<lb n="35"/>der statt Zürich</orgName>.
+<pb facs="StadtASG_Missive_700_1708.JPG" n="2"/>
+<pb facs="StadtASG_Missive_700_1709.JPG" n="3"/>
+<pb facs="StadtASG_Missive_700_1710.JPG" n="4"/>
+<lb n="36"/>Den fromen fürsichtigenn wysen <orgName ref="stadtasg-actors-148" role="recipient">burger
+<lb break="no" n="37"/>meyster unnd rath der statt zu sannt
+<lb n="38"/>Gallenn</orgName> unnsern innsonnders guotten
+<lb n="39"/>fründen unnd gethrüwen lieben eydtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

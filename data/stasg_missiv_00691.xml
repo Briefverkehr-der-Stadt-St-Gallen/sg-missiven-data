@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00691">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 691</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+                
+            </publicationStmt>
+            <notesStmt><note><p>Die erwähnten Beilagen <ref target="stasg_missiv_00691-suppl-01">1</ref> und <ref target="stasg_missiv_00691-suppl-02">2</ref> sind vorhanden.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_691_1665/1676</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_691_1665/1676</idno><altIdentifier type="filename"><idno>stasg_missiv_00691-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc>            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Johann Muntprat von Spiegelberg, Statthalter der königlichen Hauptmannschaft, Bürgermeister und Rat zu Konstanz, holt bei Bürgermeister und Rat zu St. Gallen Erkundigungen zu ihrem Gefangenen Jakob Berle ein, der gemäss eines Schreibens von Bürgermeister und Rat zu Freiburg Brandstiftung begangen haben soll. Berle soll sich angeblich in St. Gallen aufgehalten haben. Dem Brief liegt das Geständnis bei. Muntprat bittet um eine Mitteilung mit dem Boten.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+ <keywords>
+    <term ref="stadtasg-keywords-62">Brandstiftung</term>
+    <term ref="stadtasg-keywords-141">Befragung</term>
+    <term ref="stadtasg-keywords-250">Anfrage</term>
+    <term ref="stadtasg-keywords-604">Beilage</term>
+    <term ref="stadtasg-keywords-474">Hauptmann</term>
+    <term ref="stadtasg-keywords-401">Statthalter</term>
+    <term ref="stadtasg-keywords-19">Gefängnis</term>
+    <term ref="stadtasg-keywords-197">Geständnis</term>
+    <term ref="stadtasg-keywords-64">Gefangener</term>
+    <term ref="stadtasg-keywords-187">Kundschaft</term>
+    <term ref="stadtasg-keywords-168">Abschrift</term>
+    <term ref="stadtasg-keywords-9">Bote</term>
+    <term ref="stadtasg-keywords-217">Antwort</term>
+    <term ref="stadtasg-keywords-183">König</term>
+    <term ref="stadtasg-keywords-347">Majestät</term>
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1353">Johann Muntprat</persName>    <orgName ref="stadtasg-actors-56">Bürgermeister und Rat zu Konstanz</orgName>                <date>1551-02-12</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-05-13</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_691_1665.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freundtlich diennst voran ersamen weysen lieben
+<lb n="2"/>unnd guten freundt. Unns ist ain schreyben verschiner tagen
+<lb n="3"/>von unnsern freunden<note>Gemeint sind <orgName ref="stadtasg-actors-1378">Bürgermeister und Rat zu Freiburg im Breisgau</orgName>.</note> von <placeName ref="stadtasg-places-342">Freyburg inn Bryßgow</placeName> zue
+<lb break="no" n="4"/>komen, wie ir uß inligender schrifft zuvernemmen, auff
+<lb n="5"/>welches schreyben wir nach dem <persName ref="stadtasg-actors-1377">Berlin</persName> getrachtet unnd
+<lb n="6"/>also in unnser vengkhnus gebracht, der dann umb ange
+<lb break="no" n="7"/>sprochen articul bekennt, wie hieby uß der abschrifft seiner
+<lb n="8"/>urgicht <note>Urgicht = Bekenntnis, Geständnis.</note> zuvernemmen. Unnd diewyler dann unns be
+<lb break="no" n="9"/>richt gethon, das er umb <date when="1550-09-29">Michaelis nechtverschinen</date>
+<lb n="10"/>in ewer statt kumen und bitz ungevar vier wochen bey
+<lb n="11"/><date when="1550-10-16">Gallussen</date>, <persName ref="stadtasg-actors-1377">Berlin</persName> darinn verhartt, so bitten
+<lb n="12"/>wir üch nachbürlich, ir welt der gerechtigkait zu stür
+<lb n="13"/>üwer kundtschafft daruff machen, ob gedachter <persName ref="stadtasg-actors-1377">Berli</persName>
+<lb n="14"/>sölche zeyt by üch gewesen oder ob er ainen falsch gebrucht
+<lb n="15"/>hab unnd unns desselben by disem unnserm bottenn
+<lb n="16"/>verstenndigen, steet unns nachbürlich umb üch zu beschulden.
+<lb n="17"/>Datum den <origDate when="1551-02-12">XII. februarii anno 1551</origDate>.
+<lb n="18"/><persName ref="stadtasg-actors-1353" role="issuer">Hans Montprat von Spiegelberg</persName> römischer küniglicher maiestät
+<lb n="19"/>statthalter der houptmanschafft, auch <orgName ref="stadtasg-actors-56" role="issuer">burger
+<lb break="no" n="20"/>maister und rath der statt Costanntz</orgName>.
+<pb facs="StadtASG_Missive_691_1666.JPG" n="2"/>
+<pb facs="StadtASG_Missive_692_1675.JPG" n="3"/>
+<pb facs="StadtASG_Missive_692_1676.JPG" n="4"/>
+<lb n="21"/>Den ersamen weysen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister
+<lb n="22"/>und rath zuo sanct Gallen</orgName> unsern lieben
+<lb n="23"/>unnd gutenn freunden.
+</p>
+        </body>
+    </text>
+</TEI>

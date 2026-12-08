@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00720">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 720</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Kontext: Beim geschilderten Kriegslauf handelt es sich wohl um den Zweiten Markgrafenkrieg, auch Markgräflerkrieg oder Bundesständischer Krieg genannt (1552-1554). Markgraf Albrecht Alcibiades von Brandenburg-Kulmbach bekämpfte vor allem die katholischen Hochstifte und bemühte sich um eine Vormachtstellung in Franken. Er belagerte 1552 zwar erfolglos die Reichsstadt Nürnberg, verwüstete aber das Umland erheblich.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_720_1793/1796</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Kaspar Steck dankt Bürgermeister und Rat zu St. Gallen für einen auf den 24. Juni mit Zinsen zurückzuzahlenden Kredit, der seinem Vater, Bruder und ihm gewährt wurde. Die Rückzahlung verzögert sich, obwohl das Geld vorhanden wäre. Denn durch die kriegerischen Auseinandersetzungen im Umland von Nürnberg ist die Bewegungsfreiheit eingeschränkt, und sogar der Import und Export von Waren ist gefährdet. Steck bittet um eine Fristverlängerung und verspricht die Rückzahlung, sobald die Umstände einen Verkehr zulassen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-10">Zins</term>
+<term ref="stadtasg-keywords-214">Krieg</term>
+<term ref="stadtasg-keywords-221">Rückzahlung</term>
+<term ref="stadtasg-keywords-365">Transport</term> 
+<term ref="stadtasg-keywords-222">Darlehen</term>
+<term ref="stadtasg-keywords-630">Bruder</term>
+<term ref="stadtasg-keywords-527">Vater</term>
+<term ref="stadtasg-keywords-409">Markgraf</term>               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1422">Kaspar Steck</persName><placeName ref="stadtasg-places-384">Leipzig</placeName>                    <date>1553-05-05</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-24</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_720_1793.JPG" n="1"/>
+<p>
+<lb n="1"/>Ersame fürsichtige und wolweise grossgünstige liebe herren.
+<lb n="2"/>Nach erpietung meiner gehorsamen schuldigen unnd
+<lb n="3"/>gantz willigen dienst tuo üwern ersamen weishait
+<lb n="4"/>ich zuo wissenn, das mir mein lieber bruder Bartlome<note>Bruder von <persName ref="stadtasg-actors-1422">Kaspar Steck</persName>.</note>
+<lb n="5"/>vergangner tagen geschribenn und antzaigt hat, wie
+<lb n="6"/>üwer ersame weishait meinem lieben vatern und uns zu
+<lb n="7"/>unserm nutz und fromen ain soma geltz gütlich und
+<lb n="8"/>freüntlichen fürgestreckt, dergstalt das dieselbige
+<lb n="9"/>uff <date when="1553-06-24">schierestkünfftig Johanni</date> widerumb erlegt werden
+<lb n="10"/>sollenn mit sampt der zinsung etc., welcher grossenn
+<lb n="11"/>freünschafft unnd guten willens ich mich zum höchsten
+<lb n="12"/>gantz freüntlich und fleißig bedancken thuo. Unnd
+<lb n="13"/>nach dem ich sollich gelt und ain merers hie beysammen,
+<lb n="14"/>hab ich doch dasselbige ietziger fürstenden kriegslöffen
+<lb n="15"/>halben, so sych mit der stat <placeName ref="stadtasg-places-21">Nürmberg</placeName> und dem marggrafen<note>Gemeint ist Markgraf <persName ref="stadtasg-actors-1405">Albrecht Alcibiades von Brandenburg-Kulmbach</persName>.</note>
+<lb n="16"/>zu tragen und im werck seind, nit hinaus machen kunden
+<lb n="17"/>weder durch wexel noch inn ander weg, und wenn ich
+<lb n="18"/>gleich 2 <choice><abbr>fl.</abbr><expan>Gulden</expan></choice> uffs hundert het verlieren wöllen, dann es
+<lb n="19"/>ist disen ostermark geringer handlung hir gewesen, so hat
+<lb n="20"/>es in ander weg hinaus zu pringen noch niemand wagen
+<lb n="21"/>wollen, noch sich in gefar begeben, wie üwer ersame weishait
+<lb n="22"/>selbs zu bedencken haben, das ainer bald in ainen
+<lb n="23"/>unüberwintlichen schadenn komen möcht. So lassenn
+<lb n="24"/>sich die sachen also an, das ich warlich sorg, man werde
+<lb n="25"/>in kürtze weder güter noch anders von <placeName ref="stadtasg-places-21">Nürmberg</placeName> herein
+<lb n="26"/>noch von hinen hinaus pringen werden künen. Derhalben
+<lb n="27"/>ich üwer ersame weishait hirmit ganz dienstlich und früntlich
+<lb n="28"/>ermanet und gepeten haben wil, ob da sach were, das
+<lb n="29"/>ich us obangezaigten ursachen solh gelt nit hinaus pringen
+<lb n="30"/>und es uff die zeit nit erlegt werden künd, mit unns
+<pb facs="StadtASG_Missive_720_1794.JPG" n="2"/>
+<lb n="31"/>früntliche geduldt zuo haben und zu erwegen unnd
+<lb n="32"/>betrachten, die gelegenhait diser fürstehenden löffenn
+<lb n="33"/>und das es unser schuld oder ain mutwilliger verzug
+<lb n="34"/>nit ist, das wais got, so sol auch mit gotes hilff üwer
+<lb n="35"/>ersamen weishait kain heller bey unnss verloren sein. Und so
+<lb n="36"/>sich dise kryegslöff mitler zeit endren, das es beser
+<lb n="37"/>unnd sicher zwischen hie und <placeName ref="stadtasg-places-21">Nürmberg</placeName> würde, da der
+<lb n="38"/>allmehtig got grundigklich zu verhelfen welle etc., so sol es
+<lb n="39"/>mit ersten, so müglich ist, hinauff verhafft werden, daran
+<lb n="40"/>kain fleis gespart werden sol, so es dann üwer ersamen
+<lb n="41"/>weishait uns das iar vollent umb gepürliche verzinsung
+<lb n="42"/>lassen wolten, dass stet zu irem gefallen. Und werden
+<lb n="43"/>sich hierinen aller gepür wissen zu ertzaigen, so
+<lb n="44"/>sind wirs hinwider nah vermögen zu verschulden pflichtig
+<lb n="45"/>und gantz willig. Got der herr welle üwer ersame weishait
+<lb n="46"/>in gesunthait und glückseliger regierung langwirig
+<lb n="47"/>erhalten amen. Datum <origPlace ref="stadtasg-places-384">Leiptzigk</origPlace>, den <origDate when="1553-05-05">5tn mayus
+<lb n="48"/>anno etc 53 iars</origDate>.
+<lb n="49"/>Üwer ersamen weishait
+<lb n="50"/>gehorsamer und williger
+<lb n="51"/><persName ref="stadtasg-actors-1422" role="issuer">Caspar Steck</persName>.
+<pb facs="StadtASG_Missive_720_1795.JPG" n="3"/>
+<pb facs="StadtASG_Missive_720_1796.JPG" n="4"/>
+<lb n="52"/>Denn ersamen fürsichtigenn und
+<lb n="53"/>wolweisen herren <orgName ref="stadtasg-actors-148" role="recipient">bürgermaister
+<lb n="54"/>und rat der stadt sant Gallenn</orgName>
+<lb n="55"/>meinen gepietenden und günstigen
+<lb n="56"/>lieben herren.
+</p>
+        </body>
+    </text>
+</TEI>

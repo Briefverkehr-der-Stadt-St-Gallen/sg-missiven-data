@@ -48,7 +48,7 @@
                     <persName ref="stadtasg-actors-676">Georg Rem</persName> <placeName ref="stadtasg-places-158">Rottweil</placeName>                    <date>1465-09-12</date>
                 </correspAction>
                 <correspAction type="received">
-                    <persName ref="stadtasg-actors-668">Johannes Utz</persName>     <placeName ref="stadtasg-places-38">St. Gallen</placeName>           </correspAction>
+                    <persName ref="stadtasg-actors-668">Johannes Utz</persName>     <placeName ref="stadtasg-places-38" evidence="external">St. Gallen</placeName>           </correspAction>
             </correspDesc>
         </profileDesc>
         <revisionDesc>
@@ -70,7 +70,7 @@
 <p>
 <lb n="1"/>Min früntlich willig denst zuo vor ersamer wyser lieber herr und gunner.
 <lb n="2"/>Es ist iunkherr <persName ref="stadtasg-actors-359">Bilgerin</persName> zuo on aim dem nechstvergangen hofgericht hie
-<lb n="3"/>zuo <placeName ref="stadtasg-places-158">Rotwil</placeName> gesin und wolt mich ye drenngen zuo clagen. Ich hett die
+<lb n="3"/>zuo <origPlace ref="stadtasg-places-158">Rotwil</origPlace> gesin und wolt mich ye drenngen zuo clagen. Ich hett die
 <lb n="4"/>sach gern vertzogen, wann ich niemant by mir hatt. Und nach dem
 <lb n="5"/>minen herren von <placeName ref="stadtasg-places-38">sant Gallen</placeName> vil und groß an der sach gelegen
 <lb n="6"/>ist, hatt ich sorg, soelt er mir mit recht ußgan der ursach halp, das

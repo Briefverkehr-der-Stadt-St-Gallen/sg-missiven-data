@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00794">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 794</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_794_2125/2128</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Vogt und Rat zu Bischofszell informieren Bürgermeister und Rat zu St. Gallen, dass ihnen von Wil ein Signalement einer gesuchten Person zugestellt wurde. Darauf haben sie, allein weil die Beschreibung der Kleider zur Person passte, hingegen nicht die grosse Statur und der rote Bart, einen Mann, genannt Ludwig, in Gefangenschaft gesetzt. Beim Verhör gab besagter Ludwig an, seit zwei Jahren mit seiner Frau und seinen Kindern in der Gegend zu sein. Diesen Winter habe er etwa 14 Tage in Roggwil gewohnt, danach bei einer Witwe, genannt Graf, Ufem Berg bei St. Gallen und habe dort sowie in Hauptwil und anderen Höfen gesponnen und Körbe geflochten. Den lederfarbenen Rock habe er für 18 Batzen vor Weihnachten bei einer Feilträgerin in St. Gallen gekauft. Vogt und Rat zu Bischofszell bitten nun darum, sein Alibi zu überprüfen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-141">Befragung</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-67">Bekleidung</term>
+<term ref="stadtasg-keywords-563">Feilträgerin</term>
+<term ref="stadtasg-keywords-263">Vogt</term>
+<term ref="stadtasg-keywords-210">Gefangenschaft</term>
+<term ref="stadtasg-keywords-177">Witwe</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-532">Vogt und Rat zu Bischofszell</orgName>                    <date>1559-04-03</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-09</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_794_2125.jpg" n="1"/>
+<p>
+<lb n="1"/>Fromm ernvest fürsichtig wis günstig lieb herren unnd ge
+<lb break="no" n="2"/>trüwen nachpuren euch seien unnser nachpurlich fründtlich
+<lb n="3"/>und gutwillig dienst bevor. Es ist uns veruckter tagen ein
+<lb n="4"/>verzeichung der personen und klaideren (so laider bisher
+<lb n="5"/>vil unraths angericht) von unseren getrüwen lieben nach
+<lb break="no" n="6"/>puren von <placeName ref="stadtasg-places-102">Wyl</placeName> zukhommen, daruff wir <date when="1559-04-02">gestrigs tags</date>
+<lb n="7"/>ains armmen manns, Ludwig<note>Unklar, welche Person gemeint ist.</note> genant, in unser statt allain
+<lb n="8"/>der beklaidung halber, aber sunst an dem bart und person
+<lb n="9"/>unglich (darum er ein zimliche lange person und einen roten
+<lb n="10"/>part hat) ansichtig worden und daruff inn (darmit dy
+<lb n="11"/>übel ußgerüt unnd gestrafft würde) in unser gefangen
+<lb break="no" n="12"/>schafft angenommen. Wie wir aber zu ime verordnet und
+<lb n="13"/>von imm sines lebens und thuns urkhundt ervorderet, bericht
+<lb n="14"/>er uns, das er sampt siner husfrowen und ettlichen
+<lb n="15"/>kinderen ietz zwei iar lang in disem zirck gewandlet
+<lb n="16"/>und mit siner arbait als spinnen und zainlen machen
+<lb n="17"/>understanden sich sin wib und kinder ze erneren, nammlichen
+<lb n="18"/>zu <placeName ref="stadtasg-places-138">Roggwil</placeName> disen winter by 14 tag gewonett, item nechst bi
+<lb n="19"/><placeName ref="stadtasg-places-38">sant Gallen</placeName> Uffm Berg<note>Unklar, welcher Ort gemeint ist.</note> bi einer wittfrowen, genant Graf<note>Unklar, welche Person gemeint ist.</note>,
+<lb n="20"/>welche zwen sün hab, der ain Michel<note>Sohn der Witwe, genannt Graf.</note> haisse, hab irer kheiner
+<lb n="21"/>kein frouwen, ouch 14 tag oder 3 wochen gspunnen, dessglichen
+<lb n="22"/>zuo <placeName ref="stadtasg-places-526">Hoptwil</placeName>, item uff anderen höffen mer, allain gspunnen
+<lb n="23"/>und zainlen gemacht, wüsse desshalber von einicher bößen
+<lb n="24"/>gesellschaft der kleidung halber, hat ain lederfarben
+<lb n="25"/>rock an, darüber einen lederschopen, zaigt er an,
+<lb n="26"/>das er den rock ungevar vor wihenächten bi einer fail
+<lb break="no" n="27"/>trageren zuo <placeName ref="stadtasg-places-38">sant Gallen</placeName>, seie ein grosse frow, wüsse weder
+<lb n="28"/>irs manns noch ir der frouwen nammen, umb 18 bazen erkoufft,
+<lb n="29"/>dahin möchte mann schriben und die sach erkhundigen. Diewyl
+<lb n="30"/>wir dann sunst weiters sines lebens und wandels ainichs
+<lb n="31"/>wüssen tragen und darneben nit gesinnet, iemands unrecht
+<lb n="32"/>mit vorwüssen von oberkhait wegen zethun, sonders lieber
+<lb n="33"/>das übel, wie dann billich und recht ouch ieder oberkhait wol
+<lb n="34"/>gepürt, straffen und ussrüten welten, ist an euch unser fründt
+<lb break="no" n="35"/>lichs pitten, bi ernenter frowen der failträgerin ze erkhundigen,
+<lb n="36"/>ob ain solliche person bi ir derglichen rock wie gemeldet vor
+<lb n="37"/>wyhenächten ouch umb das gelt als obstat erkoufft, unns
+<lb n="38"/>verners darnach zehalten haben. Solliches wolten wir euch
+<lb n="39"/>bi zaigern unsern potten berichten und sind euch als unseren
+<lb n="40"/>getrüwen lieben nachpuren fründtlichen willen ieder zit
+<lb n="41"/>ze erwysen sonders genaigt. Datum <origDate when="1559-04-03">montags den 3ten apprellen
+<lb n="42"/>anno etc. 59</origDate>.
+<lb n="43"/><orgName ref="stadtasg-actors-532" role="issuer">Vogt und räthe der statt
+<lb n="44"/>Bischoffzell</orgName>.
+<pb facs="StadtASG_Missive_794_2126.jpg" n="2"/>
+<pb facs="StadtASG_Missive_794_2127.jpg" n="3"/>
+<pb facs="StadtASG_Missive_794_2128.jpg" n="4"/>
+<lb n="45"/>Den frommen ernvesten fürsichtigen unnd
+<lb n="46"/>wysen <orgName ref="stadtasg-actors-148" role="recipient">burgermaistern und rath der statt
+<lb n="47"/>sant Gallen</orgName> unsern günstigen herren
+<lb n="48"/>und getrüwen lieben nachpuren.
+</p>
+        </body>
+    </text>
+</TEI>

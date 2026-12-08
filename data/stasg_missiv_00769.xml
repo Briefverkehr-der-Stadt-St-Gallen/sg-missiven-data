@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00769">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 769</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Die erwähnte <ref target="stasg_missiv_00769-suppl-01">Beilage</ref> ist vorhanden. Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00754">754</ref>, <ref target="stasg_missiv_00755">755</ref>, <ref target="stasg_missiv_00759">759</ref>, <ref target="stasg_missiv_00760">760</ref>, <ref target="stasg_missiv_00764">764</ref> und <ref target="stasg_missiv_00765">765</ref> mit Beilage.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_769_2023/2030</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+         <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_769_2023/2030</idno><altIdentifier type="filename"><idno>stasg_missiv_00769-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die in Baden versammelten Räte der 13 Orte der Eidgenossenschaft senden Bürgermeister und Rat zu St. Gallen eine Abschrift des auf dieser Tagsatzung eingegangenen Antwortschreibens der brandenburgisch-ansbachischen Räte betreffend die Entschädigung der bei Erlbach überfallenen St. Galler Kaufleute. Sie überlassen St. Gallen das weitere Vorgehen und bitten um Mitteilung, falls Handlungsbedarf gesehen wird.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+   <term ref="stadtasg-keywords-236">Raub</term>
+<term ref="stadtasg-keywords-75">Angriff</term>
+<term ref="stadtasg-keywords-668">Überfall</term>
+<term ref="stadtasg-keywords-102">Sicherheit</term>
+<term ref="stadtasg-keywords-365">Transport</term>
+<term ref="stadtasg-keywords-358">Schadenersatz</term>
+<term ref="stadtasg-keywords-409">Markgraf</term>
+<term ref="stadtasg-keywords-604">Beilage</term>  
+<term ref="stadtasg-keywords-319">Landvogt</term>               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1255">13 Orte der Eidgenossenschaft</orgName>     <placeName ref="stadtasg-places-53">Baden</placeName>              <date>1557-09-10</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_769_2023.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser fründtlich willig diennst unnd was wir eeren liebs
+<lb n="2"/>unnd gutz vermögen zuvoran fromm fürsichtig wyß insonnders
+<lb n="3"/>gutt fründt unnd gethrüwen lieben eidtgnossen. Was unns
+<lb n="4"/>die branndenburgischen räthe dess roubs unnd angriffs halben
+<lb n="5"/>üwern burgern unnd ouch den unnsern beschechen etc. uff disem
+<lb n="6"/>tag zu geschriben, das haben ir uß hier innen ver
+<lb break="no" n="7"/>schlossner coppy desselben schrybens zuvernemmen. Und
+<lb n="8"/>mögen nun mer üwerer gelegenheit nach har innen wol wyther
+<lb n="9"/>hanndlen, was üch nottwendig zu sin beduncken will,
+<lb n="10"/>wollten wir üch hiermit früntlicher meynung nit verhalten
+<lb n="11"/>unnd sindt üch früntlich diennst zuerzeigen für unnser
+<lb n="12"/>personen wolgeneigt. Datum unnd mitt
+<lb n="13"/>dess fromen eerenvesten unnsers gethrüwen lieben landt
+<lb break="no" n="14"/>vogtz zu <placeName ref="stadtasg-places-53">Baden</placeName> inn <placeName ref="stadtasg-places-266">Ergöw</placeName> <persName ref="stadtasg-actors-1352" role="testis">Jacob Aa Pro</persName> dess raths zu <placeName ref="stadtasg-places-70">Uri</placeName>
+<lb n="15"/>insigel innamen unnser aller verschlossen uff den
+<lb n="16"/><origDate when="1557-09-10">10den tag septembris anno dommini LVIIo</origDate>.
+<lb n="17"/>Von statt unnd lannden der <orgName ref="stadtasg-actors-1255" role="issuer">drytzechen
+<lb n="18"/>ortten gemeiner unnser Eidtgnoschafft räth
+<lb n="19"/>unnd sanndtpotten</orgName> diser zit zu <origPlace ref="stadtasg-places-53">Badenn
+<lb n="20"/>inn Ergöw</origPlace> versannpt.
+<pb facs="StadtASG_Missive_769_2024.JPG" n="2"/>
+<pb facs="StadtASG_Missive_769_2029.JPG" n="3"/>
+<pb facs="StadtASG_Missive_769_2030.JPG" n="4"/>
+<lb n="21"/>Den frommen fürsichtigen wysen <orgName ref="stadtasg-actors-148" role="recipient">burgermeister
+<lb n="22"/>unnd rath der statt sannct Gallen</orgName> unnsern
+<lb n="23"/>innsonnders gutten fründen unnd gethrüwen
+<lb n="24"/>lieben eidtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

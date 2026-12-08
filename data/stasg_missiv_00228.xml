@@ -78,7 +78,7 @@
             <pb facs="StadtASG_Missive_228_457.JPG" n="1"/>
             <p>
                 <lb n="1"/>Ich <persName ref="stadtasg-actors-79" role="issuer">Margaretha von
-                    Haidelberg</persName>, <persName ref="stadtasg-actors-80">Liephart
+                    Haidelberg</persName>, <persName ref="stadtasg-actors-80" role="recipient">Liephart
                     Ledergaerwen</persName>
                 <lb n="2"/>eliche husfrow, bekenne offenlich mit disem von soelicher <lb n="3"/>spennen wegen, so denne ich und der obgenant min elicher <lb n="4"/>man an ainem
                 und der hochwirdig her <persName ref="stadtasg-actors-83">Caspar</persName> abtt <lb n="5"/>des <orgName ref="stadtasg-actors-541">gotzhus zuo sant Gallen</orgName> und gemainer covent
@@ -90,7 +90,7 @@
                     <lb n="13"/>vollen gewalt gegeben und gib in den yetz mit disem <lb n="14"/>brief, unser baider clag im rechten zu fueren, red <lb n="15"/>und widerred zuo
                 verantwurten und allez das darinne <lb n="16"/>ze gewin und ze verlust ze tuond und
                 ze lassen, das ich <lb n="17"/>selb och darinne getuon und gelassen koend. Was och
-                    <lb n="18"/>urtail und recht allda git, geloben ich war und staett <lb n="19"/>ze halten. Mit urkund diz briefs, darin der ersam <lb n="20"/><persName ref="stadtasg-actors-367">Diepolt Ledergaerw</persName> sin insigel von
+                    <lb n="18"/>urtail und recht allda git, geloben ich war und staett <lb n="19"/>ze halten. Mit urkund diz briefs, darin der ersam <lb n="20"/><persName ref="stadtasg-actors-367" role="testis">Diepolt Ledergaerw</persName> sin insigel von
                 miner gepette <lb n="21"/>wegen im selb an schaden ze end der geschrifft <lb n="22"/>getrukt hat. Der geben ist an <origDate when="1450-09-23">mitwochen vor <lb n="23"/>sant Michels tag anno domini etc. Lmo</origDate>. <pb facs="StadtASG_Missive_228_458.JPG" n="2"/>
             </p>
         </body>

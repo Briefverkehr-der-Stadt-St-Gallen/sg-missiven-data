@@ -48,7 +48,7 @@
             </textClass>
             <correspDesc>
                 <correspAction type="sent">
-                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38" evidence="external">St. Gallen</placeName>
                     <date>1540-04-20</date>
                 </correspAction>
                 <correspAction type="received">
@@ -72,7 +72,7 @@
     <text>
         <body>
          <p> <pb facs="StadtASG_Missive_604_1314.JPG" n="1"/>
-                <lb n="1"/>Wyr <orgName ref="stadtasg-actors-148">bürgermeister</orgName> etc. vor uns erschinen ist der erber <persName ref="stadtasg-actors-492">Boni
+                <lb n="1"/>Wyr <orgName ref="stadtasg-actors-148" role="issuer">bürgermeister etc.</orgName> vor uns erschinen ist der erber <persName ref="stadtasg-actors-492" role="recipient">Boni
                 <lb break="no" n="2"/>fatius Spengler</persName> unser burger sampt siner ersamen frünt
                 <lb break="no" n="3"/>schafft, ertzellende, im zwifle nit, uns noch ingedenck
                 <lb n="4"/>sye, wie sin husfrow ettlich schulden im hinderrucks ge

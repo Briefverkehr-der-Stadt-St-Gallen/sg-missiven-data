@@ -66,8 +66,8 @@
         <body>
             <pb facs="StadtASG_Missive_4066_16431.jpg" n="1"/>
 <p>
-<lb n="1"/><persName ref="stadtasg-actors-842">Maximilian</persName> kayserlicher mayestät und des hayligen
-<lb n="2"/>römischen reichs erbmarschall,
+<lb n="1"/><persName ref="stadtasg-actors-842" role="issuer">Maximilian</persName> kayserlicher mayestät und des <orgName ref="stadtasg-actors-559">Hayligen
+<lb n="2"/>Römischen Reichs</orgName> erbmarschall,
 <lb n="3"/>landtgrave zu <placeName ref="stadtasg-places-222">Stüelingen</placeName> etc.
 <lb n="4"/>Unßren freündtlichen gruß und genaigten guten
 <lb n="5"/>willen zuvor edel ernvest fromm fürsichtig er

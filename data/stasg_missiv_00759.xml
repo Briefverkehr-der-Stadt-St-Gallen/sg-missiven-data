@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00759">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 759</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Abschrift. Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00754">754</ref>, <ref target="stasg_missiv_00755">755</ref>, <ref target="stasg_missiv_00760">760</ref>, <ref target="stasg_missiv_00764">764</ref> sowie <ref target="stasg_missiv_00765">765</ref> und <ref target="stasg_missiv_00769">769</ref> mit Beilagen.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_759_1979/1982</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die in Baden versammelten Räte der 13 Orte der Eidgenossenschaft bitten im Namen der in Gunzenhausen überfallenen St. Galler Kaufleute den Markgrafen Georg Friedrich I. zu Brandenburg-Ansbach dafür zu sorgen, dass die Beraubten entschädigt werden. Bis jetzt sei leider den Forderungen der St. Galler nicht entsprochen worden. Da der Überfall auf seinem Hoheitsgebiet geschehen ist, sei der Markgraf für die Sicherheit der Strassen zuständig, was in gegenseitigem Interesse sei.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-385">Strasse</term>
+<term ref="stadtasg-keywords-129">Zoll</term>
+<term ref="stadtasg-keywords-75">Angriff</term>
+<term ref="stadtasg-keywords-668">Überfall</term>
+<term ref="stadtasg-keywords-409">Markgraf</term>
+<term ref="stadtasg-keywords-316">Obrigkeit</term>
+<term ref="stadtasg-keywords-275">Fürst</term>
+<term ref="stadtasg-keywords-180">Kaufmann</term>
+<term ref="stadtasg-keywords-236">Raub</term>
+<term ref="stadtasg-keywords-68">Entschädigung</term>
+<term ref="stadtasg-keywords-395">Landfrieden</term>
+<term ref="stadtasg-keywords-394">Geleitgeld</term>
+<term ref="stadtasg-keywords-2">Geleit</term>
+<term ref="stadtasg-keywords-319">Landvogt</term>  
+<term ref="stadtasg-keywords-364">Tagsatzung</term> 
+<term ref="stadtasg-keywords-495">Hab und Gut</term>
+<term ref="stadtasg-keywords-321">Schriftlich</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>             </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1255">13 Orte der Eidgenossenschaft</orgName> <placeName ref="stadtasg-places-53">Baden</placeName>                    <date>1557-02-06</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="stadtasg-actors-630">Georg Friedrich I. von Brandenburg-Ansbach</persName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_759_1979.JPG" n="1"/>
+<p>
+<lb n="1"/>Durchlüchtiger hochgepornner fürst sonders gnediger herr
+<lb n="2"/>uwer fürstlich gnaden samt unser guottwillig dienst mitt erpiettung
+<lb n="3"/>aller eeren bevor sonders gnediger herr. Wir
+<lb n="4"/>werden <date when="1557-02-06">uff disem tag</date> von unnser guotten fründen und ge
+<lb break="no" n="5"/>thrüwen lieben eidgnoßen von <placeName ref="stadtasg-places-38">sant Gallen</placeName> kouff
+<lb break="no" n="6"/>lütten bericht, wie das inn nechstvergangnem augst
+<lb break="no" n="7"/>monat einem iren kouffman unnd botten, so von
+<lb n="8"/><placeName ref="stadtasg-places-21">Nürenberg</placeName> us anheimsch verryten wollen, etliche rütter
+<lb n="9"/>am grundtlosen<note>Grundlose ist ein Flurname, bezeichnet einen sumpfigen, tiefen Ort ohne festen Grund.</note> bi dem Eerlibach<note>Gemeint ist wohl der gleichnamige Fluss entlang der ehemal. Burgunderstrasse bei <placeName ref="stadtasg-places-516">Obererlbach</placeName>.</note> ein myl wegs ungefar
+<lb n="10"/>von <placeName ref="stadtasg-places-513">Guntzenhusen</placeName> inn uwer fürstlich gnaden hoher obrigkeyt gelegen
+<lb n="11"/>uff sy gehaltten, demnach angerendt mitt gwalt angefallen,
+<lb n="12"/>ab den pferden gerissen und an einem bom mit halfftern
+<lb n="13"/>gebunden, zuo letst ir hab und guott an gelt, kleinotter,
+<lb n="14"/>kleider, brieffen, pferden und was sy dann bi inen
+<lb n="15"/>gehept und gefhuert, geroupt und enthragen, darab ob
+<lb n="16"/>glych woll uwer fürstlich gnaden (wie pillich) hochster mißfallen
+<lb n="17"/>gethragen und gedachten unnsern thrüwen lieben eydt
+<lb break="no" n="18"/>gnoßen von <placeName ref="stadtasg-places-38">sant Gallen</placeName> uff ir schrifftlich anlangen
+<lb n="19"/>allen möglichsten vlyß hierinnen anzuowenden gnedig
+<lb break="no" n="20"/>klich zuoschryben und erpietten laßen sy ouch keines
+<lb n="21"/>annderen zuo uwer fürstlich gnaden versechen. Nachdem unnd
+<lb n="22"/>aber bißhar nüt ervolget und die genannten khouff
+<lb break="no" n="23"/>lütt dess iren bißhar entroupten guots noch imer
+<lb n="24"/>ußstannd, die doch vermeint, inen lengst durch sollich
+<lb n="25"/>erpietten von üwer fürstlich gnaden geholffen und deß iren
+<lb n="26"/>numeer inkhommen und ersetzt worden sin sölttend
+<lb n="27"/>unnd diewyl dann söllicher roübischer und diebischer
+<lb n="28"/>angriff inn uwer fürstlich gnaden hochen oberkeit (wie oben
+<lb n="29"/>gemelt) beschechen unnd aber pilich die hochen obren
+<pb facs="StadtASG_Missive_759_1980.JPG" n="2"/>
+<lb n="30"/>die fryen rychs unnd landtstraßen rein unnd sicher halten,
+<lb n="31"/>daneben ouch, diewyl sy zöll unnd gleitt gelt von ietzge
+<lb break="no" n="32"/>meltten unnd andern frömbden khoufflütten em
+<lb break="no" n="33"/>pfachend, dieselbigen pillich schützen und in iren lannden
+<lb n="34"/>und oberkeitten enntweerter hab und guetteren wider
+<lb break="no" n="35"/>keerung thuon sölttend, so sye ir thrungenlich und vlyßig
+<lb n="36"/>pitt, wir welttind inen gegen vilgedachter uwer fürstlich gnaden
+<lb n="37"/>mitt fürschrifft beholffen sin, damit sy ires enntweerten
+<lb n="38"/>und beroupten guotts widerumb ersetzt und ingepracht
+<lb n="39"/>werden möchtind. So dann wir gemelten khoufflütten
+<lb n="40"/>günstigen willen zuoerzeigen geneigt, ouch hilfflich unnd
+<lb n="41"/>rättlich zesin bi unsern eydtgnößischen thrüwen schuldig
+<lb n="42"/>und verbunden, lanngt an uwer fürstlich gnaden anstatt unser
+<lb n="43"/>herren und obren unnser früntlich und hochgeflissen
+<lb n="44"/>pitt, vilbemeltten khoufflütten das irig widerumb
+<lb n="45"/>zu khommen zelaßen, diewyl inen dasselbig inn uwer fürstlich gnaden
+<lb n="46"/>hochen oberkait begegnet unnd pillich ist, hierinn wider
+<lb break="no" n="47"/>kheerung zethuond, dann wo die straaßen nit der
+<lb break="no" n="48"/>gstalt gereiniget und durch die hochen oberen gesichert
+<lb n="49"/>werden, dz mängclicher mitt dem sinen fry unnd sicher
+<lb n="50"/>lybs und guotts gefaren und handlen mag, ist lychtlich
+<lb n="51"/>zuoermessen, ob dieselbig ungepürlicheit und gefhar
+<lb n="52"/>lybs unnd guotts lennger zuogedulden sin oder nit.
+<lb n="53"/>Unnd diewyl dann sollichs inn gemeiner unser <orgName ref="stadtasg-actors-750">Eidt
+<lb break="no" n="54"/>gnoschafft</orgName> allenthalben hochsts vlyß und ernnsts ge
+<lb break="no" n="55"/>brucht wirt, so erachtend wir anstatt obgemeltter
+<lb n="56"/>unnser herren und obren, uwer fürstlich gnaden werde sich hierinn
+<lb n="57"/>uff ir ernnstlich schryben der pilligkait unnd gepür
+<pb facs="StadtASG_Missive_759_1981.JPG" n="3"/>
+<lb n="58"/>nach haltten, das den gemeltten khaufflütten das iren
+<lb n="59"/>widerumb zuogestelt werde. Wo aber dasselbig nit (das
+<lb n="60"/>wir doch nit erachtend), sonnder eines gnedigen will
+<lb break="no" n="61"/>farens verhoffennd, würden unser herren und
+<lb n="62"/>obren und wir müssen nachgedencken haben, wie
+<lb n="63"/>mittel gefunden, das die unnsern uff frömbden straßen
+<lb n="64"/>wie frömbde uff unsern inn irem handel und wandel
+<lb n="65"/>gesichert und gefryt werden möchtind. Wir sind aber
+<lb n="66"/>der ungezwyfeltten zuoversicht, uwer fürstlich gnaden werde sich hierinn
+<lb n="67"/>so gnedig und der billigkeit gemeß haltten, das unnser
+<lb n="68"/>herren und obren wyters fürnemmens verthragen sin
+<lb n="69"/>und die unsern khoufflütt dess iren gesichert und in
+<lb break="no" n="70"/>khommen sin werdend. Wo dann vilgedacht unser herren
+<lb n="71"/>und obren und wir mitt inen sollichs umb uwer fürstlich gnaden und
+<lb n="72"/>derselben underthonen inn derglychen und andern fälen
+<lb n="73"/>beschulden und verdienen khönnen, soll dieselb unnd
+<lb n="74"/>dero underthonen unns ieder zyt unnserm vermogen nach
+<lb n="75"/>guotwillig erfinden. Datum und mitt dess frommen wysen
+<lb n="76"/>unsers gethrüwen lieben landtvogts zuo <origPlace ref="stadtasg-places-53">Baden in Ergöw</origPlace>
+<lb n="77"/><persName ref="stadtasg-actors-1486" role="testis">Caspar Egglis</persName> dess raats der statt <placeName ref="stadtasg-places-69">Lutzernn</placeName> insigel in
+<lb break="no" n="78"/>nammen unser aller verschlossen uff <origDate when="1557-02-06">sampstag den
+<lb n="79"/>6ten tag februarii anno etc. LVII</origDate>.
+<lb n="80"/>Von statt und landen der <orgName ref="stadtasg-actors-1255" role="issuer">XIII ordten gemeiner
+<lb n="81"/>unser Eidtgnoschaft räth und sendtpotten</orgName> diser
+<lb n="82"/>zyt zuo <placeName ref="stadtasg-places-53">Baden inn Ergöw</placeName> versampt.
+<lb n="83"/>Dem durchlüchtigen hochgeporennen fürsten und herren herren <persName ref="stadtasg-actors-630" role="recipient">Georgen
+<lb n="84"/>Fridrich marggraven zuo Brandenburg</persName> etc. unnserm
+<lb n="85"/>sonnders gnedigen herrenn.
+<pb facs="StadtASG_Missive_759_1982.JPG" n="4"/>
+</p>
+        </body>
+    </text>
+</TEI>

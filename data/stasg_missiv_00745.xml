@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00745">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 745</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Pergament. Die erwähnte Klageschrift ist nicht vorhanden. Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00734">734</ref> mit den Beilagen, <ref target="stasg_missiv_00793">793</ref> und <ref target="stasg_missiv_00813">813</ref>.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_745_1905/1906</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Pergament</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Räte zu Augsburg bitten Bürgermeister und Rat zu St. Gallen, dass sie ihnen die Dokumente zum Fall ihres Bürgers Wilhelm Merz zurücksenden. Näheres könnten die St. Galler aus der inliegenden Klageschrift erfahren.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-21">Rechtshilfe</term>
+<term ref="stadtasg-keywords-417">Klageschrift</term>
+<term ref="stadtasg-keywords-603">Supplikation</term> 
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1187">Räte zu Augsburg</orgName>                    <date>1555-07-30</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-12</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_745_1905.JPG" n="1"/>
+<p>
+<lb n="1"/>Denn ersamen unnd weisen <orgName ref="stadtasg-actors-148" role="recipient">burgmaistern unnd rathe der stat sant Gallen</orgName> unnseren lieben unnd
+<lb n="2"/>gueten freunden entpieten wir die <orgName ref="stadtasg-actors-1187" role="issuer">ratgeben der stat Augsburg</orgName> unnser frünntlich willig diennst
+<lb n="3"/>zuvor ersam unnd weiß lieben unnd guet freundt. Welcher gestalt unnser burger <persName ref="stadtasg-actors-1448">Wilhelm Merz</persName>
+<lb n="4"/>etlicher seiner briefthalb an unns suppliciert, haben eure wyshait ab innnligender clagschriefft zuvernemen,
+<lb n="5"/>derweil wir ime dan ersprisliche furderung unnd geburliche hilff zuerzaigen mit willen genaigt, unns
+<lb n="6"/>auf desselben schuldig erkhennen. So glanngt an euer wyshait unnser freunntlich gesinnen unnd biten,
+<lb n="7"/>sie wollen im angezogne seine brieff wider heraus geben unnd sich hierinn gegen inn dermaißen er
+<lb break="no" n="8"/>zaigen, damit er dießer unnser fürschriefft ainen fruchtbarn genieß empfinden mag. Das erbieten wir
+<lb n="9"/>unns inn glichem unnd mehrerm freuntlich zuverdienen. Datum affter <origDate when="1555-07-30">montags den 30 iulii
+<lb n="10"/>anno etc. 1555</origDate>.
+<pb facs="StadtASG_Missive_745_1906.JPG" n="2"/>
+<lb n="11"/>Den ersamen unnd weisen <orgName ref="stadtasg-actors-148" role="recipient">bur
+<lb break="no" n="12"/>germaistern unnd rathe der stat
+<lb n="13"/>sannt Gallen</orgName> unnsern lieben
+<lb n="14"/>und gueten freunden.
+</p>
+        </body>
+    </text>
+</TEI>

@@ -38,10 +38,10 @@
             <correspDesc>
                 <correspAction type="sent">
                     <!-- absender kann natuerlich auch mit orgName getaggt sein -->
-                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                    <date>1470-02-03</date>
+                    <orgName ref="stadtasg-actors-148" evidence="external">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38" evidence="external">St. Gallen</placeName>                    <date>1470-02-03</date>
                 </correspAction>
                 <correspAction type="received">
-                    <orgName cert="medium" ref="stadtasg-actors-718">Schultheiss und Rat zu Winterthur</orgName>                </correspAction>
+                    <orgName cert="medium" ref="stadtasg-actors-718" evidence="external">Schultheiss und Rat zu Winterthur</orgName>                </correspAction>
             </correspDesc>
         </profileDesc>
         <revisionDesc>

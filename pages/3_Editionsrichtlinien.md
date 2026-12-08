@@ -59,7 +59,7 @@ Es gilt das Prinzip der Kleinschreibung. Personen-, Orts- und Flurnamen sowie Sa
 
 ### Abkürzungen und unsichere Lesung
 
-- Gebräuchliche Abkürzungen und Verschleifungen werden kommentarlos aufgelöst, sei es nach den allgemeingültigen Regeln, sei es nach der Gewohnheit der Schreiberin oder des Schreibers.
+- Gebräuchliche Abkürzungen der Zeit und Region sowie Verschleifungen werden kommentarlos aufgelöst, sei es nach den allgemeingültigen Regeln, sei es nach der Gewohnheit der Schreiberin oder des Schreibers. Die Abkürzungsliste dient der Orientierung und hat keinen Anspruch auf Vollständigkeit.
 - Münz- und Massangaben werden originalgetreu mit Kürzungspunkt wiedergegeben und in einem Pop-up-Fenster aufgelöst.
 - Herausgeberergänzungen, unsichere Lesungen oder Auflösungen sowie Textlücken sind markiert und Hinzufügungen in eckige Klammern gesetzt.
 

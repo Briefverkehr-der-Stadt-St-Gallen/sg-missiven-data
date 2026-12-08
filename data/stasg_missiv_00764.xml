@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00764">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 764</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Abschrift. Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00754">754</ref>, <ref target="stasg_missiv_00755">755</ref>, <ref target="stasg_missiv_00759">759</ref>, <ref target="stasg_missiv_00760">760</ref> sowie <ref target="stasg_missiv_00765">765</ref> und <ref target="stasg_missiv_00769">769</ref> mit Beilagen.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_764_1999/2002</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die in Baden versammelten Räte der 13 Orte der Eidgenossenschaft fordern Georg Friedrich I., Markgraf zu Brandburg-Ansbach bezüglich der erneuten Raubüberfälle auf St. Galler und Bischofszeller Kaufleute am 6. Juni und 4. Juli 1557 zu Schadenersatz auf. Die Eidgenossen bitten um eine schriftliche Antwort.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+     <term ref="stadtasg-keywords-180">Kaufmann</term>
+<term ref="stadtasg-keywords-75">Angriff</term>
+<term ref="stadtasg-keywords-236">Raub</term>
+<term ref="stadtasg-keywords-228">Reiter</term>
+<term ref="stadtasg-keywords-68">Entschädigung</term>
+<term ref="stadtasg-keywords-409">Markgraf</term>
+<term ref="stadtasg-keywords-2">Geleit</term>
+<term ref="stadtasg-keywords-129">Zoll</term>
+<term ref="stadtasg-keywords-348">Kurfürst</term>
+<term ref="stadtasg-keywords-275">Fürst</term>
+<term ref="stadtasg-keywords-258">Leinwand</term>
+<term ref="stadtasg-keywords-319">Landvogt</term> 
+<term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+ <term ref="stadtasg-keywords-102">Sicherheit</term>               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1255">13 Orte der Eidgenossenschaft</orgName> <placeName ref="stadtasg-places-53">Baden</placeName>                    <date>1557-07-27</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="stadtasg-actors-630">Georg Friedrich I. von Brandenburg-Ansbach</persName>               </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_764_1999.JPG" n="1"/>
+<p>
+<lb n="1"/>Durchlüchtiger hochgebornner fürst sonnders gnediger herr
+<lb n="2"/>üwer fürstlich gnaden syennt unnser früntlich diennst mit erpiettung
+<lb n="3"/>aller eeren bevor. Gnediger herr, wir werdenn von unnseren
+<lb n="4"/>gethrüwen lieben eydtgnossen, <orgName ref="stadtasg-actors-148">burgermeyster unnd raath der
+<lb n="5"/>statt sannt Gallenn</orgName> klags wyse bericht, wie das fernnd im
+<lb n="6"/><date when="1556-08">monat ougstenn des 56. iars</date> zwenn ir burger unnd sunst
+<lb n="7"/>einer uß unnser lieben eidt- unnd pundtsgnossenn der <orgName ref="stadtasg-actors-775">dryen
+<lb n="8"/>grawen pündten lanndtschafft</orgName>, alls die von <placeName ref="stadtasg-places-21">Nürennberg</placeName>
+<lb n="9"/>heimwärdts verryttenn unnd inn üwer fürstlich gnaden lanndtschafft
+<lb n="10"/>inn <placeName ref="stadtasg-places-516">Eerlibach</placeName> kommen, vonn ettlichen rütteren nidergeworffen,
+<lb n="11"/>inn ein wald darnäbennt geschleyfft, inen all ir baarschafft, kley
+<lb break="no" n="12"/>nott, roß unnd was inen gelyept, gnommen, sy ann boum ge
+<lb break="no" n="13"/>bunden, unnd so der allmechtig durch sin göttliche gnad unnd irs
+<lb n="14"/>lybs crafft nit sovil sterkhe verlichenn, sy daselbst sterbenn unnd
+<lb n="15"/>verderben müssenn. Zum annderen alls ich kurtzverruck
+<lb break="no" n="16"/>ter zyt den <date when="1557-06-06">sechsten tag iunii</date> ire burger zwenn wägen mit
+<lb n="17"/>linwadt gen <placeName ref="stadtasg-places-21">Nürennberg</placeName> verttigen wellen unnd die aber
+<lb n="18"/>inn üwer fürstlich gnaden landtschafft zwüschennt dem Eerlibach<note>Gemeint ist wohl der gleichnamige Fluss entlang der ehemal. Burgunderstrasse bei <placeName ref="stadtasg-places-516">Obererlbach</placeName>.</note>
+<lb n="19"/>unnd <placeName ref="stadtasg-places-514">Wassermann</placeName> so kommenn sye inen dieselben wegen,
+<lb n="20"/>über das empfanngen gleyt vonn fünffzechen rütterenn
+<lb n="21"/>nidergeworffen, die ballenn uffgehowen unnd durchsucht,
+<lb n="22"/>ouch was inen gfellig, darvon genommen, das annder hinuß
+<lb n="23"/>inns kadt geworffenn. Zum dritten ietz den <date when="1557-07-04">vierdten
+<lb n="24"/>tag iulii</date> nechst verschinnen sye iren burgerenn unnd den
+<lb n="25"/>unnseren vonn <placeName ref="stadtasg-places-19">Bischoffzell</placeName> abermal inn söllcher hoch
+<lb break="no" n="26"/>mut gwalt unnd strassroub vonn den selbigen fünff
+<lb break="no" n="27"/>zechen rütteren mit beroubung unnd inwennung ir war
+<lb n="28"/>unnd güteren nit wyt vonn gesagtem fläckhen inn <placeName ref="stadtasg-places-516">Eerlibach</placeName>
+<lb n="29"/>inn üwer fürstlich gnaden landtschafft unnd gehaptenn gleyt wider
+<lb break="no" n="30"/>farrenn unnd begegnett ouch mit threüw worten bald wider
+<pb facs="StadtASG_Missive_764_2000.JPG" n="2"/>
+<lb n="31"/>zekommen, sich offenntlich vermerkhen lassenn, welliches
+<lb n="32"/>wider alle mentschliche recht und billigkheyt, diewyl doch die
+<lb n="33"/>iren zöll, gleyt unnd was sy schuldig früntlichen bezallen,
+<lb n="34"/>mitt gannz ernnstlichem annrüffen, inen unnd den
+<lb n="35"/>unnseren vonn <placeName ref="stadtasg-places-19">Bischoffzel</placeName> inn diser sach gegen üwer fürstlich gnaden
+<lb n="36"/>behulffen unnd beradten zesin, damit inen söllicher rou
+<lb break="no" n="37"/>bung, gwalt unnd nam nit wyter begegne, ouch inen
+<lb n="38"/>ir enntroupt gut wider erlegt unnd erstattet werde. Und
+<lb n="39"/>diewyl dann unnsere herren unnd obern eeren unnd eydt
+<lb break="no" n="40"/>zallung schuldig unnd verbunden, gemelten unnseren lieben
+<lb n="41"/>eydtgnossenn vonn <placeName ref="stadtasg-places-38">sannt Gallen</placeName> unnd iren burgeren,
+<lb n="42"/>ouch den unnseren vonn <placeName ref="stadtasg-places-19">Bischoffzell</placeName> zu aller billigkheydt
+<lb n="43"/>unnd rechten (sover wir vermögenn) zuverhelffen, ouch
+<lb n="44"/>dieselben unnser herren unnd obrenn unnd wir für unnsere
+<lb n="45"/>personnen ann söllichen dryen hochmüttigen unnd fräff
+<lb break="no" n="46"/>nen straß roubungen, plackaryen unnd niderwürffenn,
+<lb n="47"/>so der selben unnser lieben eidtgnossen vonn <placeName ref="stadtasg-places-38">sannt Gallen</placeName>
+<lb n="48"/>burgere unnd den unnseren vonn <placeName ref="stadtasg-places-19">Bischoffzell</placeName> inn üwer fürstlich gnaden
+<lb n="49"/>landtschafft unnd gleyt unnd uff fryer des <orgName ref="stadtasg-actors-559">heyligen rychs</orgName>
+<lb n="50"/>straß<note>Gemeint ist die Burgunderstrasse.</note> begegnet unnd widerfarren, nit wenig bedurrenns
+<lb n="51"/>tragen, dann die selben unnser herren unnd obrenn
+<lb n="52"/>inn allen iren landen unnd oberkheytten die rychstrassen
+<lb n="53"/>(wie dann einer rechten ordennlichen oberkheyt zustadt)
+<lb n="54"/>dermasen gesichert und versächen, das menngklich,
+<lb n="55"/>sy glych wer er welle, unverletzt lybs unnd guts sich
+<lb n="56"/>dero fry gebruchen möge, da sy sich zu üwer fürstlich gnaden
+<lb n="57"/>nit annderst versächen, dann iren unnd den iren
+<lb n="58"/>were sölichs inn irer landtschafft und oberkheyt
+<pb facs="StadtASG_Missive_764_2001.JPG" n="3"/>
+<lb n="59"/>ouch begegnet. Unnd so dann des <orgName ref="stadtasg-actors-559">heyligen rychs</orgName> gleyts
+<lb n="60"/>ordnung vermögen, so einem inn ein fürsten oder herrenn
+<lb n="61"/>gleyth des synen ettwas gwaltigklich enntnommen, sölle der
+<lb n="62"/>selbig fürst oder herr, inn des gleyt söllichs beschächen, wider
+<lb break="no" n="63"/>umb ersatzung thun. Darumb bitten üwer fürstlich gnaden wir
+<lb n="64"/>annstadt unnser herren unnd obrenn hiemit ganntz ernnst
+<lb break="no" n="65"/>lichen, sy welle erstlich darob sin unnd verschaffen, das unnser
+<lb n="66"/>lieben eidtgnossenn vonn <placeName ref="stadtasg-places-38">sannt Gallen</placeName> burgeren unnd den
+<lb n="67"/>unnseren vonn <placeName ref="stadtasg-places-19">Bischoffzell</placeName> ir enntroupt hab unnd gut oder
+<lb n="68"/>sovil wärdt darfür widerumb zugstellt unnd überanntwurt
+<lb n="69"/>werde, dannach inn iren lannden unnd oberkheytten
+<lb n="70"/>unnd sonnderlich inn irer fürstlich gnaden gleyt ernnstlichs
+<lb n="71"/>innsächen thüge, damit söllicher hochmut, fräven, gwalt
+<lb n="72"/>unnd strassroub den unnseren nit wyter begegne, besonnder
+<lb n="73"/>ouch das beschechen tröuwen gewerrt und unnderstanden
+<lb n="74"/>werde. Dann so das wyter sölte geschechen, worden
+<lb n="75"/>gemelt unnser herren unnd obrenn alley nachgedennckhens
+<lb n="76"/>müssen haben, wie sy unnd die iren solliche unnbillig
+<lb break="no" n="77"/>keyten unnd hochmuts vertragen belyben, deshalb welle
+<lb n="78"/>sich üwer fürstlich gnaden harinn der blligkheyt unnd unnser herren
+<lb n="79"/>wol vertruwen nach bewysenn, damit der unnsern
+<lb n="80"/>nit wyter clagens von nödten syge. Das werden vyl
+<lb break="no" n="81"/>gemelt unnser herren unnd obrenn zu guter fründtlichkheyt
+<lb n="82"/>uffnemmen, unnd das umb ir fürstlich gnaden unnd die iren ieder zyt
+<lb n="83"/>inn allem guten zuerwideren unnd früntlich zuverdienen
+<lb n="84"/>haben. Und wiewol wir uns harinnen der billig
+<lb break="no" n="85"/>kheyt nach keins abschlags versächen, begären wir nüt
+<lb break="no" n="86"/>dester minder ir gnedig verschriben anntwort unns verner
+<lb n="87"/>darnach zehalten habenn. Datum unnd mit des
+<pb facs="StadtASG_Missive_764_2002.JPG" n="4"/>
+<lb n="88"/>frommen eerenvesten unnsers gethrüwen lieben lanndtsvogts
+<lb n="89"/>zu <placeName ref="stadtasg-places-53">Baden</placeName> inn <placeName ref="stadtasg-places-266">Ergöw</placeName> <persName ref="stadtasg-actors-1352" role="testis">Jacoben Aa Pro</persName> des raths zu <placeName ref="stadtasg-places-70">Uri</placeName> insigel
+<lb n="90"/>in nammen unnser aller verschlossen uff den <origDate when="1557-07-27">27ten iulii
+<lb n="91"/>anno etc. LVII</origDate>.
+<lb n="92"/>Von stett und lannden der <orgName ref="stadtasg-actors-1255" role="issuer">drytzechen
+<lb n="93"/>ordten gmeiner unnser Eidtgnoschafft
+<lb n="94"/>räth unnd sanndtbotten</orgName>, namlich <placeName ref="stadtasg-places-32">Zürich</placeName>,
+<lb n="95"/><placeName ref="stadtasg-places-13">Bernn</placeName>, <placeName ref="stadtasg-places-69">Lucernn</placeName>, <placeName ref="stadtasg-places-70">Uri</placeName>, <placeName ref="stadtasg-places-71">Schwyz</placeName>, <placeName ref="stadtasg-places-72">Underwalden</placeName>,
+<lb n="96"/><placeName ref="stadtasg-places-10">Zug</placeName>, <placeName ref="stadtasg-places-73">Glarus</placeName>, <placeName ref="stadtasg-places-133">Basel</placeName>, <placeName ref="stadtasg-places-197">Fryburg</placeName>, <placeName ref="stadtasg-places-49">Solothurn</placeName>, <placeName ref="stadtasg-places-185">Schaff
+<lb break="no" n="97"/>husen</placeName>, <placeName ref="stadtasg-places-8">Appennzell</placeName>, diser zyt zu <origPlace ref="stadtasg-places-53">Baden inn Er
+<lb break="no" n="98"/>gow</origPlace> versampt.
+<lb n="99"/>Dem durchlüchtigen hochgebornnen fürsten unnd herren herrn
+<lb n="100"/><persName ref="stadtasg-actors-630" role="recipient">Georg Friderich marggraffen zu Branndenburg</persName> inn Prüssen
+<lb n="101"/>zu Settin Pomern der Cassuben unnd Wenden ouch inn
+<lb n="102"/>Schlessien zu Opeln unnd Rattibarn herrtzogen unnd
+<lb n="103"/>fürsten zu Rügen etc. unnserem gnedigen herrenn<note>Vollständige Fürstentitulatur. Nur Markgraf zu Brandenburg (Ansbach) entspricht 1557 dem tatsächlich ausgeübten Herrschaftsbereich; die übrigen Titel (Preussen, Pommern-Stettin, Kaschuben und Wenden, Oppeln-Ratibor, Rügen) sind dynastische Anwartschafts- bzw. Traditionstitel ohne aktuellen Besitzbezug.</note>.
+</p>
+        </body>
+    </text>
+</TEI>

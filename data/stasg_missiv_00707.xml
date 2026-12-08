@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00707">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 707</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+                <date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Die Transkription des französischen Briefs wurde zurückgestellt. Die beigelegte deutsche <ref target="stasg_missiv_00707-suppl-01">Übersetzung</ref> ist vorhanden. Kontext: Bereits 1549 erhob der französische König einen Zoll von 5% auf Safran aus Spanien, der über den Markt von Toulouse vertrieben wurde. Im Folgejahr wurde auch der Markt von Lyon mit einem Safranzoll von 4% belegt, was für die Schweizer Kaufleute einen Ausfuhrzoll (Foraine) von 9% bedeutete, da Safran über Toulouse nach Lyon und danach in die Eidgenossenschaft ausgeführt wurde. Dagegen wehrten sie sich bei der Tagsatzung und auch direkt beim französischen König. Siehe hierzu: Amtliche Sammlung der ältern eidgenössischen Abschiede aus dem Zeitraum von 1549 bis 1555, Bd. 4.1. bearbeitet von Anton Philipp von Segesser, Luzern 1886, S. 718f. und 746.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_707_1733/1740</idno>
+                        <!--<idno type="archival">StadtASG/1/6/707</idno>-->
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_707_1733/1740</idno><altIdentifier type="filename"><idno>stasg_missiv_00707-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc> 
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Heinrich II., König von Frankreich, antwortet auf eine schriftliche Beschwerde der Eidgenossen. Sie beklagen, dass die Zölle auf Gewürze, speziell Safran, zu hoch seien. Dieser Brief ist als Kopie im Doppel vorhanden, einmal auf französisch und einmal in einer deutschsprachigen Übersetzung.</p>            </abstract>
+            <langUsage>
+                <language ident='fra'>Französisch</language>            </langUsage>
+            <textClass>
+                <keywords>
+     <term ref="stadtasg-keywords-454">Kopie</term>
+<term ref="stadtasg-keywords-129">Zoll</term>
+<term ref="stadtasg-keywords-180">Kaufmann</term>
+<term ref="stadtasg-keywords-91">Handel</term>
+<term ref="stadtasg-keywords-217">Antwort</term>
+<term ref="stadtasg-keywords-143">Markt</term>
+<term ref="stadtasg-keywords-183">König</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- Absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-752">Heinrich II.</persName><placeName ref="stadtasg-places-531">Paris</placeName>                    <date>1552-10-25</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-1255">13 Orte der Eidgenossenschaft</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="open">
+                <persName>Arman Weidenmann</persName>                 <date>2026-11-23</date>
+            </change>
+           <change type="tagging" status="open">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-25</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_707_1733.JPG" n="1" />
+<p>
+<pb facs="StadtASG_Missive_707_1734.JPG" n="2" />
+<pb facs="StadtASG_Missive_707_1739.JPG" n="3" />
+<pb facs="StadtASG_Missive_707_1740.JPG" n="4" />
+<lb n="1" />Copy französisch des königs schryben an die
+<lb n="2" />eidtgnossen von der zöllen ouch des mar
+<lb break="no" n="3" />greffischen namms wegen anno 1553.
+</p>
+        </body>
+    </text>
+</TEI>

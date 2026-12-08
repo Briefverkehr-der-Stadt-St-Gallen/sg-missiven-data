@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00783">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 783</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_783_2083/2086</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Neuenburg am Rhein wenden sich an Bürgermeister und Rat zu St. Gallen in der Sache der Magdalena Gmeinder, die ihr krankes Bein beim Wundarzt Meister Georg behandeln lassen will. Um die Unkosten für die Behandlung sowie Speis und Trank abzusichern, verlangt die Neuenburger Obrigkeit eine schriftliche Bürgschaft von Angehörigen von Magdalena Gmeinder. Sie bitten die St. Galler, dafür zu sorgen, wofür sie speziell einen Boten senden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-53">Krankheit</term>
+<term ref="stadtasg-keywords-32">Arzt</term>
+<term ref="stadtasg-keywords-172">Wundarzt</term>
+<term ref="stadtasg-keywords-20">Bürgschaft</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+<term ref="stadtasg-keywords-359">Meister</term>
+<term ref="stadtasg-keywords-127">Geld</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-911">Bürgermeister und Rat zu Neuenburg am Rhein</orgName>                    <date>1558-07-29</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-10-05</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_783_2083.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freuntlich willig dienst seyend euch zuvor ersamen
+<lb n="2"/>weisen lieben und guten freundt. Kurtzverruckhter
+<lb n="3"/>tagen ist eins weibsperson, so sich <persName ref="stadtasg-actors-1516">Magdalena Gmeinde
+<lb break="no" n="4"/>rin</persName> von <placeName ref="stadtasg-places-38">sant Gallen</placeName> nempt, uff dem <placeName ref="stadtasg-places-92">Rein</placeName> herab in unser
+<lb n="5"/>stat komen unnd sich alda zuo meister <persName ref="stadtasg-actors-1515">Georgen</persName> dem scherer
+<lb n="6"/>gethon, in willen und meinung, sich an irem grossen ge
+<lb break="no" n="7"/>brechen und schaden, so sy an ainem schenckhel hat, heylen
+<lb n="8"/>unnd arzneien zulassen, unnd daruff auch mit dem
+<lb break="no" n="9"/>selben meister <persName ref="stadtasg-actors-1515">Georgen</persName> dem scherer sovil geredt
+<lb n="10"/>und gehandlet, das er sy zuoheylen unnd iren mit der
+<lb n="11"/>hilff gottes zuohelffen zugesagt, doch mit disem geding,
+<lb n="12"/>das sy ime umb azung und arzetlon, das er deselben
+<lb n="13"/>entrichtett und bezalt werden möge, bürgschafft geben
+<lb n="14"/>welte. Als aber sy <persName ref="stadtasg-actors-1516">Magdalena</persName> gar dhein gelt
+<lb n="15"/>darzu, alhie unerkant und frömbd unnd solche bürg
+<lb break="no" n="16"/>schafft zuerlangen nit gewisst, ist sy auff heut
+<lb n="17"/>dato vor uns erschinen, unns dasselbig und all ir anligen,
+<lb n="18"/>dessgleichen das sy bey euch noch uff zweyhundert guldin
+<lb n="19"/>wert gutz uff einer matten und sunst vallen hette, für
+<lb break="no" n="20"/>bringen unnd dabey uns demütig bitten und anrüeffen
+<lb n="21"/>lassen, iren in solchen iren nöten umb gottes willen
+<lb n="22"/>behilfflich und beraten zu sein und durch unser schreiben
+<lb n="23"/>irs habenden guoz bey euch zuerkhundigen unnd bey
+<lb n="24"/>iren freunden unnd verwanten daruff bürgschafft
+<lb n="25"/>zuerfordern. Dieweil dan wir iren unnd
+<lb n="26"/>allen bresthafftigen leuten wo mügklichen gerne beholffen
+<lb n="27"/>und fürdersam zu sein wol gneigt sy <persName ref="stadtasg-actors-1516">Magdalena</persName> irs
+<lb n="28"/>gebrestens (als uns nit zweifelt) durch genanten
+<lb n="29"/>meister <persName ref="stadtasg-actors-1515">Georgen</persName> als einen fürnemen, geschickhten meister
+<lb n="30"/>wol geheilet und iren geholffen werden mag, so ist an
+<pb facs="StadtASG_Missive_783_2084.JPG" n="2"/>
+<lb n="31"/>euch unnser gantz freuntlichs bitten unnd ansinnen,
+<lb n="32"/>ir wellend von oberkeit wegen solch der <persName ref="stadtasg-actors-1516">Magdalena</persName>
+<lb n="33"/>anligen unnd unser schriben iren freunden und ver
+<lb break="no" n="34"/>wanten fürbringen und anzeigen, volgends von inen gegen
+<lb n="35"/>genantem meister <persName ref="stadtasg-actors-1515">Georgen</persName> von irentwegen umb bürg
+<lb break="no" n="36"/>schafft werben unnd dieselbig bürgschafft verschrib
+<lb break="no" n="37"/>ung unnd in was vermögen sy <persName ref="stadtasg-actors-1516">Magdalena</persName> noch
+<lb n="38"/>bey euch seige unns in schrifften bey disem unserm
+<lb n="39"/>allain darumben gesanten botten zukomen lassen,
+<lb n="40"/>damit wir meister <persName ref="stadtasg-actors-1515">Georgen</persName> seins artzet lons und
+<lb n="41"/>irs bey ime essens und trinckhens vergwissen und
+<lb n="42"/>vertrösten unnd daruff der guten armen brest
+<lb break="no" n="43"/>hafftigen frowen auffs fürderlichest geholffen
+<lb n="44"/>werden mögen. Das wellen wir umb
+<lb n="45"/>euch in glichem erwiden und verdienen. Datum
+<lb n="46"/>den <origDate when="1558-07-29">XXIXten tag iulii anno etc. LVIII</origDate>.
+<lb n="47"/><orgName ref="stadtasg-actors-911" role="issuer">Burgermeister und rath der
+<lb n="48"/>stat Newenburg im Breisgaw</orgName>.
+<pb facs="StadtASG_Missive_783_2085.jpg" n="3"/>
+<pb facs="StadtASG_Missive_783_2086.jpg" n="4"/>
+<lb n="49"/>Den fürsichtigen ersamen und weysen
+<lb n="50"/><orgName ref="stadtasg-actors-148" role="recipient">burgermeister und rath der statt sanct
+<lb n="51"/>Gallen</orgName> unsern lieben und gutten freundn.
+</p>
+        </body>
+    </text>
+</TEI>

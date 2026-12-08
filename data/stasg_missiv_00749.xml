@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00749">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 749</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+                <date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Die erwähnte <ref target="stasg_missiv_00749-suppl-01">Beilage</ref> ist vorhanden.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_749_1931/1932</idno>
+                        <!--<idno type="archival">StadtASG/1/6/749</idno>-->
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_749_1931/1932</idno><altIdentifier type="filename"><idno>stasg_missiv_00749-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Ulm senden Bürgermeister und Rat zu St. Gallen einen Bericht der Gebrüder Josef und Georg Weickmann über die ungetreue Geschäftsführung ihres Angestellten Martin Hochrütiner, von zu St. Galler. Der Bericht ist als Beilage vorhanden.</p>            </abstract>
+            <langUsage>
+                <language ident='deu'>Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-454">Kopie</term>
+<term ref="stadtasg-keywords-487">Bericht</term>
+<term ref="stadtasg-keywords-103">Urteil</term>
+<term ref="stadtasg-keywords-496">Betrug</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-630">Bruder</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- Absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-510">Bürgermeister und Rat zu Ulm</orgName>                    <date>1556-02-26</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName> <persName>Stefan Sonderegger</persName>                 <date>2026-11-23</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-25</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_749_1931.JPG" n="1" />
+<p>
+<lb n="1" />Unnser freundtlich willig dienst zuvor ersammen und weysen lieben
+<lb n="2" />freund. Wir haben euer weyshait schreiben, so sie unns bey zaigern diz irem
+<lb n="3" />aigen botten von wegen unnserer lieben mitburger <persName ref="stadtasg-actors-1551">Josen</persName> (unnsers raths
+<lb break="no" n="4" />freunds) und <persName ref="stadtasg-actors-1550">Jörgen</persName>, der Weyckhman gebrueder gethon alles innhalts sampt
+<lb n="5" />der eingegeschlossnen und überschickhten copi erganngner urthail nach lenngs
+<lb n="6" />vernommen unnd sollichs wie billich inen den Weickhmannen zu stöllen
+<lb n="7" />lassen, wölchermassen unns nun dieselben mit bericht und widerantwurt
+<lb n="8" />begegnet, haben euer weyshait auß innligennder copii zuvernemmen der freundlichen
+<lb n="9" />hoffnung und zuversicht, sie werden der unnsern gegebnen berichts wol er
+<lb break="no" n="10" />settigt und zufriden sein unnd irn burger dahin weysen, das er denn so
+<lb n="11" />er verschriben gethrewlich gelebe und nachseze. Das haben wir euer weyshait unnsern
+<lb n="12" />besonndern guten freunden, denen wir angenemme und freundtliche dienst
+<lb n="13" />zuerzeigen wol genaigt, hiemit für widerantwort nit pergen söllen. Datum
+<lb n="14" /><origDate when="1556-02-26">mittwochs den 26sten februaris 56</origDate>.
+<lb n="15" /><orgName ref="stadtasg-actors-510" role="issuer">Burgermaister und rath
+<lb n="16" />zu Ulm</orgName>.
+<pb facs="StadtASG_Missive_749_1932.JPG" n="2" />
+<lb n="17" />Den ersammen und weysen
+<lb n="18" /><orgName ref="stadtasg-actors-148" role="recipient">burgermaister und rathe
+<lb n="19" />der statt sant Gallen</orgName> unsern
+<lb n="20" />bsonndern guten freunden.
+</p>
+        </body>
+    </text>
+</TEI>

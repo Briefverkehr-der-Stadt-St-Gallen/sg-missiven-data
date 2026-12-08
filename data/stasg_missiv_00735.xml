@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00735">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 735</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                      <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_735_1861/1864</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Schultheiss und Rat zu Bern informieren Bürgermeister und Rat zu St. Gallen über einen versuchten Zollbetrug von Jakob und Niklaus Kunz. Diese wurden erwischt, als sie heimlich Safran nach Bern bringen wollten. Die Ware wurde konfisziert und ihnen eine Busse von 100 Kronen auferlegt. Dagegen wehren sich nun Jakob und Niklaus Kunz, woraufhin die Berner den Vorschlag machen, die Busse um die Hälfte zu reduzieren.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                
+<term ref="stadtasg-keywords-100">Busse</term>
+<term ref="stadtasg-keywords-129">Zoll</term>
+<term ref="stadtasg-keywords-2">Geleit</term>
+<term ref="stadtasg-keywords-496">Betrug</term>
+<term ref="stadtasg-keywords-389">Fuhrmann</term>
+<term ref="stadtasg-keywords-390">Faktor</term>
+<term ref="stadtasg-keywords-353">Kaufhaus</term>
+<term ref="stadtasg-keywords-164">Tuch</term> 
+<term ref="stadtasg-keywords-368">Schultheiss</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-321">Schriftlich</term>
+<term ref="stadtasg-keywords-365">Transport</term>
+<term ref="stadtasg-keywords-333">Wirtshaus</term>
+<term ref="stadtasg-keywords-623">Dorf</term>
+               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-514">Schultheiss und Rat zu Bern</orgName>                    <date>1554-06-28</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-05</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_735_1861.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser fründlich willig diennst sampt was wir
+<lb n="2"/>eeren liebs unnd gutts vermogend zuvor from für
+<lb break="no" n="3"/>sichtig ersam wyß insonnders gutt fründ unnd
+<lb n="4"/>getrüw lieb eydgnossen. Unns hatt <persName ref="stadtasg-actors-1439">Jacob Cuntz</persName>
+<lb n="5"/>der iünger ein fürschrifft, die <persName ref="stadtasg-actors-1239">Jacob</persName> unnd <persName ref="stadtasg-actors-1440">Niclaus
+<lb n="6"/>Cuntzen</persName> von üch ußbracht, darby ouch obgemellts
+<lb n="7"/><persName ref="stadtasg-actors-1239">Jacoben</persName> schrifftliche pitt überanntwurtt, welliche
+<lb n="8"/>wir sampt sinem des <persName ref="stadtasg-actors-1439">iungen Jacoben</persName> fürtrag ver
+<lb break="no" n="9"/>stannden unnd uff söllichs hin, damit ir alles das,
+<lb n="10"/>so der sach halb sich verlüffen hatt, im grund,
+<lb n="11"/>doch summarie bericht für gutt angesächen, voll
+<lb break="no" n="12"/>gennde meynung zuzeschryben. Unnd namlich
+<lb n="13"/>hatt es die gstallt, alls dem wirtt zu <placeName ref="stadtasg-places-502">Thörin
+<lb break="no" n="14"/>gen</placeName> ettlich waren zu <placeName ref="stadtasg-places-169">Jennff</placeName> harus ze füren
+<lb n="15"/>uffgeben worden, habe gedachter <persName ref="stadtasg-actors-1239">Cuntzen</persName> factor
+<lb n="16"/>oder schaffner demselbigen furman keinen
+<lb n="17"/>zedell zolls unnd gleitts halb geben, unnd allein
+<lb n="18"/>ime gsagt worden, er sölly die war unnd in
+<lb break="no" n="19"/>sonnders ein korb woll bewaren, das der nitt naß
+<lb n="20"/>werde, aber dheins wegs anzougt, das darinne
+<lb n="21"/>saffrat ligge. Alls nun gmellter furman alhar
+<lb n="22"/>kommen unnd sin wagen in unnser kouffhuß
+<lb n="23"/>gefürtt unnd wie das der bruch ist, wägen lassen,
+<lb n="24"/>habennd unnser gleittsherrn<note>Geleitsherr = obrigkeitlich bestellter Beamter, dem die Oberaufsicht über das Geleit der Waren zukommt, so auch über Zölle und den Gleitabzug.</note> ouch kouffhus
+<lb n="25"/>knecht den saffrat geschmeckt unnd den
+<lb n="26"/>furmann gfragt, ob er ein zedell darumb habe. Er
+<lb n="27"/>gesprochen neyn unnd das ime sunst nützitt
+<lb n="28"/>annders von obgedachtem factor noch <persName ref="stadtasg-actors-1440">Niclauß
+<pb facs="StadtASG_Missive_735_1862.JPG" n="2"/>
+<lb n="29"/>Cuntzen</persName> bevolchen dann wie obstat. Uff söllichs
+<lb n="30"/>vorgenempt unnser gleittsherrn über den korb
+<lb n="31"/>ganngen zwey seckli saffrat darinne funden.
+<lb n="32"/>Die war in ansächen, das der saffrat nitt
+<lb n="33"/>vergleittin unnd dadurch unnser herligkeit unnd
+<lb n="34"/>gerechtigkeit unndertruckt worden unnd das
+<lb n="35"/>gleitt gebrochen, billicher ursach den saffrat
+<lb n="36"/>behallten unnd arrestiert. Demnach aber ob
+<lb break="no" n="37"/>gsagter <persName ref="stadtasg-actors-1440">Niclaus Cuntz</persName> für unns kommen unnd
+<lb n="38"/>begärtt, ime vilberürt seckli gevollgen ze lassen
+<lb n="39"/>mit erzellung, wie sölliches nitt mit gevärden zu
+<lb break="no" n="40"/>ganngen, habenn wir (wiewoll unns die waar
+<lb n="41"/>ganntz unnd gar, ia ouch sin lyb nach gemeinem
+<lb n="42"/>bruch vervallen), doch ime gnädigklich gehallten
+<lb n="43"/>unnd ime ein hundert kronnen darfür uffgeleget
+<lb n="44"/>unnd ime das, das er ettliche tratzliche<note>trutzig, tratziglich = feindselig, boshaft, aggressiv; auch: dreist, unverschämt.</note> wortt uß
+<lb break="no" n="45"/>gossen, dadurch er unns umb unnsere herligkeit
+<lb n="46"/>ze bringen unnderstannden hatt, nitt entgelltenn
+<lb n="47"/>lassen. Hienäben habenn wir ime ouch fürge
+<lb break="no" n="48"/>hallten, wie er verruckten iaren, alls er ettlich
+<lb n="49"/>ballen thuch durch unnser lannd verttigen lassen
+<lb n="50"/>unnd die furlüt zu <placeName ref="stadtasg-places-504" cert="medium">Mur</placeName> ußgesetzt, doch nitt
+<lb n="51"/>vor dem wirtzhuß, sonnders uff dem väld, unnd
+<lb n="52"/>ein ballen thuch nachts uffghouwen unnd ettliche
+<lb n="53"/>stuck tücher daruß genommen unnd entragen, er
+<lb n="54"/>unns deßhalb umb ersatzung angelanngt, wir
+<lb n="55"/>ime darumb gnug gethan habennd, das wir woll
+<lb n="56"/>nitt schuldig gsin wären, uß ursachen, das sin
+<pb facs="StadtASG_Missive_735_1863.JPG" n="3"/>
+<lb n="57"/>furman den wagen nitt lassen im dorff stan,
+<lb n="58"/>ouch das der schaden ime nitt der wägsame
+<lb n="59"/>halb begegnet, zu dem das er oder die sinen
+<lb n="60"/>meer dann aber verloren gehöuschen ia ouch
+<lb n="61"/>thürer dann die verloren stück wärt gerechnet.
+<lb n="62"/>Wytter so ist ime verschiner zyt in unnser
+<lb n="63"/>statt <placeName ref="stadtasg-places-505">Milden</placeName> ein sum kronen dieblich ge
+<lb break="no" n="64"/>nommen unnd demnach dem, so die gestolen, zu
+<lb n="65"/><placeName ref="stadtasg-places-503">Pätterlingen</placeName> abgelüffen, welliche sum die noch
+<lb n="66"/>vorstande was, zu unnsern hannden kommen
+<lb n="67"/>unnd unns ouch unnserm schultheisen zum teyll
+<lb n="68"/>vervallen gsin, die aber ime uß gnaden wider
+<lb n="69"/>zugestellt worden, deß er aber unns unnd unn
+<lb break="no" n="70"/>serm schultheisen wenig gedanncket. Doch
+<lb n="71"/>wie dem allem, so wellenn wir von üwer pitt
+<lb n="72"/>wegen unnd üch zugevallen ime den halbenn
+<lb n="73"/>teyll der uffgelegten buoß der hundert kronen
+<lb n="74"/>schenncken unnd nachlassen mit gedingen,
+<lb n="75"/>das er die übrigen fünfftzigk kronnen, so er
+<lb n="76"/>ächter den saffratt habenn will, ussrichte, ouch
+<lb n="77"/>mit unnsern gleitzherrn unnd zollnern umb
+<lb n="78"/>das, so er in unnserm kouffhuß von sechs
+<lb n="79"/>iaren har ungevarlich schuldig bliben, rechne unnd
+<lb n="80"/>bare bezalung thüe. Datum <origDate when="1554-06-28">XXVIII iunii
+<lb n="81"/>1554</origDate>.
+<lb n="82"/><orgName ref="stadtasg-actors-514" role="issuer">Schulthais unnd rhat
+<lb n="83"/>zuo Bernn</orgName>.
+<pb facs="StadtASG_Missive_735_1864.JPG" n="4"/>
+<lb n="84"/>Den fromen fürsichtigen ersamen wysenn
+<lb n="85"/><orgName ref="stadtasg-actors-148" role="recipient">statthalltern unnd rhat der statt
+<lb n="86"/>sannt Gallen</orgName> unnsern insonnders
+<lb n="87"/>gutten fründen unnd getrüwen lieben
+<lb n="88"/>eydgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

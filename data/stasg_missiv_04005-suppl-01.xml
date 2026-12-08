@@ -72,7 +72,7 @@
         <body>
             <pb facs="StadtASG_Missive_3995_16141.jpg" n="1"/>
 <p>
-<lb n="1"/><persName ref="stadtasg-actors-788">Carl Ludwig</persName> von gottes gnaden pfaltz
+<lb n="1"/><persName ref="stadtasg-actors-788" role="issuer">Carl Ludwig</persName> von gottes gnaden pfaltz
 <lb break="no" n="2"/>graff by <placeName ref="stadtasg-places-143">Rhyn</placeName> deß heyligen <orgName ref="stadtasg-actors-559">Römischen Rychs</orgName> ertztruchsäß
 <lb n="3"/>und churfürst hertzog in <placeName ref="stadtasg-places-132">Bayern</placeName> etc.
 <lb n="4"/>Unsern fründtlichen gruß zuvor woledle gestrenge fürsichtige

@@ -44,7 +44,7 @@
             <correspDesc>
                 <correspAction type="sent">
                     <!-- absender kann natuerlich auch mit orgName getaggt sein -->
-                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                    <date>1472-12-07</date>
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38" evidence="external">St. Gallen</placeName>                    <date>1472-12-07</date>
                 </correspAction>
                 <correspAction type="received">
                     <persName ref="stadtasg-actors-759">Johann II. von Werdenberg</persName>              </correspAction>
@@ -79,7 +79,7 @@
 <lb n="10"/>und ledig zelassen, das allez bißher nit hat moegen dem unsern
 <lb n="11"/>vollangen. Nun vernemen wir, das ain guetlicher tag zwüschend
 <lb n="12"/>inen gehalten sye vor dem hochwirdigen in got, vatter und heren
-<lb n="13"/>hern <persName ref="stadtasg-actors-759">Johansen</persName>, abbt des gotzhuß zuo <placeName ref="stadtasg-places-40">Kempten</placeName>, daby und mit
+<lb n="13"/>hern <persName ref="stadtasg-actors-1421">Johansen</persName>, abbt des <placeName ref="stadtasg-places-324">gotzhuß</placeName> zuo <placeName ref="stadtasg-places-40">Kempten</placeName>, daby und mit
 <lb n="14"/>üwer gnaden anvalden gewesen syen und sovil zwüschend inen
 <lb n="15"/>geredt, das sy soelicher stoesß und spenn zuo recht verainbert syen uff
 <lb n="16"/>die fürsichtigen und wysen <orgName ref="stadtasg-actors-56">burgermaister und clainen rat zuo Costentz</orgName>

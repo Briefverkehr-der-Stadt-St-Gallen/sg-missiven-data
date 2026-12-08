@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00795">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 795</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_795_2129/2130</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Johann Gisler von Uri, Vogt zu Rheineck, bittet Bürgermeister und Rat zu St. Gallen, ihm den Scharfrichter Meister Hans, der eine Frau aus Diepoldsau, welche Gislers Verwaltung verleumdet hat, für ein Verhör zur Verfügung zu stellen. Die Diepoldsauerin wurde vorsorglich bereits verhaftet und befindet sich auf der Burg Blatten bei Oberriet in Gefangenschaft.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+   <term ref="stadtasg-keywords-432">Verwaltung</term>
+<term ref="stadtasg-keywords-44">Verleumdung</term>
+<term ref="stadtasg-keywords-204">Richter</term>
+<term ref="stadtasg-keywords-210">Gefangenschaft</term>
+<term ref="stadtasg-keywords-141">Befragung</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1457">Johann Gisler</persName><placeName ref="stadtasg-places-88">Rheineck</placeName>                    <date>1559-04-15</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-09</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_795_2129.JPG" n="1"/>
+<p>
+<lb n="1"/>Min fründtlich nachpürlich unnd gutt willig dienst
+<lb n="2"/>sye üch zuvor fromm erenvest fürsichtig unnd
+<lb n="3"/>wis sonders günstig lieb herren. Ich thun
+<lb n="4"/>üch fründtlicher meynug zu vernemen, das nüer
+<lb n="5"/>ein wibsperson zu <placeName ref="stadtasg-places-527">Diepoltzow</placeName> miner verwaltung
+<lb n="6"/>dermaussen verlümbdet, das ich nebett für
+<lb n="7"/>nitt khomen khönnen, sonnders sy gefengcklich uff
+<lb n="8"/><placeName ref="stadtasg-places-528">Blatten</placeName> an das <placeName ref="stadtasg-places-529">Oberrieth</placeName> fürenn laussen. Unnd
+<lb n="9"/>darmitt die warhaytt an tag khome unnd das
+<lb n="10"/>böse unndertruckt unnd gestraufft werd, bin ich
+<lb n="11"/>meyster Hannsen, dess nachrichters, die warheytt von ier zu erfaren, nottürfftig.
+<lb n="12"/>Ist derhalb min gantz fründtlich bytt, ir wellend
+<lb n="13"/>im vermögen, das er an gends uff die straus
+<lb n="14"/>an das <placeName ref="stadtasg-places-529">Oberrieth</placeName> gannge, sol ime sin gebürender
+<lb n="15"/>lon ouch vollgenn und geben werden. Wo ich dann
+<lb n="16"/>üch meinen günstigen lieben herren ander weg inn
+<lb n="17"/>allem guttenn kan willens und dienst bewisen,
+<lb n="18"/>sonnd ir mich allzitt gutt willig finden, uch
+<lb n="19"/>hie by in den schirm gottes trülich bevolchen.
+<lb n="20"/>Dattum <origPlace ref="stadtasg-places-88">Rinegck</origPlace> <origDate when="1559-04-15">sampstags den 15 tag
+<lb n="21"/>apprillis anno etc. 1559sten</origDate>.
+<lb n="22"/><persName ref="stadtasg-actors-1457" role="issuer">Johann Gißler</persName> des rats zu <placeName ref="stadtasg-places-70">Ury</placeName>
+<lb n="23"/>landvogt zu <placeName ref="stadtasg-places-88">Rinegk</placeName> im <placeName ref="stadtasg-places-64">Rinthall</placeName>.
+<pb facs="StadtASG_Missive_795_2130.JPG" n="2"/>
+<lb n="24"/>Dem fromenn erenvesten fürsichtigen
+<lb n="25"/>unnd wisenn <orgName ref="stadtasg-actors-148" role="recipient">burgermeysterr
+<lb n="26"/>unnd rath der statt zu sanndt
+<lb n="27"/>Gallenn</orgName> minenn günstigenn lieben
+<lb n="28"/>herenn.
+</p>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00758">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 758</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Pergament.</p></note></notesStmt>
+                      <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_758_1977/1978</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Pergament</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Nürnberg bitten Bürgermeister und Rat zu St. Gallen dafür zu sorgen, dass die St. Galler Bürger und Gebrüder Otmar und Clemens Horn sowie ihr Diener Rudolf Senn die Schulden, die diese St. Galler gegenüber einem ihrer Ratsherren haben, bezahlt werden. Wilhelm Löffelholz, der Anwalt der Nürnberger, sei bei seinen Verhandlungen in St. Gallen behindert worden, was sie doch sehr befremde, zumal ihr Vertreter besiegelte Dokumente vorweisen könne und nicht nur Worte wie die St. Galler Partei. Im Falle von Ansprüchen der St. Galler gegenüber dem Nürnberger Ratsherr sei man bereit, Recht vor dem Reichsrichter zu suchen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+   <term ref="stadtasg-keywords-151">Schuldbrief</term>
+  <term ref="stadtasg-keywords-13">Schulden</term>
+<term ref="stadtasg-keywords-148">Schuldforderung</term>
+<term ref="kstadtasg-keywords-398">Diener</term>
+<term ref="stadtasg-keywords-314">Anwalt</term>
+<term ref="stadtasg-keywords-381">Weibel</term>                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-571">Bürgermeister und Rat zu Nürnberg</orgName>                    <date>1556-10-20</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_758_1977.JPG" n="1"/>
+<p>
+<lb n="1"/>Unser früntlich willig dinst bevor ersamen und weysen besunder lieben fründe. Wir haben nechstmals ewer lieb mit
+<lb n="2"/>unsern schriefften gutlich ersucht und gebetten, <persName ref="stadtasg-actors-1498">Wilhelm Loffelholtz</persName>, unsers ratsfründs anwalt, umb solche schulde, so im ewer
+<lb n="3"/>burger <persName ref="stadtasg-actors-1496">Otmar</persName> und <persName ref="stadtasg-actors-1495">Clement die Horn</persName>, gebrudere, und <persName ref="stadtasg-actors-1497">Rudolff Senn</persName> ir diener schuldig beleiben, umb unseren willen gen denselben
+<lb n="4"/>darob zusein, damit der genant unser ratsfründ sollicher seiner schulde nach seiner schuldbriefe innhalt on verrer verdagen außgericht
+<lb n="5"/>und betzalt würde oder im aber früntliches rechten zuverhelffen etc. Des hat uns nu derselb unser ratsfründe zuerkennen geben,
+<lb n="6"/>nachdem sich der gemelt sein anwalt verfangen habe, die gemelten sein schuldiger bey euch inkrafft seiner schuldbrief zurecht
+<lb break="no" n="7"/>vertigen, haben sie irselbs hab durch ewern weybel inselbs zugut und im zuschaden und geverden ettlicher scheden halben, so
+<lb n="8"/>er in gefugt haben süll, der er doch nit bekenntlich sey und erstlich nachdem er sie bey euch in recht getzogen habe, bey inselbs ver
+<lb break="no" n="9"/>potten, das in gar frembd und ungehort beduncken wil, angesehen das die ewern nit anders dann plösse wort und er doch redliche
+<lb n="10"/>gesigelte brieve furbringe. Dorumb wir ewer ersamkait mit früntlichem fleiß pitten, ir wollet nochmals die genanten die ewern uns
+<lb n="11"/>zulieb daran weysen und vermugen, dem unsern on lenger vertzihen umb sein schuld gütlich betzalung zutun und unclaghafft zu
+<lb n="12"/>machen ir aigen verschreibung brief und insigel dorinn für augen genommen. Bedunckt dann die ewern, das sie scheden oder andere
+<lb n="13"/>sachenhalben eincherley spruch oder vordrung zu dem genanten unserm ratsfründe haben, so wollen wir in oder irem volmechtigen
+<lb n="14"/>anwalt, so des ungeverlich begert wirdet, früntlichs rechten vor des reichsrichter und gericht bey uns fürderlich und gerne
+<lb n="15"/>von im helffen und gestatten. Und wollet euch hirinn solchermaß beweysen, domit der unser nit lenger auftzogen werde, zuver
+<lb break="no" n="16"/>meyden, das er deßhalben sein notturft andern endenn mit recht furnemen und suchen nit bedurff. Das stett uns mit willen umb ewer
+<lb n="17"/>lieb früntlich zuverdienen. Geben am <origDate when="1556-20-10">eritag nach Luce ewangeliste anno domini etc. quinquagesimo sexto</origDate>.
+<lb n="18"/><orgName ref="stadtasg-actors-571" role="issuer">Bürgermeister und
+<lb n="19"/>rate zu Nuremberg</orgName>.
+<pb facs="StadtASG_Missive_758_1978.JPG" n="2"/>
+<lb n="20"/>Den ersamen und weisen <orgName ref="stadtasg-actors-148" role="recipient">burgermeistern
+<lb n="21"/>und rate der stat zu sandt Gallen</orgName> unsern
+<lb n="22"/>besunder guten fründen.
+</p>
+        </body>
+    </text>
+</TEI>

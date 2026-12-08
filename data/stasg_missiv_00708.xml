@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00708">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 708</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_708_1741/1742</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Christoph Schorno, Landvogt der Grafschaft Toggenburg, beklagt sich bei Bürgermeister und Rat zu St. Gallen über Prädikanten, die in seinem Amtsbereich Klagen und Unruhen verursachen. Er bittet die St. Galler dafür zu sorgen, dass ihre Prädikanten sich ruhig verhalten.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-263">Vogt</term>
+                    <term ref="stadtasg-keywords-319">Landvogt</term>
+<term ref="stadtasg-keywords-602">Prädikant</term>
+<term ref="stadtasg-keywords-244">Amt</term>
+<term ref="stadtasg-keywords-432">Verwaltung</term>
+<term ref="stadtasg-keywords-22">Konflikt</term>
+<term ref="stadtasg-keywords-384">Grafschaft</term>
+<term ref="stadtasg-keywords-24">Klage</term>
+<term ref="stadtasg-keywords-213">Unruhe</term>    
+<term ref="stadtasg-keywords-244">Amt</term>
+            </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1414">Christoph Schorno</persName>                    <date>1552-02-16</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-07-21</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_708_1741.JPG" n="1"/>
+<p>
+<lb n="1"/>Fürsychtigen ersamen und wysenn besonder liebenn
+<lb n="2"/>herren unnd gueten freund euch synnt min guotwillige
+<lb n="3"/>dienst allezyt bereit zuofor. Ich bin yetzunder ein guote zit
+<lb n="4"/>gar bericht worden, auch von etlichen fromen bider
+<lb break="no" n="5"/>ben lüten zuom theil clags wys fürkomen, wie das
+<lb n="6"/>sich ewer predicanten viler sachen inn der graffschaft
+<lb n="7"/><placeName ref="stadtasg-places-199">Thockennburg</placeName> als in myner ampts verwaltung annemen
+<lb n="8"/>etlichen hin unnd wider schrybent. Dardurch die wellt
+<lb n="9"/>etwas ergernus entpfachet, ouch mitler zyt widerwerti
+<lb break="no" n="10"/>ckeyt unnd grosser unwil under den lüten enston möcht.
+<lb n="11"/>Derhalben ich mines ampts halb nit underlassen können,
+<lb n="12"/>eich hiemit zuozeschryben mit früntlichem pitt, ir
+<lb n="13"/>wellent mit ewern predicanten verschaffen, das sy
+<lb n="14"/>fürohin rüwig syndt, sölchs hin und wider schryben
+<lb n="15"/>und entnieten underlassen, dan glich etwas unrats
+<lb n="16"/>darus erwachssenn möchte, welches mir in nüwen leid
+<lb n="17"/>were. Darumb ich warlich verursachet und bester
+<lb n="18"/>meynung euch unverhalten nit lassen wellen. Dann
+<lb n="19"/>euch lieb unnd dienst zuo erzeigen, wer ich willig.
+<lb n="20"/>Datum <origDate when="1552-02-16">zynstag den 16. februarii anno etc. LII</origDate>.
+<lb n="21"/>Euer williger
+<lb n="22"/><persName ref="stadtasg-actors-1414" role="issuer">Cristoff Schorno</persName>, landtvogt
+<lb n="23"/>inn der graffschaft
+<lb n="24"/><placeName ref="stadtasg-places-199">Thockenburg</placeName>.
+<pb facs="StadtASG_Missive_708_1742.JPG" n="2"/>
+<lb n="25"/>Denn fürsichtigen ersamen und wisen
+<lb n="26"/><orgName ref="stadtasg-actors-148" role="recipient">burgermeyster und rath der statt
+<lb n="27"/>sant Gallen</orgName> mynen lieben herren
+<lb n="28"/>und guoten fründen.
+</p>
+        </body>
+    </text>
+</TEI>

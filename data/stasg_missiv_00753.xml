@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00753">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 753</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Die erwähnten Beilagen <ref target="stasg_missiv_00753-suppl-01">1</ref>, <ref target="stasg_missiv_00753-suppl-02">2</ref> und <ref target="stasg_missiv_00753-suppl-03">3</ref> sind vorhanden.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_753_1943/1946</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+     <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_753_1943/1946</idno><altIdentifier type="filename"><idno>stasg_missiv_00753-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc>
+      <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_753_1943/1946</idno><altIdentifier type="filename"><idno>stasg_missiv_00753-suppl-02.xml</idno></altIdentifier></msIdentifier></msDesc>
+       <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_753_1943/1946</idno><altIdentifier type="filename"><idno>stasg_missiv_00753-suppl-03.xml</idno></altIdentifier></msIdentifier></msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Lindau senden an Bürgermeister und Rat zu St. Gallen zur Abklärung einer Erbteilung, in welche der St. Galler Bürger Veit Kessler involviert ist, Zeugenaussagen sowie die Kopie eines Kaufbriefes zu. Kesslers Witwe habe dreierlei Kinder hinter sich gelassen, wodurch abgeklärt werden müsse, was bei der Hinterlassenschaft vom jeweiligen Vater der Kinder stamme.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-3">Erbteilung</term>
+<term ref="stadtasg-keywords-187">Kundschaft</term>
+<term ref="stadtasg-keywords-177">Witwe</term>
+<term ref="stadtasg-keywords-269">Kind</term>
+<term ref="stadtasg-keywords-336">Zeuge</term>
+<term ref="stadtasg-keywords-450">Waise</term>
+<term ref="stadtasg-keywords-527">Vater</term>
+<term ref="stadtasg-keywords-604">Beilage</term> 
+<term ref="stadtasg-keywords-321">Schriftlich</term>
+<term ref="stadtasg-keywords-103">Urteil</term>
+<term ref="stadtasg-keywords-27">Eid</term>
+<term ref="stadtasg-keywords-168">Abschrift</term>               </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-511">Bürgermeister und Rat zu Lindau</orgName>                    <date>1556-07-17</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2028-08-18</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_753_1943.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser fründtlich willig diennst zuvor ersamen
+<lb n="2"/>unnd weisen lieben unnd gutten fründt. Am
+<lb n="3"/><date when="1556-07-17">heut</date> ist vor unns erschinen unnser burger
+<lb n="4"/><persName ref="stadtasg-actors-1478">Hanns Wilhalm</persName> unnd hat unns fürgepracht,
+<lb n="5"/>wie das kurtzverschiner zeit weilund euer ersam wyshait
+<lb n="6"/>burgers <persName ref="stadtasg-actors-1479">Veitten Keßlers</persName> seines vetters seligen
+<lb n="7"/>wittib auß disem der welt iamertal geschaiden
+<lb n="8"/>unnd dreyerlai kinder hinder ir verlassenn,
+<lb n="9"/>das auch iederlai kindern gepürn wölle kundt
+<lb break="no" n="10"/>schafft fürzupringen, was von seinem vatter
+<lb n="11"/>herkomm. Unnd darauf zu unsern burgern
+<lb n="12"/><persName ref="stadtasg-actors-1481">Ulrich Kücken</persName>, <persName ref="stadtasg-actors-1482">Hanns Spilman</persName>, genant Loyen,
+<lb n="13"/>unnd <persName ref="stadtasg-actors-1483">Adam Bundtlin</persName>, genant Haugen, denen
+<lb n="14"/>er zu disen sachen, wie sich gepürt, verkündt umb
+<lb n="15"/>ir kundtschafft, alls die guts wüssenns truegen,
+<lb n="16"/>was weilund <persName ref="stadtasg-actors-1479">Veitt Keßler</persName> von hie, in euer ersam
+<lb n="17"/>wyshait statt für hab unnd gütter gezogen, rechtlichen
+<lb n="18"/>clagt unnd sonnderlichen unsern burger
+<lb n="19"/><persName ref="stadtasg-actors-1481">Ulrich Kücken</persName> anzehalten begert ainen tail zettel,
+<lb n="20"/>darinnen verlaipt, was inn der erbtailung
+<lb n="21"/><persName ref="stadtasg-actors-1480">Connraten Kesßler</persName> säligen verlassenschafft
+<lb n="22"/>ainem ieden seinem kinde unnd erben worden
+<lb n="23"/>wäre, auffzulegen mit vleißigem pitt, wir
+<lb n="24"/>wölten ire sagen unnd was wir deßhalben
+<lb n="25"/>bei inen befunden, euer ersam wyshait schriftlich unnd
+<lb n="26"/>verschlossen zusennden. Darauf dieweil
+<pb facs="StadtASG_Missive_753_1944.JPG" n="2"/>
+<lb n="27"/>nun menigilich die warhait zufürdern schuldig
+<lb n="28"/>ist, unnd sich die obgenante unsere burger
+<lb n="29"/>inn sachen kundtschafft zugeben one vorgeende
+<lb n="30"/>rechtliche erkanntnus verwaigert, so
+<lb n="31"/>haben wir sie mit rechtlicher urtail darzu
+<lb n="32"/>gezwungen. Unnd darnach bei iren ge
+<lb break="no" n="33"/>schwornen aiden, darmit sie uns burger
+<lb break="no" n="34"/>licher verwanndtnus halben zugethon unnd ver
+<lb break="no" n="35"/>wanndt ordennlichen unnd mit allem vleiß
+<lb n="36"/>verhörn unnd ire sagen aigenntlich beschreiben
+<lb n="37"/>lassen, wie ir dann ab innligender irer
+<lb n="38"/>sag unnd darzu ainer abschrifft aines
+<lb n="39"/>besigelten unverserten kauffbriefs, den
+<lb n="40"/>unns bemelter <persName ref="stadtasg-actors-1478">Hanns Wilhalm</persName> zu weitterer
+<lb n="41"/>beweißung fürgelegt unnd wir ordenlich
+<lb n="42"/>colationiern<note>kollationieren = eine Abschrift mit dem Original vergleichen.</note> lassenn auch dem original
+<lb n="43"/>gleichlautend befunden zuvernemen. Das
+<lb n="44"/>haben wir euer ersame wyshait auf unßers burgers
+<lb n="45"/>beschehen anruffen zu fürderung der warhait
+<lb n="46"/>unnd darmit sie inn der erbtailung
+<lb n="47"/>weilund <persName ref="stadtasg-actors-1479">Veitten Kesslers</persName> und seiner wittib
+<lb n="48"/>säligen verlassenschafft dester stattlicher
+<lb n="49"/>zuverfaren wissenn, nit verhalten wöllen,
+<pb facs="StadtASG_Missive_753_1945.JPG" n="3"/>
+<lb n="50"/>unnd derselben fründtlich lieb unnd diennst
+<lb n="51"/>zuerzaigen sind wir willig. Datum den
+<lb n="52"/><origDate when="1556-07-17">17den iulii anno etc. 56</origDate>.
+<lb n="53"/><orgName ref="stadtasg-actors-511" role="issuer">Burgermaister und rath
+<lb n="54"/>der statt Lindaw</orgName>.
+<pb facs="StadtASG_Missive_753_1946.JPG" n="4"/>
+<lb n="55"/>Den ersamen unnd weisen
+<lb n="56"/><orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd rathe der
+<lb n="57"/>statt sannt Gallen</orgName> unnsern
+<lb n="58"/>lieben unnd gutten fründen.
+</p>
+        </body>
+    </text>
+</TEI>

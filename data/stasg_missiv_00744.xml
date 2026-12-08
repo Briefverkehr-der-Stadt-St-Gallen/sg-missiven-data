@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00744">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 744</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_744_1901/1904</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Lindau schreiben Bürgermeister und Rat zu St. Gallen im Namen ihrer Bürgerin Barbara Bruder. Diese will die Erbschaft ihres kürzlich im Spital als Pfründner verstorbenen Bruders Gallus aus Kobel in Berneck antreten. Die Lindauer bitten die St. Galler um Unterstützung, damit die rechtmässige Erbin mit möglichst wenig Aufwand an die Hinterlassenschaft gelange.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+  <term ref="stadtasg-keywords-5">Erbe</term>
+<term ref="stadtasg-keywords-354">Spital</term>
+<term ref="stadtasg-keywords-302">Pfründner</term>
+<term ref="stadtasg-keywords-495">Hab und Gut</term>
+<term ref="stadtasg-keywords-177">Witwe</term>
+<term ref="stadtasg-keywords-21">Rechtshilfe</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-630">Bruder</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-511">Bürgermeister und Rat zu Lindau</orgName>                    <date>1555-07-01</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-17</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_744_1901.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser fründtlich willig diennst zuvor er
+<lb break="no" n="2"/>samen unnd weisen lieben und guttenn
+<lb n="3"/>fründt. Unnser burgerin <persName ref="stadtasg-actors-1467">Barbara Bruderin</persName>,
+<lb n="4"/>weilund <persName ref="stadtasg-actors-1468">Hannsen Grünenburgs</persName> seligenn
+<lb n="5"/>wittib, bericht unns, wie das ir eeleiplicher
+<lb n="6"/>bruder, <persName ref="stadtasg-actors-1469">Gallus Bruder</persName> genannt, ab dem <placeName ref="stadtasg-places-509">Kobel</placeName>
+<lb n="7"/>bei <placeName ref="stadtasg-places-18">Bernanng</placeName>, euer fürsichtig weisheit pfründner im
+<lb n="8"/>spital kurtzverschiner zeit mit tod abganngen
+<lb n="9"/>unnd etliche hab unnd gütter im spital unnd
+<lb n="10"/>annderstwo hinder ime verlassen, deren sie
+<lb n="11"/>ainige unnd rechte erbin sey. Derhalben und
+<lb n="12"/>damit si dann dieselbig erbschafft zum fürder
+<lb break="no" n="13"/>lichisten unnd mit wenigistem costen zuhannden
+<lb n="14"/>pringen müge, hat sie unns umb fürschrifft
+<lb n="15"/>an euer fürsichtig weisheit angeruffen unnd gepettenn.
+<lb n="16"/>Darauff dieweil wir die unnsern zu aller
+<lb n="17"/>pillichait zufürdern schuldig, habenn wir ir
+<lb n="18"/>solliche nit waigern mögen. Unnd ist demnach
+<lb n="19"/>an euer fürsichtig weisheit unnser fründtlich unnd nachparlich
+<lb n="20"/>pitt, sie wölle verordnung thun, darmit bemelter
+<lb n="21"/>unnser burgerin <persName ref="stadtasg-actors-1467">Barbara Bruderin</persName>
+<lb n="22"/>ires bruders seligen verlassenschafft zum
+<lb n="23"/>fürderlichsten unnd mit wenigistem costenn
+<lb n="24"/>zuhannden gestöllt werde. Darumb euer fürsichtig weisheit
+<lb n="25"/>alls unnser lieb unnd gut fründt inn solchem
+<lb n="26"/>unnd mererm zuverdienen sind wir genaigt
+<lb n="27"/>unnd willig. Datum den <origDate when="1555-07-01">ersten iulii anno etc. 55</origDate>.
+<lb n="28"/><orgName ref="stadtasg-actors-511" role="issuer">Burgermaister und rath
+<lb n="29"/>der statt Lindaw</orgName>.
+<pb facs="StadtASG_Missive_744_1902.JPG" n="2"/>
+<pb facs="StadtASG_Missive_744_1903.JPG" n="3"/>
+<pb facs="StadtASG_Missive_744_1904.JPG" n="4"/>
+<lb n="30"/>Den ersamen unnd weisenn
+<lb n="31"/><orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd rath zu
+<lb n="32"/>sannt Gallen</orgName> unsern lieben
+<lb n="33"/>unnd gutten fründen.
+</p>
+        </body>
+    </text>
+</TEI>

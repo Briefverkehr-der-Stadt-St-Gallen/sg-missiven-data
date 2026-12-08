@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00780">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 780</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_780_2071/2074</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Buchorn bitten Ambrosius Eigen, Bürgermeister zu St. Gallen, die Leinwandfuhren trotz erfolgter Beschwerden, deren Ursachen sie behoben haben und wofür sie sich entschuldigen, wie bis anhin über das städtische Gredhaus in Buchhorn abzuwickeln und nicht auf Lindau auszuweichen. Gleichzeitig informieren sie darüber, dass die Stelle des Jacob Pfaffmair selig als städtischer Gredmeister durch einen tüchtigen Nachfolger besetzt worden sei.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+    <term ref="stadtasg-keywords-80">Gredhaus</term>
+<term ref="stadtasg-keywords-91">Handel</term>
+<term ref="stadtasg-keywords-258">Leinwand</term>
+<term ref="stadtasg-keywords-159">Stadtschreiber</term>
+<term ref="stadtasg-keywords-74">Beschwerde</term>
+<term ref="stadtasg-keywords-365">Transport</term>
+<term ref="stadtasg-keywords-180">Kaufmann</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-505">Bürgermeister und Rat zu Buchhorn</orgName>                    <date>1558-07-05</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="stadtasg-actors-1288">Ambrosius Eigen</persName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-04</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_780_2071.JPG" n="1"/>
+<p>
+<lb n="1"/>From ehernvöster fürsichter ersamer unnd weiser
+<lb n="2"/>innsonders günstiger lieber herr unnd freundt. Wir
+<lb n="3"/>haben unnserm iärlichen alten gebrauch nach unnseren
+<lb n="4"/>stattschreuber sampt dem gredmaister umb alte gewonliche
+<lb n="5"/>gebreuch der leiwat vass unnd annderer guetter halben
+<lb n="6"/>bei unns für annder mit der far alhie inn unnser
+<lb n="7"/>gred anzukeren unnd dieselbigen zugebrauchen kurtzver
+<lb break="no" n="8"/>schiner zeitt bei euch unnd andern kauffhern von unsert
+<lb break="no" n="9"/>wegen freundtlichen anzuhalten unnd zupitten abge
+<lb break="no" n="10"/>förttiget unnd gesanndt, seyen wir vonn inen bericht
+<lb n="11"/>worden, wie das ir euch neben anndern kauffhern
+<lb n="12"/>alles gunst unnd freundtlichen willens gegen unns
+<lb n="13"/>unnd das ir fürohin (wie dann bissher lannge
+<lb n="14"/>zeitt beschehen) unser gred mit sendung eweren guettern
+<lb n="15"/>suechen wöllen erpotten haben, gleichwoll ettlicher
+<lb n="16"/>beschwerden beclagt, die wir, dess wir verhoffen,
+<lb n="17"/>abgestölt haben. Kommpt unns aber iezo für, wie das
+<lb n="18"/>ettliche leiwatt vass kürzlich durch ettlich fuerleuth
+<lb n="19"/>ettliche tag underwegen verhindert worden, solche
+<lb n="20"/>fuerleuth wir, sobald sy unns widerumb hieher
+<lb n="21"/>werden, ungestrafft nit lassen wöllen, dann unser
+<lb n="22"/>gredmaister unns anzaigt, er habe inen den wagen
+<lb break="no" n="23"/>leuthen gemelte leiwatt vass, das sy solche unver
+<lb break="no" n="24"/>zogenlich anttwurtten unnd ferttigen sollen (dess
+<lb n="25"/>sy ime auch verhaissen unnd zugesagt) uffgeben,
+<lb n="26"/>umb diser verhinderung willen ir und andere verursachet,
+<lb n="27"/>das ir ietzo eure leiwatt vass uff <placeName ref="stadtasg-places-24">Lindaw</placeName> zue schicken.
+<pb facs="StadtASG_Missive_780_2072.JPG" n="2"/>
+<lb n="28"/>Gelanngt ann euer ehernvöst fürsichtig ersam wyshait unnser gannz freundtlich
+<lb n="29"/>nachparlich unnd vleissig pitten und ersuechen, ir und
+<lb n="30"/>die andern kauffhern wöllen unns nit uffgeben noch
+<lb n="31"/>von unns abweichen, sonnder unns und unserm gred
+<lb break="no" n="32"/>maister endtschuldiget haben, auch solches gegen allen
+<lb n="33"/>anndern kauffhern vonn unnsertwegen thon unnd
+<lb n="34"/>dermassen darob unnd daran sein, damit geruertte
+<lb n="35"/>leiwat vass unnd andere guetter furohin wie biss
+<lb break="no" n="36"/>her inn unnser gred ankhommen und anderstwahin
+<lb n="37"/>nit verwendt werden, wöllen wir mit allem ernst
+<lb n="38"/>darob halten, das solche guetter ann ennd und ortt,
+<lb n="39"/>dahin sy gehörn, ordenlich vleissig furder und unver
+<lb break="no" n="40"/>zogenlich verschafft werden sollen. Dann wir ietzo
+<lb n="41"/><date when="1558-06-24">negstverschinen Johannis</date> einen gredmaister ange
+<lb break="no" n="42"/>nommen, dero unzweiffenlichen hoffnung und zuver
+<lb break="no" n="43"/>sicht, er werde weylund unnsern vorigen gredmaister
+<lb n="44"/><persName ref="stadtasg-actors-1533">Jacoben Pfaffmair</persName> selligen endtsözen unnd unsernn
+<lb n="45"/>greddiennst woll vorsein mugen solchen trewlich
+<lb n="46"/>unnd woll versehen unnd verwalten. Das alles
+<lb n="47"/>wöllen wir umb euer ehernvöst fürsichtig ersam wyshait, wo wir kinden,
+<lb n="48"/>unnd die anndern ieden innsonders gannz freundt
+<lb break="no" n="49"/>lichen verdienen unnd beschulden. Datum den <origDate when="1558-07-05">5.
+<lb n="50"/>iulii anno etc. 58</origDate>.
+<lb n="51"/><orgName ref="stadtasg-actors-505" role="issuer">Burgermaister und rathe
+<lb n="52"/>der statt Buochhorn</orgName>.
+<pb facs="StadtASG_Missive_780_2073.jpg" n="3"/>
+<pb facs="StadtASG_Missive_780_2074.jpg" n="4"/>
+<lb n="53"/>Dem from ehernvösten fürsichtigen ersamen
+<lb n="54"/>unnd weysen <persName ref="stadtasg-actors-1288" role="recipient">Ambrosi Aigen</persName> burgermaister
+<lb n="55"/>der statt <placeName ref="stadtasg-places-38">sannt Gallen</placeName> unnserm sonnders
+<lb n="56"/>lieben herrn unnd freundt.
+</p>
+        </body>
+    </text>
+</TEI>

@@ -40,7 +40,7 @@
                     <persName ref="stadtasg-actors-1252">Kaspar Brisig</persName>                    <date>1588-11-25</date>
                 </correspAction>
                 <correspAction type="received">
-                    <orgName ref="stadtasg-actors-506">Ammann und Rat zu Appenzell</orgName>              </correspAction>
+                    <orgName ref="stadtasg-actors-506" evidence="external">Ammann und Rat zu Appenzell</orgName>              </correspAction>
             </correspDesc>
         </profileDesc>
         <revisionDesc>
@@ -61,7 +61,7 @@
             <pb facs="StadtASG_Missive_1238_4125.jpg" n="1"/>
 <p>
  <lb n="1"/>Copy.
-<lb n="2"/>Kundtschafft ettlicher reden so <persName ref="stadtasg-actors-1252">Caspar
+<lb n="2"/>Kundtschafft ettlicher reden so <persName ref="stadtasg-actors-1252" role="issuer">Caspar
 <lb n="3"/>Brissig</persName> von <placeName ref="stadtasg-places-38">st. Gallen</placeName> im lannd <placeName ref="stadtasg-places-8">Appennzell</placeName>
 <lb n="4"/>gegen den lanndlütten ußgossen, die alda
 <lb n="5"/>nach form rechtens ingenomen worden luttet

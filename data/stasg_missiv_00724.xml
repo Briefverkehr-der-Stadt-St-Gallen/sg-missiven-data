@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00724">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 724</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_724_1809/1812</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Radolfzell berichten dem Statthalter und Rat zu St. Gallen auf ihre schriftliche Anfrage hin von den Machenschaften des St. Galler Kornhändlers Konrad Krenck. Dieser hat behauptet, er hätte in Radolfzell eingekauft, was nicht den Tatsachen entspricht. Vielmehr hat er einen Monat zuvor eine grössere Menge minderwertiges Korn aus einem Erbfall gekauft, das er nun durch den Mittelsmann auf dem Markt in Radolfzell verkaufen wollte.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+    <term ref="stadtasg-keywords-440">Korn</term>
+     <term ref="stadtasg-keywords-144">Getreide</term>
+<term ref="stadtasg-keywords-511">Mischleten</term>
+<term ref="stadtasg-keywords-441">Kornkauf</term>
+<term ref="stadtasg-keywords-9">Bote</term>
+<term ref="stadtasg-keywords-167">Verkauf</term>
+<term ref="stadtasg-keywords-5">Erbe</term>
+<term ref="stadtasg-keywords-263">Vogt</term>
+<term ref="stadtasg-keywords-324">Freiherr</term>
+<term ref="stadtasg-keywords-143">Markt</term>     
+<term ref="stadtasg-keywords-27">Eid</term>           </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-508">Bürgermeister und Rat zu Radolfzell</orgName>                    <date>1553-08-24</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-629">Statthalter und Rat zu St. Gallen</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-03</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_724_1809.JPG" n="1"/>
+<p>
+<lb n="1"/>Vesst fürsichtig ersam unnd wys besonnder lieb hern unnd guten freundt. Unnser freundt
+<lb break="no" n="2"/>lich willig diennst auch was wir liebs unnd guts vermögen sygen ewer fürsichtig wyshait
+<lb n="3"/>alzeit berait zuvor. Derselben schreiben unns vom datum den <date when="1553-08-21">ainundzwainzigsten tag
+<lb n="4"/>diss monats augusti</date> by derselben botten überschickt belanngent, gründtlichen berichts
+<lb n="5"/>uibligs kornns, so <persName ref="stadtasg-actors-1427">Connrat Krennckh</persName> ewer fürsichtig wyshait burger unnd kornkewffer
+<lb n="6"/>by vierzehen tagen ungevarlich unnserm stattaman dem von Röremberg<note>Unklar, welche Person gemeint ist.</note> abkaufft
+<lb n="7"/>haben sölle, haben wir uff <date when="1553-08-24">hewt</date> dato verrers innhalts vernomen. Unnd geben
+<lb n="8"/>ewrer fürsichtig wyshait der sachen hiemit disen gründtlichen bericht, das derselben burger
+<lb n="9"/><persName ref="stadtasg-actors-1427">Connrat Krennckh</persName> benanntem unnserm stattaman gar kain korn abkaufft hat. Wol
+<lb n="10"/>haben etwas by ainem monat nechst verganngen <persName ref="stadtasg-actors-1428">Burckharten von Dannckertswylers</persName>,
+<lb n="11"/>gewessnen vogts zu <placeName ref="stadtasg-places-501">Bollingen</placeName> verlassen erben daselbs zu <placeName ref="stadtasg-places-501">Bollingen</placeName> fünffundzwainzig
+<lb n="12"/>malter unnd ain viertl unnser statt mes mererntails kernen unnd das annder musch
+<lb break="no" n="13"/>laten ererpt unnd dasselb herein in unnser statt in gedachts unnsers stattamans
+<lb n="14"/>behusung ingestellt. Dasselbig volgents glich ainem mair oder <unclear>bawur</unclear> unns zugehörig,
+<lb n="15"/>mitnamen <persName ref="stadtasg-actors-1429">Hannsen von Reutin</persName>, auf unnserm marckt durch ain muster vailbieten
+<lb n="16"/>unnd verkauffen lassen. Dasselbig obangezaigt korn, die fünffundzwainzig
+<lb n="17"/>malter unnd ain viertl, hat <persName ref="stadtasg-actors-1427">Connrat Krennckh</persName> von gedachtem pawren in namen be
+<lb break="no" n="18"/>nännter erben erkaufft, namlich iedes malter an kernen unnd muschlaten durchauss
+<lb n="19"/>umb nainzehen costannzer bazen, unnd hat <persName ref="stadtasg-actors-1427">Connrat Krennckh</persName> derselben burgern
+<lb n="20"/><persName ref="stadtasg-actors-1430">Galli Lobachern</persName> zu im in sölhen kauff insteen lassen. Unnd erfinden an unnsern
+<lb n="21"/>geswornen vassern, die wir by irn aiden sonderns vlaiss gefragt haben, gar nitt das
+<lb n="22"/>söllichs kornn viblig aber wol etwas rauch gewesst sye, so auch söllichs lennger ge
+<lb break="no" n="23"/>legen were, wol angeen hett mögen. Mer oder annders ist uns nitt zuerfaren gewesst.
+<lb n="24"/>Das wollten ewer ersam wyshait wir auf derselben schrifftlich anbitten zubericht nitt ver
+<lb break="no" n="25"/>hallten. Dann denselben in mererm zudiennen erpieten wir unns hiemit iederzit
+<lb n="26"/>nachpawrlich unnd willig. Datum den <date when="1553-08-24">vierundzwainzigisten augusti anno etc. LIII</date>.
+<lb n="27"/><orgName ref="stadtasg-actors-508" role="issuer">Burgermaiser und räte
+<lb n="28"/>der statt Ratolffzell</orgName>.
+<pb facs="StadtASG_Missive_724_1810.JPG" n="2"/>
+<pb facs="StadtASG_Missive_724_1811.JPG" n="3"/>
+<pb facs="StadtASG_Missive_724_1812.JPG" n="4"/>
+<lb n="29"/>Den vessten fürsichtigen ersamen und wys
+<lb break="no" n="30"/>en hern <orgName ref="stadtasg-actors-629" role="recipient">statthallter unnd rath der stat
+<lb n="31"/>sanndt Gallen</orgName> unnsern besonndern
+<lb n="32"/>lieben hern und guoten fründen.
+</p>
+        </body>
+    </text>
+</TEI>

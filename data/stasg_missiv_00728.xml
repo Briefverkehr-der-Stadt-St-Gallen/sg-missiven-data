@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00728">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 728</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Auf der dritten Seite (Laufnummer 1853) ist die zweispaltige Auflistung in der Transkription untereinander aufgeführt. Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00717">717</ref> und <ref target="stasg_missiv_00718">718</ref>.</p></note></notesStmt>  
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_728_1833/1836</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Der Student Joachim Gaisberg schickt aus Basel eine Aufstellung seiner Ausgaben an den St. Galler Alt Bürgermeister Ambrosius Eigen, den Säckelmeister Niklaus Schwanberg und den Steuermeister Martin Hux.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                   <term ref="stadtasg-keywords-174">Rechnung</term>
+                    <term ref="stadtasg-keywords-437">Kostenverzeichnis</term>
+                    <term ref="stadtasg-keywords-370">Buch</term>
+                    <term ref="stadtasg-keywords-435">Studium</term>
+                    <term ref="stadtasg-keywords-433">Stipendium</term>
+                    <term ref="stadtasg-keywords-258">Leinwand</term>
+                    <term ref="stadtasg-keywords-370">Buch</term>
+                    <term ref="stadtasg-keywords-127">Geld</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1417">Joachim Gaisberg</persName><placeName ref="stadtasg-places-133">Basel</placeName>                    <date>1554-03-13</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="stadtasg-actors-1288">Ambrosius Eigen</persName><persName ref="stadtasg-actors-1420">Niklaus Schwanberg</persName><persName ref="stadtasg-actors-1259">Martin Hux</persName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-21</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_728_1833.JPG" n="1"/>
+<p>
+<lb n="1"/>Fürsichtige ersame insonnders günstige weyse herrenn und
+<lb n="2"/>treuwe liebe vaetter. Euwre weißhaitt sind mein gantz willige gefleißne
+<lb n="3"/>schuldige und pflichtige dienst allzeitt und underthenigister ge
+<lb break="no" n="4"/>horsame sampt wünschung aller glücksaeligkaitt von gott uns
+<lb break="no" n="5"/>erm vatter zuo hail und fürderung des gmainen nutzes unssrer
+<lb n="6"/>loblichenn statt <placeName ref="stadtasg-places-38">sant Gallenn</placeName> durch Jesum Christum
+<lb n="7"/>unssern herren amen. Wo ich nitt forchte gnaedige herren
+<lb n="8"/>in lieb unnd schmaechkoßlery geachtett werdenn (die ich all mein
+<lb n="9"/>lebenn lang gehasset und geflohenn hab), so muosst ich für
+<lb break="no" n="10"/>war nitt klain zum höchstenn lobenn und ruomen euwer
+<lb n="11"/>fürtreffenliche weißhaitt und vaetterliche handraichung von
+<lb n="12"/>milter guotte sampt menschlichkait aller gebürlicher sytten
+<lb n="13"/>und lobwirdiger wyt beruempter tugend, die ich byßhaer, ouch
+<lb n="14"/>dieweil ich noch in meinem lieben vaterland gewesen, offt
+<lb n="15"/>von vilen nitt wenig zum höchsten hab gehören ruemmen
+<lb n="16"/>und ich klainfueger selbs allwegenn reichlichen erfaren und
+<lb n="17"/>besonders ieh gesechenn, ouch in dem aigenlich vermerckt
+<lb n="18"/>hab, da euwre weißhaitt unssern herrn und patronen alhie mitt finer,
+<lb n="19"/>edler leinwaadt von unssertt wegenn verehrtt und begabt
+<lb n="20"/>hatt, also das ouch sy nun fürhin mher euwre weißhaitt obgemelten
+<lb n="21"/>tugedten (die inen ouch vorwol bekantt) verkünder, zeugen
+<lb n="22"/>und außrueffer sein werdend. Zuo gleicherweiß ich ring
+<lb break="no" n="23"/>geachter nitt minder söllichs zuo thuon gefleyßen und in frisch
+<lb break="no" n="24"/>er gedechnuß all mein lebenlang behalten wil mitt höchster
+<lb n="25"/>dankbarkait und gehorsame. Und nitt unbillich gnaedige
+<lb n="26"/>herren, dann dieweil ich all mein tag rechte waare reichtum
+<lb n="27"/>geschehen hab, mer zuo sein in guotten vaettern und fründen dann
+<lb n="28"/>in besehung des golds, und nichts bas und mer zuo mensch
+<lb break="no" n="29"/>licher saeligkaitt (mitt gottes forcht und liebe seines worts)
+<lb n="30"/>in disser zeitt dienen, dann sein und bleiben in tugendrichr,
+<lb n="31"/>hoch geachter menschen erkanttnuß und von den selbigenn
+<lb n="32"/>werdenn liebgehabt, gefürderet unnd geehret. Was
+<pb facs="StadtASG_Missive_728_1834.JPG" n="2"/>
+<lb n="33"/>möchte dann mir klainfuogenn weyse herren besers unnd
+<lb n="34"/>frödreichers zuo gestandenn sein, dann das sölliche herren
+<lb n="35"/>(die da sind ain ehr unnd sondere zier unssers lieben vatter
+<lb break="no" n="36"/>lands und loblicher statt <placeName ref="stadtasg-places-38">sant Gallen</placeName>, ouch gmainer er
+<lb break="no" n="37"/>sammer burgerschafft) nechst unns armen und klainfüogen
+<lb n="38"/>obgemelte verehrung unsseren patronen allhie gnaedigklich
+<lb n="39"/>erscheinen laßenn, darvon wir uns auß söllicher gnad und
+<lb n="40"/>günstigenn vaetterlichen willen auß aigner tugend unssert
+<lb break="no" n="41"/>thalb ach gott unssertthalt on verdient, nun mher dester
+<lb n="42"/>reicher, saeliger, gefürderett und geehreter achten und schaetzen
+<lb n="43"/>mögend. Welche euwre weißhaitt vaeterliche guot thaet uns ring ge
+<lb break="no" n="44"/>achtenn in höchste underthenigkait und gehorsame, sampt
+<lb n="45"/>euwre weißhaitt und gmainer statt nutz und frommen mitt lib und
+<lb n="46"/>leben (wo es erforderett) zuo dienen gantz willig und beraitt
+<lb n="47"/>krefftigklich verbindend. Unnd diewil ich lichtig findenn
+<lb n="48"/>und wol ermeßenn kan, das mir ring geachten nichts ver
+<lb break="no" n="49"/>lihen ist, den aller minsten und klainstenn tail der guotthaetten
+<lb n="50"/>vil faltiger wyß an mich gewendt zuo bezallen unnd zuo
+<lb n="51"/>vergeltenn, dann allain meinen gnaigten, lautteren, gehor
+<lb break="no" n="52"/>sammen und underthenigen willenn euwre weißhaitt eroffnen, denn
+<lb n="53"/>ich billich unnd schuldig ouch zuo gmainer burgerschafft
+<lb n="54"/>inbrünstig hab und trag. Dann was mag an mensch arm
+<lb n="55"/>von guott, klainer vernunfft und minderer kunst (meines
+<lb n="56"/>erachtens) söllichen euwre weißhaitt treuwen lieben herrn unnd
+<lb n="57"/>vaettern lobsamers und gefelligers würcken unnd thuon, die
+<lb n="58"/>sich mitt aigner vernunfft und weyßhaitt, ouch mitt sonderer
+<lb n="59"/>liebe zuo allen fryen loblichen künsten hierin andere zuo
+<lb n="60"/>fürderen genaigt sind und mitt verstaendnuß aller zier der
+<lb n="61"/>grechtigkaitt den alt gelobten verglichnett werdend, deren
+<lb n="62"/>tugendreiche  herrliche werck wir mher muossend verwund
+<lb break="no" n="63"/>eren.
+<pb facs="StadtASG_Missive_728_1835.JPG" n="3"/>
+<lb n="64"/>Dann wir dieselbigenn mitt ainichem lob und ruom nach billich
+<lb break="no" n="65"/>kaitt gnuogsam erheben mögend. Auff ich söllichs ich (als
+<lb n="66"/>euwre weißhaitt gar ergebner und angeborner underthon) alles, was diß
+<lb n="67"/>halbvergangnen iar notwendig verbrucht, hiemit euwre weißhaitt
+<lb n="68"/>von stuck zuo stuck verzaichnen mitt underthenigistem
+<lb n="69"/>bitt, welle sy nitt zuo vil beduncken laßen und gedenckenn,
+<lb n="70"/>das alle ding hierauß gar thür sind, ouch main kainem
+<lb n="71"/>nichts vergebens thuott. Erstlich so bein ich 14 <choice><abbr>fl.</abbr><expan>Gulden</expan></choice> umb
+<lb n="72"/>das tisch gaelt zuo thuon schuldig und 10 batzenn umb extra.
+<lb n="73"/>Demnach umb buecher dem buochfuorer.
+<lb n="74"/>Flavium Josephum<note>Gemeint ist Flavius Josephus (ca. 37/38–ca. 100 n. Chr.), jüdisch-römischer Historiker.</note> 2 <choice><abbr>fl.</abbr><expan>Gulden</expan></choice>
+<lb n="75"/>Johannem de Sacro Busto<note>Gemeint ist Johannes de Sacrobosco (ca. 1195–ca. 1256), englischer Astronom und Mathematiker.</note>
+<lb n="76"/>Librettum de sphera adiectis
+<lb n="77"/>Hart<ex>manni</ex> Bey<ex>eri</ex><note>Gemeint ist Hartmann Beyer (1516–1577), Frankfurter Mathematiker und lutherischer Theologe.</note> questionibus
+<lb n="78"/>9 <choice><abbr>batz.</abbr><expan>Batzen</expan></choice><note>Die Posten sind durch eine Akkolade zusammengefasst.</note>
+<lb n="79"/>Commentarium de praeci
+<lb n="80"/>puis divinationum gener<ex>ibus</ex><note>Gemeint ist das Werk von Kaspar Peucer (1525–1602), Wittenberger Gelehrter und Schwiegersohn Melanchthons.</note>
+<lb n="81"/>10 batzen<note>Der Posten ist durch eine Akkolade zusammengefasst.</note>
+<lb n="82"/><persName ref="stadtasg-actors-1206">Luteri</persName> bekantnuß vom
+<lb n="83"/>sacramentt. Item deren
+<lb n="84"/>von <placeName ref="stadtasg-places-32">Zürich</placeName> anttwortt dar
+<lb n="85"/>über und <persName ref="stadtasg-actors-1418">Johan<ex>nis</ex> Aecolam<ex>padii</ex></persName>
+<lb n="86"/>auch <persName ref="stadtasg-actors-1214">H<ex>uldrici</ex> Zuinglii</persName>. Item
+<lb n="87"/>außlegung vom nachtmal,
+<lb n="88"/>dz ist mein lib <persName ref="stadtasg-actors-1418">Aecolom<ex>padii</ex></persName>.
+<lb n="89"/>Alles in ain buoch verfast
+<lb n="90"/>12 <choice><abbr>bz.</abbr><expan>Batzen</expan></choice><note>Die Posten sind durch eine Akkolade zusammengefasst.</note>
+<lb n="91"/><persName ref="stadtasg-actors-1419">Calvinum</persName> in omnes Apostolos 2 <choice><abbr>fl.</abbr><expan>Gulden</expan></choice> 4 <choice><abbr>batz.</abbr><expan>Batzen</expan></choice>
+<lb n="92"/>Urbis Romae topographiam<note>Gemeint ist das Werk von Bartholomaeus Marlianus (1488–1566), italienischer Antiquar.</note> 10 <choice><abbr>bz.</abbr><expan>Batzen</expan></choice>
+<lb n="93"/>Drü bücher binden laßen, die
+<lb n="94"/>ich in den lectionibus geschriben
+<lb n="95"/>12 <choice><abbr>batz.</abbr><expan>Batzen</expan></choice>
+<lb n="96"/>Item den gantzen wintter für
+<lb n="97"/>2 <choice><abbr>fl.</abbr><expan>Gulden</expan></choice> und 3 batzen holtz ver
+<lb break="no" n="98"/>brucht. Umb papir, dinten
+<lb n="99"/>und federen 14 batzen.
+<lb n="100"/>Darnach huß zins von der
+<lb n="101"/>stuben und kammer 2 <choice><abbr>fl.</abbr><expan>Gulden</expan></choice>
+<lb n="102"/>Item vom betth zinß 1 <choice><abbr>fl.</abbr><expan>Gulden</expan></choice>
+<lb n="103"/>und 5 <choice><abbr>bz.</abbr><expan>Batzen</expan></choice>
+<lb n="104"/>Dem schuomacher, so er mir 4 par schuo gemacht und ettliche ge
+<lb break="no" n="105"/>büotzt, 1 kronen 1 <choice><abbr>ß.</abbr><expan>Schilling</expan></choice>. Dem schnider, so er mir die kleider gebessert
+<lb n="106"/>hat, 14 batzen 6 <choice><abbr>d.</abbr><expan>Pfennig</expan></choice>. Item dissen wintter umb liechter 5 batz.
+<lb n="107"/>Mer in die scher stuben 4 batzen. So hab ich an paretly muoßen
+<lb n="108"/>kouffen, kost 9 <choice><abbr>batz.</abbr><expan>Batzen</expan></choice> und zum letzen 3 <choice><abbr>batz.</abbr><expan>Batzen</expan></choice> in das bad. Hiemit
+<lb n="109"/>euwre weißhaitt sye gott dem herrenn befolhen. Geben zuo <origPlace ref="stadtasg-places-133">Basel</origPlace> <origDate when="1554-03-13">anno 1554
+<lb n="110"/>auff 13 maertzen</origDate>.
+<lb n="111"/>Summa 20 kronen 14 <choice><abbr>bz.</abbr><expan>Batzen</expan></choice>.
+<lb n="112"/>Euwer weißhaitt
+<lb n="113"/>undertheniger und
+<lb n="114"/>gantz gehorßamer
+<lb n="115"/><persName ref="stadtasg-actors-1417" role="issuer">Joachim Gaissberg</persName>.
+<pb facs="StadtASG_Missive_728_1836.JPG" n="4"/>
+<lb n="116"/>Den fürsichtigenn ersammen und weysen heren
+<lb n="117"/>herr <persName ref="stadtasg-actors-1288" role="recipient">Ambrosio Aigen</persName>, alt burgermaister, herr <persName ref="stadtasg-actors-1420" role="recipient">Niclausn
+<lb n="118"/>Schwainberg</persName> saeckelmaister, und herr <persName ref="stadtasg-actors-1259" role="recipient">Marrtin
+<lb n="119"/>Huxen</persName>, stürmaister zuo <placeName ref="stadtasg-places-38">sannt Gallen</placeName>, meinen in
+<lb break="no" n="120"/>sonders gebiettenden herren und günstigen liebenn
+<lb n="121"/>vaettern zuo <placeName ref="stadtasg-places-38">sant Gallen</placeName>.
+</p>
+        </body>
+    </text>
+</TEI>

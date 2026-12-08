@@ -45,7 +45,7 @@
                     <orgName ref="stadtasg-actors-1201">Dreizehner Rat zu Strassburg</orgName>                    <date>1536-04-18</date>
                 </correspAction>
                 <correspAction type="received">
-                    <orgName ref="stadtasg-keywords-530">Bürgermeister und Rat zu Basel</orgName>                </correspAction>
+                    <orgName ref="stadtasg-actors-530">Bürgermeister und Rat zu Basel</orgName>                </correspAction>
             </correspDesc>
         </profileDesc>
         <revisionDesc>
@@ -99,7 +99,7 @@
 <lb n="32"/>Die verordneten dess kriegs, genampt
 <lb n="33"/>die <orgName ref="stadtasg-actors-1201" role="issuer">dritzehenn der stat Strassburg</orgName>,
 <lb n="34"/>haben geschriben einem ersamen
-<lb n="35"/><orgName ref="stadtasg-keywords-530" role="recipient">rhaat der statt Basl</orgName>.
+<lb n="35"/><orgName ref="stadtasg-actors-530" role="recipient">rhaat der statt Basl</orgName>.
 <pb facs="StadtASG_Missive_580_1202.JPG" n="2"/>
 </p>
         </body>

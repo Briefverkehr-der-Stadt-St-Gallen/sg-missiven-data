@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00725">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 725</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_725_1813/1816</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Überlingen bitten Bürgermeister und Rat zu St. Gallen, den St. Galler Kürschner Joachim Burger, Bürger zu St. Gallen, dazu anzuhalten, seine Busse in Überlingen zu entrichten. Burger war in Überlingen straffällig geworden und wurde zu einer Geldbusse verurteilt. Er musste sich zudem verpflichten, Bürgen zu stellen. Er war aber geflohen, ohne diese Bürgschaft zu leisten, und hinterliess bei seinem Meister einen Brief, in dem er schrieb, er sei nach Hause gezogen, um bei seinen Verwandten das Bussgeld aufzubringen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-439">Frevel</term>
+<term ref="stadtasg-keywords-107">Strafe</term>
+<term ref="stadtasg-keywords-20">Bürgschaft</term>
+<term ref="stadtasg-keywords-100">Busse</term>
+<term ref="stadtasg-keywords-438">Kürschner</term>
+<term ref="stadtasg-keywords-351">Handwerk</term>   
+<term ref="stadtasg-keywords-103">Urteil</term>             </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-68">Bürgermeister und Rat zu Überlingen</orgName>                    <date>1553-08-31</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-24</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_725_1813.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freundtlich willig diennst unnd was wir eren
+<lb n="2"/>liebs unnd guots vermögen zuovor ersamen und weisen
+<lb n="3"/>besonder lieb unnd guoten freundt. Vergangner
+<lb n="4"/>tagen haben wir ainen euer ersam wyshait mitburger,
+<lb n="5"/>mit namen <persName ref="stadtasg-actors-1431">Joachim Burger</persName>, khürsner hantwercks,
+<lb n="6"/>aines frävels halben, so er in unserer statt begangen,
+<lb n="7"/>unnserer statt brauch unnd ordnung nach
+<lb n="8"/>fürgestölli und inne umb neün pfunndt
+<lb n="9"/>pfening mit recht gestrafft und gepueßst,
+<lb n="10"/>auch darauff gleich allssbald inn pflicht nemen
+<lb n="11"/>lassen, unns denselben noch vor nacht zuovor
+<lb n="12"/>bürgen unnd volgents zuo gepürender zeit zuoerlegen.
+<lb n="13"/>Unnd wiewol söllichs glüpdt von ime gelaistet und
+<lb n="14"/>erstattet worden, so ist er doch gleich denselben
+<lb n="15"/>tag aubendts umb zwo urn unvolnstreckht seiner
+<lb n="16"/>ufferlegten vertrostung unnd bezalung dess frä
+<lb break="no" n="17"/>vels allhie hinweg gezogen, aber gleichwol bey
+<lb n="18"/>seinem maister, alda er gearbayt, disen abschidt
+<lb n="19"/>hinder ime verlassen. Nachdem er wie gehört
+<lb n="20"/>von unns gestrafft unnd aber mit gelt nit verfaßst
+<lb n="21"/>wäre, wöllte er anhaims ziehen dasselbig bei
+<lb n="22"/>seinen verwandten uffbringen und volgends der
+<lb n="23"/>urtel statt und gnuog thuon. Inmassen wir unns dann
+<lb n="24"/>nit anders versehen, söllchs wie billich beschehen
+<lb n="25"/>werd. Diewyl er es aber bissdoher
+<lb n="26"/>verzogen unnd villeicht hinfürter noch weiter in
+<lb n="27"/>vergessenhait stöllen möcht, haben wir
+<lb n="28"/>nit wol underlassen khönden, euer ersam wyshait diser hand
+<lb break="no" n="29"/>lung guoter mainung zuo berichten mitt ganntz
+<lb n="30"/>freundtlichem ersuochen unnd pitt, wo gemelt
+<lb break="no" n="31"/>er <persName ref="stadtasg-actors-1431">Joachim Burger</persName> anhaims und gegenwürtig sie,
+<lb n="32"/>wöllen mit ime inn craft irer oberkhayt verschaff
+<lb break="no" n="33"/>en, obberüerter urtel nachzuokhomen unnd das
+<lb n="34"/>ihenig, so ine mit recht ufferlegt worden, würckhlich
+<lb n="35"/>zuvolnstrecken, wie wir dann inn gleichem
+<lb n="36"/>faal gegen euer ersam wyshait zuothuon auch genaigt unnd schuldig
+<lb n="37"/>wären. Das begern wir umb
+<lb n="38"/>dieselben unnser besonder lieb und guot fründt frünt
+<lb break="no" n="39"/>lich und mit willen zuoverdienen. Datum den
+<lb n="40"/><date when="1553-08-31">letstenn augusty anno etc 53</date>.
+<lb n="41"/><orgName ref="stadtasg-actors-68" role="issuer">Buorgermaister unnd rath
+<lb n="42"/>der statt Uberlingen</orgName>.
+<pb facs="StadtASG_Missive_725_1814.JPG" n="2"/>
+<pb facs="StadtASG_Missive_725_1815.JPG" n="3"/>
+<pb facs="StadtASG_Missive_725_1816.JPG" n="4"/>
+<lb n="43"/>Den fürsichtigen ersamen und weisen
+<lb n="44"/><orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd rhath der statt
+<lb n="45"/>sannt Gallen</orgName> unsern besondern lieben
+<lb n="46"/>unnd guotenn freunnden.
+</p>
+        </body>
+    </text>
+</TEI>

@@ -64,7 +64,7 @@
         <body>
             <pb facs="StadtASG_Missive_598_1281.JPG" n="1"/>
 <p>
-<lb n="1"/><persName ref="stadtasg-actors-1185">Ferdinannd</persName> von gots genaden römischer
+<lb n="1"/><persName ref="stadtasg-actors-1185" role="issuer">Ferdinannd</persName> von gots genaden römischer
 <lb n="2"/>kunig zu allen zeiten merer des reichs.
 <lb n="3"/>Lieben getrewen. Alls auf iüngstge
 <lb break="no" n="4"/>halltem müntztag zu <placeName ref="stadtasg-places-135">Augspurg</placeName>

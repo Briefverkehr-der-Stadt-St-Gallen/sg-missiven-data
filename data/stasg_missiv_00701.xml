@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00701">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 701</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_701_1711/1714</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Lindau versichern Bürgermeister und Rat zu St. Gallen, dass der Warentransport durch ihre Stadt in Richtung Nürnberg sicher sei. Auslöser war ein Zwischenfall mit dem Landvogt in Schwaben, der für Unmut gesorgt hatte.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+  <term ref="stadtasg-keywords-365">Transport</term>
+<term ref="stadtasg-keywords-385">Strasse</term>
+<term ref="stadtasg-keywords-24">Klage</term>
+<term ref="stadtasg-keywords-319">Landvogt</term>   
+<term ref="stadtasg-keywords-22">Konflikt</term>
+             </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-511">Bürgermeister und Rat zu Lindau</orgName>                    <date>1551-08-14</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2020-08-24</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-07-13</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_701_1711.JPG" n="1"/>
+<p>
+<lb n="1"/>Unser freundtlich willig diennst zuvor er
+<lb break="no" n="2"/>samen und weysen besonndern lieben und guoten
+<lb n="3"/>freund. Wir seind bericht, das ewere burger, so
+<lb n="4"/>ire waaren bißher drurch unßer statt auff <placeName ref="stadtasg-places-21">Nürnberg</placeName>
+<lb n="5"/>unnd annderstwa hin geschickht, sich vernemen
+<lb n="6"/>lassen, alls ob sie berürte ire waaren nit mer
+<lb n="7"/>durch gemellte unnser statt unnd dise strass
+<lb n="8"/>schickhen unnd füren lassen kunden aber dürffen,
+<lb n="9"/>allain uss der ursach, das sie sich besorgen muessen,
+<lb n="10"/>solliche ire waaren werden inen durch den
+<lb n="11"/>lanndtvogt in <placeName ref="stadtasg-places-108">Schwaben</placeName> auffgehallten, dar
+<lb break="no" n="12"/>auff diewyl sollich geschray allain wie wir
+<lb n="13"/>erachten durch unnsere missgunnen der
+<lb n="14"/>ursach, darmit die strass durch unnser statt
+<lb n="15"/>verlegt aussgekundt sey, haben wir nit under
+<lb break="no" n="16"/>lassen kunden, eurer ehrsam weisheit desshalben gutten
+<lb n="17"/>gründtlichen bericht der sachen zethuon. Unnd
+<lb n="18"/>geben darauf derselben eurer ehrsam weisheit guter
+<lb n="19"/>freundtlicher nachparlicher maynung zuerkennen,
+<lb n="20"/>das sich iemands ainicher niderlag seiner
+<lb n="21"/>guettere, so durch unnser statt und dise
+<lb n="22"/>strass gefiert werden, von dem herrn landvogt
+<lb n="23"/>in <placeName ref="stadtasg-places-108">Schwaben</placeName> zubefaren hat, bittennd derhalben
+<lb n="24"/>eure ehrsam weisheit freundtlych, sie welle allso disem
+<lb n="25"/>vileicht von unsern missgönnern aussge
+<lb break="no" n="26"/>kindtem ungegrindtem geschray ainichen
+<lb n="27"/>glauben geben und iren burgern unnd
+<lb n="28"/>gewerbs und hanndells leuten auch anzaigen
+<pb facs="StadtASG_Missive_701_1712.JPG" n="2"/>
+<lb n="29"/>das sie mit iren waaren bemellte unser
+<lb n="30"/>statt unnd dise straß wol frey sicher geprauchen
+<lb n="31"/>mugen. Das umb eure ehrsam weisheit alls unnser
+<lb n="32"/>besonnder lieb unnd gut freund mit allem
+<lb n="33"/>vleyss freundtlichen zeverdienen sind wir
+<lb n="34"/>willig. Datum den <origDate when="1551-08-14">14. augusti anno etc.</origDate>
+<lb n="35"/><orgName ref="stadtasg-actors-511" role="issuer">Burgermaister und rath der statt Lindaw</orgName>.
+<pb facs="StadtASG_Missive_701_1713.JPG" n="3"/>
+<pb facs="StadtASG_Missive_701_1714.JPG" n="4"/>
+<lb n="36"/>Den ersamen unnd weysen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister
+<lb n="37"/>unnd rathe der statt zu sannt Gallen</orgName>
+<lb n="38"/>unnseren besondern lieben und gutenn
+<lb n="39"/>freunden.
+</p>
+        </body>
+    </text>
+</TEI>

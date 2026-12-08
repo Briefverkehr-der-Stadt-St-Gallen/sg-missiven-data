@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00741">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 741</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_741_1883/1886</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Landammann und Rat zu Appenzell setzen sich bei Bürgermeister und Rat zu St. Gallen für Heinrich Egger und Bartholome Riedrer auf der Egg ein, welche mit Hans Weber, Bürger zu St. Gallen, und Hans Lüthi aus Straubenzell über eine unbeglichene Schuld aus einem Zinsbrief streiten.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+       <term ref="stadtasg-keywords-424">Zinsbrief</term>
+<term ref="stadtasg-keywords-13">Schulden</term>
+<term ref="stadtasg-keywords-336">Zeuge</term>
+<term ref="stadtasg-keywords-337">Zeugenaussage</term>  
+<term ref="stadtasg-keywords-187">Kundschaft</term>  
+<term ref="stadtasg-keywords-10">Zins</term>   
+<term ref="stadtasg-keywords-27">Eid</term> 
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-22">Konflikt</term>
+<term ref="stadtasg-keywords-316">Obrigkeit</term>
+<term ref="stadtasg-keywords-630">Bruder</term>
+<term ref="stadtasg-keywords-321">Schriftlich</term>
+        </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-506">Ammann und Rat zu Appenzell</orgName>                    <date>1555-02-04</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-17</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_741_1883.JPG" n="1"/>
+<p>
+<lb n="1"/>Wir der <orgName ref="stadtasg-actors-506" role="issuer">landtaman und ratt zuo Appennzell</orgName> thund khund
+<lb n="2"/>aller mainklich mit disem brief, das uff <date when="1555-02-04">hütt</date> datto vor uns
+<lb n="3"/>erschinenn sind die ersamen (<persName ref="stadtasg-actors-1459">Hainrich Egger</persName>) und <persName ref="stadtasg-actors-1464">Bartlime
+<lb n="4"/>Riedrer uff Egg</persName> uss dem <orgName ref="stadtasg-actors-541">gottshus sannt Gallenn</orgName> und uns
+<lb n="5"/>ain besigletty urkund, so von dem fromen fürsichtigenn
+<lb n="6"/>ersamen und wisen <orgName ref="stadtasg-actors-148">bürgermaister und ratt der statt
+<lb n="7"/>sannt Gallenn</orgName> inenn erkennt und gebenn wordenn, verlesen
+<lb n="8"/>lassenn, meldennt wie das sy gegenn den ersamen <persName ref="stadtasg-actors-1465">Hans
+<lb n="9"/>Weber</persName>, burger zuo <placeName ref="stadtasg-places-38">sannt Gallen</placeName>, und <persName ref="stadtasg-actors-1466">Hansa Liüty</persName> von <placeName ref="stadtasg-places-508">Strubenzel</placeName>
+<lb n="10"/>uß dem gottshus, in ainer rechtsfertung bethreffende ains
+<lb n="11"/>zwainzig pfündigenn zins briefs halb standennd. Darum
+<lb n="12"/>inen kuntschaft unnd annders, dess inen im rechten nottwendig,
+<lb n="13"/>zuo verhörenn erkennt sy. Unnd die wil aber etlich
+<lb n="14"/>zügenn in unserem land sieind, die von der sach wissennd,
+<lb n="15"/>sye ir friüntlich pitt und ger an uns, inen die selbigenn
+<lb n="16"/>ouch zuo verhörenn und inen dan der gezügenn sag globsamen
+<lb n="17"/>schin zuo gebenn unnd mit zuo thailenn, die wil dan
+<lb n="18"/>urkund der warhaitt dem begerenntten nüt zuo ver
+<lb break="no" n="19"/>zigenn, sonnder zuo fürderunng im rechten bilych mit
+<lb break="no" n="20"/>gethailt werdenn sol, so sy rechtlich erfordrett.
+<lb n="21"/>Und so aber <persName ref="stadtasg-actors-1465">Hanns Weber</persName> und <persName ref="stadtasg-actors-1466">Hans Lütty</persName> obgemelt
+<lb n="22"/>anttwartt geber vermainend, es sye nüt recht,
+<lb n="23"/>das die gezügenn in dem hanndel sagenn söllennd, dan
+<lb n="24"/>der brief, dar um der span enttstanden, sag in ire gütter,
+<lb n="25"/>dar uff wir ime gedachtem <persName ref="stadtasg-actors-1464">Bartlyme Riedrer</persName>
+<lb n="26"/>die kuntschaft in zuo nemen erkennt und verwilgent,
+<lb n="27"/>doch die gezügenn by irenn aiden beladenn, den sy mit
+<lb n="28"/>ufgehepter hannd und glertten wortten zuo gott und den
+<lb n="29"/>haillgenn gschworenn, wie dan in ieder oberkaitt
+<lb n="30"/>der bruch und recht ist. Und sagennd also zum ersten
+<pb facs="StadtASG_Missive_741_1884.JPG" n="2"/>
+<lb n="31"/>saitt <persName ref="stadtasg-actors-1460">Hanns Egger</persName>, unser lanndtman, im sy in wissenn,
+<lb n="32"/>das sin enny<note>enni, enny = Grossvater.</note> <persName ref="stadtasg-actors-1462">Albrecht Egger</persName> saillig dem alten Wirtten
+<lb break="no" n="33"/>berg<note>Unklar, welche Person gemeint ist.</note> ain zwainzig pfündigenn brief hatt söllen gelten,
+<lb n="34"/>und hatt den selbenn brief <persName ref="stadtasg-actors-1463">Hainsly Egger</persName> saillig, des gedachts
+<lb n="35"/><persName ref="stadtasg-actors-1462">Albrechts</persName> bruoder, by sinem lebenn verzinsett bis an
+<lb n="36"/>sin thod, ist ettwan ongfer by 17 alder 18 iar,
+<lb n="37"/>das er <persName ref="stadtasg-actors-1463">Hainsly Egger</persName> mit thod abganngen ist, und
+<lb n="38"/>hannd also wir fründ sust dem Wirttenberg ouch
+<lb n="39"/>mer zins söllenn und hand hyemit den zwainzig
+<lb n="40"/>pfünndigenn brief ouch verzinsett, aber enwistent
+<lb n="41"/>dan wir hand gmaint, der brief sölt dannen gsin
+<lb n="42"/>sin, bys ongfer uff 4 iar züchenn, dan es
+<lb n="43"/>würt uns zuo schwair werdenn, den brief zuo ver
+<lb break="no" n="44"/>zinsen, den wir nüt scholdig werennd, dan wie
+<lb n="45"/>wir den zins gebenn hand, hand wir alweg vermaint,
+<lb n="46"/>es sy von dem andren brief und nüt vom zwainzig
+<lb n="47"/>pfündigenn, <persName ref="stadtasg-actors-1461">Jacob Egger</persName> pitt in wis und mas
+<lb n="48"/>glich wie <persName ref="stadtasg-actors-1460">Hanns Egger</persName>, dan im nüt witter zuo
+<lb n="49"/>wissenn. Unnd diser gezügenn sag gebennd wir
+<lb n="50"/>ime <persName ref="stadtasg-actors-1464">Bartlyme Riedrer</persName> gschriftlichenn verfast
+<lb n="51"/>und verschlossenn. Doch habennd wir die gezügen
+<lb n="52"/>weder für parthyisch noch on parthyisch erkennt,
+<lb n="53"/>sonnder wellennd sy in dem rechten lassenn erkennen.
+<lb n="54"/>Unnd gebenn am <origDate when="1555-02-04">maintag nach mayen liechtmess
+<lb n="55"/>anno dominy 1555 etc</origDate>.
+<lb n="56"/><orgName ref="stadtasg-actors-506" role="issuer">Lanndtaman und ratt
+<lb n="57"/>zuo Appenzell</orgName>.
+<pb facs="StadtASG_Missive_741_1885.JPG" n="3"/>
+<pb facs="StadtASG_Missive_741_1886.JPG" n="4"/>
+<lb n="58"/>Den frommen fürsichtigenn
+<lb n="59"/>ersamen und wisenn <orgName ref="stadtasg-actors-148" role="recipient">burger
+<lb break="no" n="60"/>maister und ratt der statt
+<lb n="61"/>sannt Gallen</orgName> unseren liebenn
+<lb n="62"/>nachpern.
+</p>
+        </body>
+    </text>
+</TEI>

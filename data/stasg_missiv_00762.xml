@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00762">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 762</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_762_1991/1994</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Kaspar Blarer von Wartensee, Vogt zu Arbon, bittet im Namen von Christian Strub, Weibel zu Egnach, Bürgermeister und Rat zu St. Gallen, dafür zu sorgen, dass Erasmus Schlumpf in einem Rechtsstreit den Gerichtsstand anerkenne und dem Weibel Strub seine Auslagen begleiche.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-340">Rechtsstreit</term>
+                    <term ref="stadtasg-keywords-318">Schuld</term>
+                    <term ref="stadtasg-keywords-211">Kosten</term>
+                    <term ref="stadtasg-keywords-25">Gericht</term>
+                    <term ref="stadtasg-keywords-381">Weibel</term>
+                    <term ref="stadtasg-keywords-345">Zeiger</term>   
+                    <term ref="stadtasg-keywords-263">Vogt</term>             
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1374">Kaspar Blarer von Wartensee</persName><placeName ref="stadtasg-places-5">Arbon</placeName>                    <date>1557-06-07</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_762_1991.JPG" n="1"/>
+<p>
+<lb n="1"/>Min früntlich guotwilig nachburlicher dienst sy üch ieder zit
+<lb n="2"/>zuo vor fürsichtig from ersam wiß lieb heren und gut fründ.
+<lb n="3"/>Ich thuon üch hiemit ganz früntlich zuo vernemen, das zuo
+<lb n="4"/>mir komen ist der erbar <persName ref="stadtasg-actors-1499">Christan Strub</persName>, mines gnedig heren von
+<lb n="5"/><placeName ref="stadtasg-places-7">Costentz</placeName> waibel im <placeName ref="stadtasg-places-517">Egnach</placeName>, zaiger dis brieffs, und gab mir
+<lb n="6"/>zuo erkenen, wie im dan ainen costen hye uff geloffen in
+<lb n="7"/>der rechts handlung, so <persName ref="stadtasg-actors-1500">Erasymus Schlumpf</persName> der iünger
+<lb n="8"/>dan gegen ime uff dem Wintzelen Berg<note>Unklar, welcher Berg gemeint ist.</note> geffürt und angeffangen
+<lb n="9"/>habe, welichen costen nun gemelter waibel an gedachten
+<lb n="10"/><persName ref="stadtasg-actors-1500">Schlumpfen</persName> an dem ort, da dan das recht angefangen und
+<lb n="11"/>der cost uff geloffen ist, habe rethigklich suochen welen
+<lb n="12"/>und ime <persName ref="stadtasg-actors-1500">Schlumpfen</persName> zuo dem meren mal zum rechten
+<lb n="13"/>hab verkünden lasen und aber nie erschinen, deshalber
+<lb n="14"/>ime waibel sin cost gröser und noch nünt worden sye,
+<lb n="15"/>hat mich hieruff gebeten umm ain früntliche fürderung
+<lb n="16"/>an ewer fürsichtig ersam wishait, darmit und gemelter <persName ref="stadtasg-actors-1500">Erasymus</persName>
+<lb n="17"/>ime semlichen costen zerleg oder recht gebe. Als ich sin
+<lb n="18"/>gethuon bit nit unzimlich sin ermesen, ist des halber
+<lb n="19"/>nun ernstlich bit an üch, diewil noch bishar in unser
+<lb n="20"/>nachburlichen alten brüchen gesin ist, was ainem uß
+<lb n="21"/>miner gricht verwaltung vor üch mit recht zuo thuon erkent
+<lb n="22"/>ist, das der selbig dem haft wie bilich volg und stat gethuon,
+<lb n="23"/>des glich wan der eweren vor minem gricht verwaltung
+<lb n="24"/>etwas rechtlich zuo thuon erkent, der dan ouch bißhar
+<lb n="25"/>dem selbigen statung gethuon und geschehent. Darmit mer mü und
+<lb n="26"/>gröserer schaden vermiten und mir in rüwigen alten
+<lb n="27"/>brüchen blibend, ist min bit, wie obgemelt gedachtem
+<lb n="28"/>waibel verholffen zuo sin, das ime sin costen werde, oder
+<lb n="29"/>ernempten <persName ref="stadtasg-actors-1500">Schlumpffen</persName> darzuo zehalten, das er das recht
+<lb n="30"/>gegen ime hiernun neme an ort und enden, wo und es
+<lb n="31"/>dan angeffangen und ine waibel also mines anfaligs
+<lb n="32"/>bits geniesen lasen. Das beger ich ieder zitt in solich
+<lb n="33"/>und der glich und in ander weg zuo verdienen.
+<lb n="34"/>Datum <origDate when="1557-06-07">montag nach pfingstag ano LVII</origDate>. In <origPlace ref="stadtasg-places-5">Arbon</origPlace>.
+<lb n="35"/>Ewer goutt wiliger
+<lb n="36"/><persName ref="stadtasg-actors-1374" role="issuer">Caspar Blarer von Wartensee</persName>
+<lb n="37"/>vogtt zuo <placeName ref="stadtasg-places-5">Arbon</placeName>.
+<pb facs="StadtASG_Missive_762_1992.JPG" n="2"/>
+<pb facs="StadtASG_Missive_762_1993.JPG" n="3"/>
+<pb facs="StadtASG_Missive_762_1994.JPG" n="4"/>
+<lb n="38"/>Dem fromen erenvesten fürsichigen ersam
+<lb n="39"/>unnd wisen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd rath
+<lb n="40"/>der statt sant Gallen</orgName> minen liebenn
+<lb n="41"/>heren unnd guotten fründen zuo antw
+<lb break="no" n="42"/>urten.
+</p>
+        </body>
+    </text>
+</TEI>

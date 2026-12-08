@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00765">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 765</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Die erwähnte <ref target="stasg_missiv_00765-suppl-01">Beilage</ref> ist vorhanden. Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00754">754</ref>, <ref target="stasg_missiv_00755">755</ref>, <ref target="stasg_missiv_00759">759</ref>, <ref target="stasg_missiv_00760">760</ref>, <ref target="stasg_missiv_00764">764</ref> und <ref target="stasg_missiv_00769">769</ref> mit Beilage.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_765_2003/2010</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+   <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_765_2003/2010</idno><altIdentifier type="filename"><idno>stasg_missiv_00765-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc>  
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Die verordneten Räte von Georg Friedrich I., Markgraf zu Brandburg-Ansbach teilen Bürgermeister und Rat zu St. Gallen mit, dass der Markgraf landesabwesend sei. Sie hätten deshalb in seiner Abwesenheit das Fürbittschreiben der 13 Orte der Eidgenossenschaft (Nr. 764) in der Sache der Raubüberfälle auf St. Galler und Bischofszeller Kaufleute am 6. Juni und 4. Juli 1557 erhalten und beantwortet; eine Abschrift ihrer Antwort legen sie bei.
+                </p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-236">Raub</term>
+<term ref="stadtasg-keywords-75">Angriff</term>
+<term ref="stadtasg-keywords-102">Sicherheit</term>
+<term ref="stadtasg-keywords-365">Transport</term>
+<term ref="stadtasg-keywords-358">Schadenersatz</term>
+<term ref="stadtasg-keywords-409">Markgraf</term>
+<term ref="stadtasg-keywords-604">Beilage</term>    
+<term ref="stadtasg-keywords-275">Fürst</term>
+<term ref="stadtasg-keywords-217">Antwort</term>            </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-630">Georg Friedrich I. von Brandenburg-Ansbach</persName>     <placeName ref="stadtasg-places-512">Ansbach</placeName>               <date>1557-08-18</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_765_2003.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freuntlich dienst zuvor erbarn weisen
+<lb n="2"/>lieben freundt. Wess dem durchleuchtigen
+<lb n="3"/>hochgebornnen fürsten unnd herrn herrn <persName ref="stadtasg-actors-630" role="issuer">Georg
+<lb n="4"/>Friderichen marggaven zu Branndenburg</persName> etc.
+<lb n="5"/>unnserm gnedigen fürsten unnd herrn von wegen
+<lb n="6"/>deren euern burgern durch angriff unnd
+<lb n="7"/>nahm umb den Erllebach<note>Gemeint ist wohl der gleichnamige Fluss entlang der ehemaligen Burgunderstrasse bei <placeName ref="stadtasg-places-516">Obererlbach</placeName>.</note> zugestanndenen schaden
+<lb n="8"/>abermals unnderthenig geschribenn worden, haben
+<lb n="9"/>inn irer fürstlichen gnaden abwesen wir seins
+<lb n="10"/>lenngern innhalts verstannden. Unnd
+<lb n="11"/>ist gleichwohl irer fürstlichen gnaden von dem gestrenngenn
+<lb n="12"/>edelen ernvesten unnd erbarn unnsern
+<lb n="13"/>lieben herrn unnd freunden der stedt unnd
+<lb n="14"/>lanndt der <orgName ref="stadtasg-actors-1255">dreyzehen ortten gemainer Aidtgno
+<lb break="no" n="15"/>schafft räthen unnd sandtbotten</orgName>, der zeit zu <placeName ref="stadtasg-places-53">Baden</placeName>
+<lb n="16"/>inn <placeName ref="stadtasg-places-266">Ergaw</placeName> versamblet, der euer beschedigtenn
+<lb n="17"/>burger halben ain fürbitlich schreibenn bey
+<lb n="18"/>disem botten mitgeschickt, welcher gestaldt
+<lb n="19"/>dieselben aber inn irer fürstlichen gnaden abwesen
+<lb n="20"/>von unns hinwider beanntwortet worden, solchs
+<lb n="21"/>sennden wir euch ab innligender abschrifft zuver
+<lb break="no" n="22"/>nemmen, welchs wir euch inn antwort
+<lb n="23"/>freuntlicher maynunng nit wolten verhaltenn.
+<lb n="24"/>Unnd seindt euch zu freuntlichen diensten wohl
+<lb n="25"/>genaigt. Datum den <origDate when="1557-08-18">XVIII augusti
+<lb n="26"/>anno etc. LVIIo</origDate>.
+<lb n="27"/>Unsers gnedigen herren marggraff
+<lb n="28"/><persName ref="stadtasg-actors-630" role="issuer">Georg Friderichs zu Brandenburg</persName>
+<lb n="29"/>verordnethe rethe im haus <origPlace ref="stadtasg-places-512">Onolzbach</origPlace>.
+<pb facs="StadtASG_Missive_765_2004.JPG" n="2"/>
+<pb facs="StadtASG_Missive_765_2009.JPG" n="3"/>
+<pb facs="StadtASG_Missive_765_2010.JPG" n="4"/>
+<lb n="30"/>Denn erbarn weisen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister
+<lb n="31"/>unnd rathe zu sannt Gallen</orgName> unsern
+<lb n="32"/>gutten freunden.
+</p>
+        </body>
+    </text>
+</TEI>

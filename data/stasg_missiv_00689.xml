@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00689">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 689</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_689_1657/1660</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Zürich wenden sich an Bürgermeister und Rat zu St. Gallen in den Erbangelegenheiten des verstorbenen St. Galler Bürgers Hans Wick. Die Erben, die in Zürich wohnhaft sind, bitten darum, die Anhörung vor dem St. Galler Rat, die auf den Sonntag, 20. Juli angesetzt wurde, auf den Sonntag, 3. August zu verschieben, da der Vogt von Kyburg, Italhans Domeisen, Bürger zu Zürich, der für diese Verhandlung laut der Erben dabei sein müsse, wegen anderen Geschäften verhindert sei. Sollte das Datum nicht passen, bitten sie um die Mitteilung eines anderen Tages mit dem Zeiger dieses Briefes.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+<keywords>
+    <term ref="stadtasg-keywords-21">Rechtshilfe</term>
+    <term ref="stadtasg-keywords-5">Erbe</term>
+    <term ref="stadtasg-keywords-149">Rechtstag</term>
+    <term ref="stadtasg-keywords-61">Terminverschiebung</term>
+    <term ref="stadtasg-keywords-263">Vogt</term>
+    <term ref="stadtasg-keywords-237">Rechtsanspruch</term>
+    <term ref="stadtasg-keywords-9">Bote</term>
+    <term ref="stadtasg-keywords-345">Zeiger</term>
+    <term ref="stadtasg-keywords-495">Hab und Gut</term>
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName>                    <date>1550-07-17</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-05-12</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_689_1657.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig diennst unnd alles guots
+<lb n="2"/>zuovor from fürsichtig wyß innsonnders guotenn
+<lb n="3"/>fründ unnd gethrüwen liebenn eydtgnossenn.
+<lb n="4"/>Nachdem wir üch kürtzlich hievor uff üwer ge
+<lb break="no" n="5"/>than schrybenn von wegen üwers burgers
+<lb n="6"/><persName ref="stadtasg-actors-1376">Hanns Wicken</persName> seligen verlassnen hab unnd guots
+<lb n="7"/>geschribenn, das sin, des <persName ref="stadtasg-actors-1376">Wicken</persName>, erbenn, so allhie
+<lb n="8"/>inn unnser statt wonnhafft sind, uff <date when="1550-07-20">sonntag vor
+<lb n="9"/>Jacobi, ist der zwentzigist tag dis wärennden monats
+<lb n="10"/>iuly</date>, vor üch zesin unnd ir ansprach eroffnen,
+<lb n="11"/>sind daruf sy, die ietz gemelten erbenn, vor unns
+<lb n="12"/>erschinen unnd angetzeigt, das unnser burger
+<lb n="13"/>unnd vogt zuo <placeName ref="stadtasg-places-180">Kyburg</placeName> <persName ref="stadtasg-actors-1306">Ytelhanns Thumysen</persName>,
+<lb n="14"/>welliches sy irs erachtenns zuo diser sach ganntz
+<lb n="15"/>nottürfftig, diser zyt dermassen mit geschäfften
+<lb n="16"/>beladen, das im mit inen hinuf zekomen nit
+<lb n="17"/>moglich, mit früntlicher pitt üch zebitten und
+<lb n="18"/>antzesuochen, den angesetzten tag untz uff <date when="1550-08-03">sonntag,
+<lb n="19"/>den dritten tag augusti</date> nechstkünfftig zuo er
+<lb break="no" n="20"/>strecken unnd zuo verlenngern, damit sy gefasst
+<lb n="21"/>vor üch erschinen möchten. Unnd
+<lb n="22"/>so dann unns die sach dermaassen ansicht, das
+<lb n="23"/>sy wol unntz uff obgemelten tag ein vertzug haben,
+<lb n="24"/>lanngt an üch unnser früntlich pitt, ir wellennt
+<lb n="25"/>söllicher hanndlung bis uff berürten <date when="1550-08-03">dritten tag
+<lb n="26"/>augusti</date> ein ufschub unnd vertzug geben. Alßdann
+<lb n="27"/>werdennt die unnsern one fälen (wils gott)
+<lb n="28"/>nit uß beliben. Unnd üch inn semlichem
+<lb n="29"/>unnd annderm nach unnserm verthruwenn
+<lb n="30"/>gegen inen dermaassen bewysen, das sy spüren
+<lb n="31"/>mögen unnser fürschrifft genossen haben, stat
+<lb n="32"/>umb üch früntlich zuo verdiennen. Wa
+<lb n="33"/>aber üch diser tag nit annemlich, mogen ir ein
+<lb n="34"/>andern benemmen unnd zoügern dis brieffs
+<lb n="35"/>antzeigen. Datum den <origDate when="1550-07-17">XVII iuly
+<lb n="36"/>anno etc. L</origDate>.
+<lb n="37"/><orgName ref="stadtasg-actors-503" role="issuer">Burgermeyster unnd rath
+<lb n="38"/>der statt Zürich</orgName>.
+<pb facs="StadtASG_Missive_689_1658.JPG" n="2"/>
+<pb facs="StadtASG_Missive_689_1659.JPG" n="3"/>
+<pb facs="StadtASG_Missive_689_1660.JPG" n="4"/>
+<lb n="39"/>Den frommen fürsichtigenn unnd wysenn
+<lb n="40"/><orgName ref="stadtasg-actors-148" role="recipient">buorgermeyster und rath der statt zuo
+<lb n="41"/>sannt Gallenn</orgName> unnsern innsonnders
+<lb n="42"/>guoten fründen unnd gethrüwen lieben
+<lb n="43"/>eydtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00685">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 685</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+                <date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Entwurf aus der Hand des Stadtschreibers Thomas Fechter. Zur Sache siehe auch Missive Nr. <ref target="stasg_missiv_00384">384</ref>. Kontext: Eine offizielle staatliche Beziehung zwischen England und der Alten Eidgenossenschaft gab es unter Eduard VI. nicht – kein Bündnis, keine diplomatische Vertretung. Die eigentliche Verbindung lief über das reformierte Glaubensnetzwerk. Heinrich Bullinger in Zürich korrespondierte direkt mit Eduard VI., widmete ihm seine beiden Schriften "Dekaden" und sein "Hausbuch", welches nach 1550 in grosser Stückzahl in England gedruckt und verbreitet wurde – weit mehr als Calvins Werke. Diese Verbindung war der zentrale Kanal, über den schweizerisch-reformiertes Gedankengut nach England gelangte. Deutsche Übersetzung: Dem durchlauchtigsten Edward, dem sechsten dieses Namens, durch Gottes Gnade König von England, Frankreich und Irland, Verteidiger des Glaubens und höchstem Oberhaupt auf Erden der anglikanischen und irischen Kirche, unserem gnädigsten und achtenswertesten Herrn, zum Gruss mit untertänigster Empfehlung. Übersetzung: Durchlauchtigster König und achtenswertester Fürst, uns hat im Namen eurer königlichen Majestät an diesem selben Tag, an dem dieser Brief aufgesetzt wurde, der edle und gelehrte Mann, Herr Christopher Mont, Botschafter, ausgeführt, welches Wohlwollen eure königliche Majestät uns und dem gesamten Gemeinwesen unserer Stadt St. Gallen stetig entgegenbringt und in Zukunft entgegenbringen wird, nicht nur aus Zuneigung wegen der Zugehörigkeit zur Eidgenossenschaft, sondern auch im Hinblick auf die wahre christliche Religion, welche eure ruhmreiche Majestät einträchtig mit uns zusammen verehrt und beschützt, aus welchem Grund er auch den anderen christlichen Städten unserer Eidgenossenschaft weiterhin sein besonderes Wohlwollen erweist, und uns aus diesem Grund ersucht, uns von niemandem gegen das Reich eurer Majestät und das Wohl des Reiches aufreizen und aufbringen [685_1640] zu lassen, sondern nicht davon abzulassen, eure Majestät als gemeinsamen Teilhaber der reineren Religion zu ehren und zu achten. Diese seine Ausführung hat er mit dem Beglaubigungsschreiben eurer Majestät (welches wir mit der gebührenden Ehre und Hochachtung entgegengenommen haben) deutlich und offenkundig bekräftigt. Da wir nun schon seit vielen Jahren jenen reinen Glauben an Christus und die mit eurer Majestät übereinstimmende Religion bekennen und mit Gottes Hilfe auch künftig bekennen werden, versichern wir eurer durchlauchtigsten Majestät, dass wir in zukünftigen rechtmässigen Beratungen oder anderen ehrenhaften Zusammenkünften, an welchen über Glaubensfragen verhandelt werden soll, in allem nach Kräften dafür besorgt sein werden, dass die Religion eurer Majestät in gleicher Weise wie die unsrige geachtet und ihrer Würde gemäss geschützt und bewahrt wird. Dass auch eure Majestät nicht anders handeln wird, davon sind wir vollständig überzeugt. Was ferner die Kriegsunruhen anbelangt, haben wir den vorgenannten Botschafter eurer Majestät folgendermassen beschieden, nämlich dass wir von keinerlei Unternehmung oder Plan, euer Reich anzugreifen oder zu überfallen, irgendwelche Kenntnis haben, und wir hoffen ganz und gar, dass es niemanden in unserer Eidgenossenschaft gibt, der irgendwie das Verlangen hegt oder hegen wird, in die Ländereien im Besitz eurer Majestät einzufallen. Wenn aber (was Gott verhüten möge) etwas dergleichen von irgendwelchen Menschen angeraten werden sollte, sind wir willens, unverzüglich mit unseren Bundesgenossen zusammenzutreten, und wir werden in eben dieser Angelegenheit nichts anderes beschliessen, als was das Ansehen unseres Standes und unseres Amtes sowie die Würde des Reichs eurer Majestät erfordern, denn wir sind von Herzen willig und bereit, eurer Majestät dienstbar und gefällig zu sein. Wir bitten unseren Herrn im Himmel durch seinen Sohn Jesus Christus, dass er uns in seiner Gnade eure Majestät lange heil und gesund erhalte und bewahre. Amen. Gegeben zu St. Gallen, den sechsten Tag des Dezember im Jahr der Geburt unseres Erretters 1549 Euer durchlauchtigster Majestät ergebenste Diener. Bürgermeister und Rat der Stadt St. Gallen</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_685_1639/1642</idno>
+                        <!--<idno type="archival">StadtASG/1/6/685</idno>-->
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Entwurf eines Antwortschreibens von Bürgermeister und Rat zu St. Gallen an König Eduard VI. Tudor von England. Dieser hatte zuvor seinem Gesandten Christopher Mont eine Vollmacht für Verhandlungen mit den protestantischen Ständen und zugewandten Orten der Eidgenossenschaft erteilt. In der Anwort bestätigen die St.Galler die Ankunft Christoper Monts und versichern dem englischen König ihre Verbundenheit im Glauben. Auf die Frage hin, ob die Eidgenossen militärisch gegen englischen Besitz vorgehen wollten, antworten die St.Galler, dass ihnen davon nichts bekannt sei und sie Eduard jederzeit informieren würden, sobald sich daran etwas ändern sollte.</p>            </abstract>
+            <langUsage>
+                <language ident='lat'>Lateinisch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-281">Entwurf</term>
+<term ref="stadtasg-keywords-12">Gesandter</term>
+<term ref="stadtasg-keywords-283">Vollmacht</term>
+<term ref="stadtasg-keywords-363">Reformation</term>
+<term ref="stadtasg-keywords-366">Religion</term>
+<term ref="stadtasg-keywords-347">Majestät</term>
+<term ref="stadtasg-keywords-183">König</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-547">Evangelisch</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- Absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName>   <placeName ref="stadtasg-places-38">St. Gallen</placeName>                <date>1549-12-05</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="stadtasg-actors-1363">Eduard VI.</persName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName> <persName>Stefan Sonderegger</persName>                 <date>2026-11-23</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-25</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_685_1639.JPG" n="1" />
+<p>
+<lb n="1" />Illustrissimo dei gracia <persName ref="stadtasg-actors-1363" role="recipient">Evvardo huius nominis sexto</persName> <placeName ref="stadtasg-places-376">Anglie</placeName>, <placeName ref="stadtasg-places-131">Francie</placeName>,
+<lb n="2" /><placeName ref="stadtasg-places-478">Hibernieque</placeName> regi, fidei defensori et anglicane
+<lb n="3" />hiberniceque ecclesie supremo in terris capiti, domino
+<lb n="4" />nostro graciosissimo observandissimoque
+<lb n="5" />salutem cum subiectissima recommen
+<lb break="no" n="6" />dacione. Illustrissime rex et prin
+<lb break="no" n="7" />ceps observantissime exposuit nobis
+<lb n="8" />regie maiestatis vestre nomine hoc ipso
+<lb n="9" />die, quo he litere nostre date sunt,
+<lb n="10" />nobilis et eruditus vir dominus <persName ref="stadtasg-actors-1365">Cri
+<lb break="no" n="11" />stofferus Mont</persName>, ambasiator, quanta
+<lb n="12" />benivolencia regia vestra mayestas
+<lb n="13" />erga nos et urbis nostre <placeName ref="stadtasg-places-38">Sangallen
+<lb break="no" n="14" />sis</placeName> universam rem publicam pro
+<lb break="no" n="15" />sequator et inposterum prosecutura
+<lb n="16" />sit, non solum <orgName ref="stadtasg-actors-750">Helvetici</orgName> nominis
+<lb n="17" />amore sed etiam intuitu religionis
+<lb n="18" />vere Cristiane quam inclita <!--m durchgestrichen--> ma
+<lb break="no" n="19" />iestas vestra pari nobiscum consensu
+<lb n="20" />colat et tueatur, quo nomine et aliis
+<lb n="21" /><orgName ref="stadtasg-actors-750">Helvetie</orgName> nostre cristianis urbibus
+<lb n="22" />egregie bene velle pergat, et eo
+<lb n="23" />nomine petat ne nos ab ullis ad
+<lb break="no" n="24" />versum vestre maiestatis regnum et
+<lb n="25" />regni salutem incitari commoverique
+<pb facs="StadtASG_Missive_685_1640.JPG" n="2" />
+<lb n="26" />sineremus sed eandem maiestatem
+<lb n="27" />vestram tanquam consortem religionis
+<lb n="28" />purioris colere et observare non
+<lb n="29" />desineremus. Quam quidem suam
+<lb n="30" />narrationem literis vestre maiestatis
+<lb n="31" />credentialibus (quas eo honore
+<lb n="32" />et reverentia qua decuit exce
+<lb break="no" n="33" />pimus) plane et evidenter coro
+<lb break="no" n="34" />boravit. Quia vero multis iam ab
+<lb n="35" />annis puram illam fidem Cristi et
+<lb n="36" />consentaniam vestre maiestatis reli
+<lb break="no" n="37" />gionem profitemur et iuvante domino
+<lb n="38" />in posterum professuri sumus fidem
+<lb n="39" />facimus serenissime mayestati
+<lb n="40" />vestre, nos in futuris legittimis
+<lb n="41" />consiliis aut aliis honestis con
+<lb break="no" n="42" />ventibus, in quibus de religione
+<lb n="43" />deliberandum sit, omnia ista pro nostra
+<lb n="44" />virili sic curaturos esse
+<lb n="45" />ut et vestre maiestatis religio et
+<lb n="46" />nostra uno in loco et ea defensione,
+<lb n="47" />qua digna est, habeantur et manu
+<lb n="48" />teneantur quod quidem et vestram
+<lb n="49" />mayestatem multo magis facturam
+<lb n="50" />esse pro certo nobis persuademus.
+<lb n="51" />Deinde quod ad motus bellicos
+<lb n="52" />attinet prefato
+<pb facs="StadtASG_Missive_685_1641.JPG" n="3" />
+<lb n="53" />mayestatis vestre ambasiatori talem ad
+<lb n="54" />modum respondimus, videlicet de nullo
+<lb n="55" />motu consilione regni vestri invadendi
+<lb n="56" />vel affligendi ullo modo nobis constare
+<lb n="57" />et plane speramus, neminem
+<lb n="58" />in nostra <orgName ref="stadtasg-actors-750">Helvetia</orgName> fore qui de terris
+<lb n="59" />mayestatis vestre propriis invadendis
+<lb n="60" />ullum animum conceperit vel con
+<lb break="no" n="61" />cepturus sit, si vero (quod deus
+<lb n="62" />avertet) tale quiddam ullorum homi
+<lb break="no" n="63" />num sugestione postularetur, hoc animo
+<lb n="64" />sumus uti quam primum cum aliis nostris
+<lb n="65" />confederatis conveniemus, de ea
+<lb n="66" />ipsa re non aliud
+<lb n="67" />consulemus quam quod honestas ordinis et pro
+<lb break="no" n="68" />fessionis nostre, et regni sere
+<lb break="no" n="69" />nissime mayestatis vestre dignitas postulabunt,
+<lb n="70" />nam ad inserviendum et gratificandum
+<lb n="71" />mayestati vestre sumus ex animo
+<lb n="72" />prompti et parati. Dominum nostrum in
+<lb n="73" />excelsis per filium suum Jhesum precantes quo ma
+<lb break="no" n="74" />iestatem vestram diu nobis salvam
+<lb n="75" />et incolumem servare tuerique
+<lb n="76" />dignetur amen. Date sunt
+<lb n="77" /><origPlace ref="stadtasg-places-38">Sangalli</origPlace> <origDate when="1549-12-05">sexto die
+<lb n="78" />decembris anno nativitatis
+<lb n="79" />servatoris nostri M D xxxxix</origDate>
+<lb n="80" />Serenissime maye
+<lb break="no" n="81" />statis vestre deditissimi
+<lb n="82" />servitores
+<lb n="83" /><orgName ref="stadtasg-actors-148" role="issuer">Consules senatusque urbis
+<lb n="84" />Sangallensis</orgName>.
+<pb facs="StadtASG_Missive_685_1642.JPG" n="4" />
+<lb n="85" />Des künigs von <placeName ref="stadtasg-places-376">Engellands</placeName> bottschafft
+<lb n="86" />fürtrag an <orgName ref="stadtasg-actors-148">burgermaister und rathe zu sannt
+<lb n="87" />Gallen</orgName> und daruf ain antwurt, alles
+<lb n="88" />in latin anno <Date when="1549-12-05">1549 uf 5 tag decem
+<lb break="no" n="89" />bre</Date>.
+</p>
+        </body>
+    </text>
+</TEI>

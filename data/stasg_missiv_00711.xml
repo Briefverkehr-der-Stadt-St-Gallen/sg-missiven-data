@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00711">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 711</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Kontext: Auslöser ist der Einfall von Truppen unter Kurfürst Moritz von Sachsen ins Bodenseegebiet.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_711_1749/1750</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Hans Jakob von Landau, Ritter, Laux von Reischach, Vogt zu Bregenz, und Hans Joachim von Laubenberg zu Altlaubenberg bitten Bürgermeister und Rat zu St. Gallen um Asyl im Hause der von Watts für ihre Kinder und Ehefrauen, bis die Kriegsgefahr wieder vorbei ist. Sie bitten um eine Antwort mit diesem Boten.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-269">Kind</term>
+                    <term ref="stadtasg-keywords-298">Tochter</term>
+                    <term ref="stadtasg-keywords-297">Ehefrau</term>
+                    <term ref="stadtasg-keywords-214">Krieg</term>
+                    <term ref="stadtasg-keywords-445">Asyl</term>
+                    <term ref="stadtasg-keywords-240">Ritter</term>
+                    <term ref="stadtasg-keywords-263">Vogt</term>      
+                    <term ref="stadtasg-keywords-217">Antwort</term>
+                    <term ref="stadtasg-keywords-620">Herberge</term>          
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1401">Hans Jakob von Landau</persName><persName ref="stadtasg-actors-1386">Laux von Reischach</persName><persName ref="stadtasg-actors-1402">Hans Joachim von Laubenberg</persName><placeName ref="stadtasg-places-60">Bregenz</placeName>                    <date>1552-05-24</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-20</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_711_1749.JPG" n="1"/>
+<p>
+<lb n="1"/>Ernvesst fürsichtig ersam unnd waiß lieb unnd guette
+<lb n="2"/>froundt. Wir geben euch froundtlicher guetter maynung
+<lb n="3"/>zuvernemen, das in ansechung diser vor augen schweb
+<lb break="no" n="4"/>ennden beschwärlichen lauff ich, <persName ref="stadtasg-actors-1401" role="issuer">Hannß Jacob von Landaw</persName>,
+<lb n="5"/>ritter, zway meine enich dochterle, dergleichen ich,
+<lb n="6"/><persName ref="stadtasg-actors-1386" role="issuer">Laux von Reischach</persName>, vogt zu <placeName ref="stadtasg-places-60">Bregentz</placeName>, unnd <persName ref="stadtasg-actors-1402" role="issuer">Hannß
+<lb n="7"/>Joachem von Loubenberg zu Altenloubenberg</persName>, wir beid
+<lb n="8"/>unnsere eeliche hausfrauen unnd khinder gesynnet diser
+<lb n="9"/>zeit von merer rue wegen guetter vertraulicher mayn
+<lb break="no" n="10"/>ung ain zeitlanng, biß sich dise khriegßemberung zu
+<lb n="11"/>merer sicherhait wenndet, das ob got wil, bald be
+<lb break="no" n="12"/>schechen wirdet, in eur stat in denen <orgName ref="stadtasg-actors-1403">von Wat</orgName> be
+<lb break="no" n="13"/>hausung mit eurm willen zuthun. Hierauf
+<lb n="14"/>ist an euch unser ganntz froundtlichs bittlichs an
+<lb break="no" n="15"/>synen, ir wellen uns zu froundtlichem gefallen
+<lb n="16"/>gemelte hausfrauen unnd khinder daselbs einkhummen
+<lb n="17"/>iren phening zeran lassen, dann ir haben selber zu
+<lb break="no" n="18"/>gedennckhen, das yment unsere hausfrauen unnd
+<lb n="19"/>khindern in ainer offnen herberg zuzeren etwas be
+<lb break="no" n="20"/>schwärlichen unnd unkhumenlich. Solhes wellen wir
+<lb n="21"/>sampt und sunder in gleichem und merem, wo es
+<lb n="22"/>sich begeb, froundtlich umb euch verdiennen unnd
+<lb n="23"/>in allem guotten nit vergessen. Wir verhoffen auch,
+<lb n="24"/>es werde nit lanng weren. Wilfarliche antwurt bei
+<lb n="25"/>disem potten bittende. Datum <origPlace ref="stadtasg-places-60">Bregentz</origPlace> den <origDate when="1552-05-24">24 tag
+<lb n="26"/>may anno etc. LII</origDate>.
+<lb n="27"/><persName ref="stadtasg-actors-1401" role="issuer">H.J. von Landaw</persName>
+<lb n="28"/><persName ref="stadtasg-actors-1386" role="issuer">Laux von Reyschach</persName> etc.
+<lb n="29"/><persName ref="stadtasg-actors-1402" role="issuer">Hans Jocham von Loubenberg</persName>.
+<pb facs="StadtASG_Missive_711_1750.JPG" n="2"/>
+<lb n="30"/>Den ernvesten fürsichtigen ersamen unnd
+<lb n="31"/>weisen <orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd rath der stat
+<lb n="32"/>sannt Gallen</orgName> unnsern lieben unnd guetten
+<lb n="33"/>freunden.
+</p>
+        </body>
+    </text>
+</TEI>

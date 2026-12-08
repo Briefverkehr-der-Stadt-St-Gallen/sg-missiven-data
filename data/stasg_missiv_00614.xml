@@ -43,7 +43,7 @@
             <correspDesc>
                 <correspAction type="sent">
                     <!-- absender kann natuerlich auch mit orgName getaggt sein -->
-                    <persName ref="stadtasg-actors-1217" cert="medium">Johann Nöthlich</persName><placeName ref="stadtasg-places-421">Wettingen</placeName>                    <date>1542-01-17</date>
+                    <persName ref="stadtasg-actors-1217" cert="medium">Johann Nöthlich</persName>                   <date>1542-01-17</date>
                 </correspAction>
                 <correspAction type="received">
                     <persName ref="stadtasg-actors-1218">Johannes Studer</persName>                </correspAction>

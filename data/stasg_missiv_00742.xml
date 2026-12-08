@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00742">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 742</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Die erwähnte <ref target="stasg_missiv_00742-suppl-01">Beilage</ref> ist vorhanden.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_742_1887/1894</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+            <msDesc n="1" type="supplement"><msIdentifier><idno>StadtASG Missive_742_1887/1894</idno><altIdentifier type="filename"><idno>stasg_missiv_00742-suppl-01.xml</idno></altIdentifier></msIdentifier></msDesc> 
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Stadtamman und Rat zu Bregenz übersenden Bürgermeister und Rat zu St. Gallen in einer Beilage die Zeugenaussage des Hans Ebner, Kupferschmied an der Leiblach in der Pfarrei Bregenz, in der Sache Jakob Kummerer gegen Jakob Preisig, beide Bürger zu St. Gallen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-337">Zeugenaussagen</term>
+                    <term ref="stadtasg-keywords-387">Zunftmeister</term>
+                    <term ref="stadtasg-keywords-22">Konflikt</term>
+                    <term ref="stadtasg-keywords-24">Klage</term>
+                    <term ref="stadtasg-keywords-444">Kläger</term>
+                    <term ref="stadtasg-keywords-557">Sekretsiegel</term>
+                    <term ref="stadtasg-keywords-27">Eid</term>
+                    <term ref="stadtasg-keywords-388">Pfarrei</term>
+                    <term ref="stadtasg-keywords-604">Beilage</term>
+                    <term ref="stadtasg-keywords-93">Mündlich</term>
+                    <term ref="stadtasg-keywords-351">Handwerk</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-521">Ammann und Rat zu Bregenz</orgName><placeName ref="stadtasg-places-60">Bregenz</placeName>                    <date>1555-03-05</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-18</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_742_1887.JPG" n="1"/>
+<p>
+<lb n="1"/>Fürsichtig ersam weys eure <ex cert="medium">edle</ex> <ex cert="medium">erenveste</ex> <ex cert="medium">wyshait</ex> seyen unnser freundtlich willig
+<lb n="2"/>diennst alzeit zuvor besonnder lieb herrn unnd freundt. Wir
+<lb n="3"/>haben inn sachhen unnd rechtvertigung vor eure <ex cert="medium">edle</ex> <ex cert="medium">erenveste</ex> <ex cert="medium">wyshait</ex> zwischn
+<lb n="4"/><persName ref="stadtasg-actors-1470">Jacoben Khummerern</persName> chlag ains unnd <persName ref="stadtasg-actors-1471">Jacoben Preysinng</persName>,
+<lb n="5"/>baid eurer <ex cert="medium">edle</ex> <ex cert="medium">erenveste</ex> <ex cert="medium">wyshait</ex> purgern, anntwurtern annderstails noch uner
+<lb break="no" n="6"/>örtert schwebennd auff gedachts <persName ref="stadtasg-actors-1470">Jacoben Khummerers</persName> unns fürge
+<lb break="no" n="7"/>prachten unnd mit eurer <ex cert="medium">edle</ex> <ex cert="medium">erenveste</ex> <ex cert="medium">wyshait</ex> statt auffgedruckhtem secreth
+<lb n="8"/>innsigl aussgeganngnen compaßbriefe unnd durch seinen
+<lb n="9"/>fürsprechen weitter mundtlich fürgeprachte chlag unnd hanndlung,
+<lb n="10"/>eiliche reden, so fürganngen sein solten, welche bechlagter
+<lb n="11"/><persName ref="stadtasg-actors-1471">Preisinng</persName> aber vernainndt, belanngendt an <persName ref="stadtasg-actors-1472">Hannsen
+<lb n="12"/>Ebnern</persName>, den ihungen, khupfferschmidt an der <placeName ref="stadtasg-places-510">Lewblach</placeName> in der
+<lb n="13"/>pfarr <placeName ref="stadtasg-places-60">Bregenntz</placeName> gesessen, für unns citiert unnd hervordert
+<lb n="14"/>unnd denselben in peysein <persName ref="stadtasg-actors-1471">Jacoben Preisyngs</persName>, so dann auch
+<lb n="15"/>hiegegenwirtig gewesst, unnd wieobsteet chlegers chlag
+<lb n="16"/>widerfechten sich auch der fragstunds verzigen beaydigt unnd
+<lb n="17"/>inne <persName ref="stadtasg-actors-1472">Ebnern</persName> volgennds nach vleyssiger erinnerung seines
+<lb n="18"/>der sachhen halben gethanen ayds auff beruerten commpaßbriefe
+<lb n="19"/>unnd weitter für geprachte hanndlung vleissig verhörn
+<lb n="20"/>unnd sein sag ordennlich beschreiben lassen, wie eure <ex cert="medium">edle</ex>
+<lb n="21"/><ex cert="medium">erenveste</ex> <ex cert="medium">wyshait</ex> dann solche gezeugsag, so wir ir verschlossen zuosennden,
+<lb n="22"/>hier innen zuvernemen haben. Dann dem
+<lb n="23"/>rechten schulldige fürderung unnd eurer <ex cert="medium">edle</ex> <ex cert="medium">erenveste</ex> <ex cert="medium">wyshait</ex> fründt
+<lb n="24"/>unnd nachpeurliche lieb unnd diennst zuerzaigen sein wir
+<lb n="25"/>gannz willig unnd genaigt. Geben und mit gemainem
+<lb n="26"/>statt <origPlace ref="stadtasg-places-60">Bregenntz</origPlace> aignem secreth innsigel, doch uns
+<lb n="27"/>gemeiner statt in allem one schaden
+<lb n="28"/>beschlossen unnd gefertigt auff <origDate when="1555-03-05">dienstag nach dem
+<pb facs="StadtASG_Missive_742_1888.JPG" n="2"/>
+<lb n="29"/>sonntag invocavit anno etc. XV h<ex cert="medium">undert</ex> unnd im fünff
+<lb break="no" n="30"/>unndfünffzegisten</origDate>.
+<lb n="31"/><orgName ref="stadtasg-actors-521" role="issuer">Stattamman unnd rathe
+<lb n="32"/>zuo Bregenntz</orgName>.
+<pb facs="StadtASG_Missive_742_1893.JPG" n="3"/>
+<pb facs="StadtASG_Missive_742_1894.JPG" n="4"/>
+<lb n="33"/>Den fürsichtigen ersamen unnd weysen vesten <orgName ref="stadtasg-actors-148" role="recipient">burgermaister
+<lb n="34"/>unnd rathe der statt sannt Gallen</orgName> unnsern besonndern liebn
+<lb n="35"/>heren gutten freunden unnd nachpaurn.
+</p>
+        </body>
+    </text>
+</TEI>

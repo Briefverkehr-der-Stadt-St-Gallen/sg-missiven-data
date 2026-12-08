@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00763">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 763</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00737">737</ref>, <ref target="stasg_missiv_00772">772</ref> und <ref target="stasg_missiv_00830">830</ref>.</p></note></notesStmt>         <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_763_1995/1998</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Hugo XVI., Graf zu Montfort und Rothenfels, Herr zu Tettnang und Langenargen, schreibt erneut Bürgermeister und Rat zu St. Gallen im Namen seines Untertans Niklaus Beck. Dieser versucht Restforderungen gegenüber der St. Galler Bürgerin Magdalena Haag, der Witwe Schlappritzis, vor dem St. Galler Stadtgericht durchzusetzen. Da Niklaus Beck arm und verschuldet sei und zudem Kinder zu versorgen habe, bittet der Graf darum, seine Forderung zu unterstützen, da ansonsten seine Familie und Kinder leiden würden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-296">Stadtgericht</term>
+<term ref="stadtasg-keywords-20">Bürgschaft</term>
+<term ref="stadtasg-keywords-13">Schulden</term>
+<term ref="stadtasg-keywords-278">Graf</term>
+<term ref="stadtasg-keywords-123">Untertan</term>    
+<term ref="stadtasg-keywords-269">Kind</term>
+<term ref="stadtasg-keywords-461">Armut</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>            </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1441">Hugo XVI. von Montfort-Rothenfels</persName>                    <date>1557-06-21</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-17</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_763_1995.JPG" n="1"/>
+<p>
+<lb n="1"/><persName ref="stadtasg-actors-1441" role="issuer">Haug graff zuo Montfort unnd Rotten
+<lb break="no" n="2"/>vels herr zu Tettnang und Argen etc.</persName>
+<lb n="3"/>Unsern freüntlichen gruss zuovor ernvest ersam weis
+<lb n="4"/>besunder lieben unnd guoten nachpuren. Wass unser under
+<lb break="no" n="5"/>than <persName ref="stadtasg-actors-1444">Clauss Begkh</persName> für ain gerichtz handlung gegen und
+<lb n="6"/>wider ewer bürgerin<note>Gemeint ist <persName ref="stadtasg-actors-1443">Magdalena Haag</persName>.</note>, des <persName ref="stadtasg-actors-1442">Schlapperizinß</persName> hausfrauwen,
+<lb n="7"/>vor eüch unnd ewerm statgericht geviert, haben ir eüch
+<lb n="8"/>noch woll zuoberichten. Nun werden wir von ime ver
+<lb break="no" n="9"/>stendigt, das noch etwas überigs, so gelich woll die ihe
+<lb break="no" n="10"/>nigen, so die urtell im fürsezt bezalt, vorhanden sein
+<lb n="11"/>mocht, unnd umb erlangung desselben ime an eüch mit
+<lb n="12"/>fürschrifft zuerschießen underthänig gebeten. Dieweil
+<lb n="13"/>nun gedachter <persName ref="stadtasg-actors-1444">Clauss Begkh</persName> nichts als vil armer klainer
+<lb n="14"/>kinder hatt unnd also one allen sein nutz und geniess
+<lb n="15"/>hinder disser bürgschafft komen und so er solche suma
+<lb n="16"/>an ainiche widergeltung bezaln muss, er sein weib und
+<lb n="17"/>kinder inn das ellend ziechenn. Derhalbenn und auss er
+<lb break="no" n="18"/>zeltem ursachen ist abermals unser genedigss ansinen
+<lb n="19"/>und begern an eüch, ir welt, wo iendert müglich, auf
+<lb n="20"/>mitel unnd weg gedencken, darmit gedachtem <persName ref="stadtasg-actors-1444">Clauss
+<lb n="21"/>Begkem</persName> leidenliche hilff hierinnen bewissen werd.
+<lb n="22"/>Darann erzaigen ir dem almechtigen ain angenem
+<lb n="23"/>werckh und sind wir dass umb eüch zuerwidern woll
+<lb n="24"/>gesint. Datum den <origDate when="1557-06-21">21 tag iunii anno etc. 57</origDate>.
+<pb facs="StadtASG_Missive_763_1996.JPG" n="2"/>
+<pb facs="StadtASG_Missive_763_1997.JPG" n="3"/>
+<pb facs="StadtASG_Missive_763_1998.JPG" n="4"/>
+<lb n="25"/>Den ernvesten ersamen und weisen unsern besond
+<lb break="no" n="26"/>ern lieben <orgName ref="stadtasg-actors-148" role="recipient">burgermaister und ratt der statt sant
+<lb n="27"/>Gallen</orgName>.
+</p>
+        </body>
+    </text>
+</TEI>

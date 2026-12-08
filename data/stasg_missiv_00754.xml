@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00754">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 754</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Kanzleivermerke am Ende der Missive. Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00755">755</ref>, <ref target="stasg_missiv_00759">759</ref>, <ref target="stasg_missiv_00760">760</ref>, <ref target="stasg_missiv_00764">764</ref> sowie <ref target="stasg_missiv_00765">765</ref> und <ref target="stasg_missiv_00769">769</ref> mit Beilagen.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_754_1959/1962</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Georg Friedrich I., Markgraf von Brandenburg-Ansbach, versichert Statthalter und Rat zu St. Gallen, dass er den von sechs Reitern ausgeübten landfriedensbrüchigen Überfall auf einen St. Galler Kaufmann bei Gunzenhausen weiter verfolgen und die flüchtigen Räuber nach der Halsgerichtsordnung bestrafen wolle. Dem geschädigten Kaufmann solle dann wenn möglich seine geraubte Ware zurückerstattet werden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-236">Raub</term>
+                    <term ref="stadtasg-keywords-443">Landfriedensbruch</term>
+                    <term ref="stadtasg-keywords-395">Landfrieden</term>
+                    <term ref="stadtasg-keywords-75">Angriff</term>
+                    <term ref="stadtasg-keywords-668">Überfall</term>
+                    <term ref="stadtasg-keywords-180">Kaufmann</term>
+                    <term ref="stadtasg-keywords-409">Markgraf</term>
+                    <term ref="stadtasg-keywords-446">Fürstentum</term>
+                    <term ref="stadtasg-keywords-316">Obrigkeit</term>
+                    <term ref="stadtasg-keywords-345">Zeiger</term>
+                    <term ref="stadtasg-keywords-660">Halsgerichtsordnung</term> 
+                    <term ref="stadtasg-keywords-473">Eile</term>
+                    <term ref="stadtasg-keywords-107">Strafe</term>
+                    <term ref="stadtasg-keywords-217">Antwort</term>            
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-630">Georg Friedrich I. von Brandenburg-Ansbach</persName><placeName ref="stadtasg-places-512">Ansbach</placeName>                    <date>1556-08-21</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-629">Statthalter und Rat zu St. Gallen</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_754_1959.JPG" n="1"/>
+<p>
+<lb n="1"/>Von gottes gnaden <persName ref="stadtasg-actors-630" role="issuer">Georg Friderich
+<lb n="2"/>marggraff zu Branndenburg</persName> etc.
+<lb n="3"/>Unsern gunstlichen grues zuvor lieben besondern.
+<lb n="4"/>Dess was von euch dess angriffs unnd nahm halben,
+<lb n="5"/>so einem euerm kauffman, auch zaigern diss brieffs,
+<lb n="6"/>ungeuerlich ain meil wegs von unnser statt
+<lb n="7"/><placeName ref="stadtasg-places-513">Gunzenhausen</placeName> von sechs reuttern unversehens
+<lb n="8"/>begegnet, izo unnderthenig geschriben unnd
+<lb n="9"/>gebetten worden, haben wir gnedig
+<lb n="10"/>angehört unnd als solchs lanndfriedbrüchige
+<lb n="11"/>unnd hochstreffliche unthatten unnd nahm anfangs
+<lb n="12"/>inn eil an unns gelannget der ihenigen halben,
+<lb n="13"/>so dadurch umb das ire kommen, nicht allein
+<lb n="14"/>gnedig midtleidlich vernommen, sonndern
+<lb n="15"/>nachdem wir ob solchen unnd dergleichen plack
+<lb break="no" n="16"/>ereyen unnd raubereyen höchstes misfallen tragen,
+<lb n="17"/>als bald den thettern und raubern, ob die
+<lb n="18"/>inn unnserm fürstenthumb obrigkait unnd
+<lb n="19"/>gebiet hetten mugen betretten unnd nider
+<lb n="20"/>geworffen auch zuverhafft gebracht werden
+<lb n="21"/>mögen mit allem vleis nachstellen unnd
+<lb n="22"/>nachtrachten, auch derhalben bei andern herrschafften
+<lb n="23"/>kundtschafft unnd erfahrung nemen lassenn.
+<lb n="24"/>Als sich aber dieselben ungezweivelt mit ganzer
+<lb n="25"/>eyl als bald inn der anrainenden herschafften
+<lb n="26"/>obrigkait, wie dann nach gelegenhait der malstatt,
+<lb n="27"/>so solcher angriff unnd nahm geshehen, leidtlich hett
+<lb n="28"/>gesehenn mugen, gethon unnd gewenndet, hat
+<lb n="29"/>solchs dazumal unnd gleichwohl seithero uber für
+<lb break="no" n="30"/>gewennden vleis nicht geshehen mugen, unnd
+<pb facs="StadtASG_Missive_754_1960.JPG" n="2"/>
+<lb n="31"/>nachdem wir biss zu abwenndung solcher plackereyen
+<lb n="32"/>unnd raubereyen immer dienstlich unnd fürtreglich
+<lb n="33"/>an unns nichts muglichs erwinden zulassenn, sonder
+<lb n="34"/>gnedig genaigt, so wöllen wir mit allem
+<lb n="35"/>vleis noch weitter bestellung unnd nachforschung
+<lb n="36"/>haben lassen, damit die thetter nochmals
+<lb n="37"/>erkundiget, unnd wo die inn unnser obrigkait
+<lb n="38"/>anzutreffen, zuverhafft gebracht unnd auch
+<lb n="39"/>fürtter zu verdienter unnd verschuldter straff,
+<lb n="40"/>wie sich solchs unnsers fürstenthumbs refor
+<lb break="no" n="41"/>mation unnd halssgerichtsordnung nach gebürt,
+<lb n="42"/>angehalltenn unnd dann auch wo
+<lb n="43"/>müglich den beschedigten kauffleutten das
+<lb n="44"/>irig widerumb vergnugt unnd erlegt werden
+<lb n="45"/>müge. Solchs wolten wir euch,
+<lb n="46"/>denen wir mit gnaden genaigt, in antwort
+<lb n="47"/>nicht verhallten. Datum <origPlace ref="stadtasg-places-512">Onolzbach</origPlace>,
+<lb n="48"/>den <origDate when="1556-08-21">XXI. augusti anno etc. LVI</origDate>.
+<pb facs="StadtASG_Missive_754_1961.JPG" n="3"/>
+<pb facs="StadtASG_Missive_754_1962.JPG" n="4"/>
+<lb n="49"/>Unsern lieben besonndern den verordneten
+<lb n="50"/><orgName ref="stadtasg-actors-629" role="recipient">statthalltern unnd rethen der statt zu sannt Gallen</orgName>.
+</p>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00681">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 681</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_681_1625/1628</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu St. Gallen schreiben in Eile an Altbürgermeister Dr. Joachim von Watt, Heinrich Locher, Lienhard Keller und Ludwig Zimmermann, st. gallische Räte und Sendboten an der eidgenössischen Tagsatzung zu Baden, um Ihnen Instruktionen und die Vollmacht zur Bundeserneuerung mit Frankreich zu geben. Der Schultheiss und Stadtschreiber von Solothurn seien gestern Abend mit den neuen, von den sieben Orten bereits besiegelten Bündnisurkunden in St. Gallen angekommen und würden die St. Galler auffordern, ebenfalls zu siegeln, was Freiburg auch noch tun werde. Nach einer Sitzung des kleinen Rates am Morgen um sechs Uhr sowie einer gemeinsamen von kleinem und grossem Rat nach 12 Uhr, und nachdem auch der Abt gesiegelt habe, hat sich die Stadt St. Gallen entschlossen, das Bündnis ebenfalls zu besiegeln.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+<keywords>
+    <term ref="stadtasg-keywords-520">Bündnis</term>
+    <term ref="stadtasg-keywords-39">Vertrag</term>
+    <term ref="stadtasg-keywords-342">Pension</term>
+    <term ref="stadtasg-keywords-127">Geld</term>
+    <term ref="stadtasg-keywords-364">Tagsatzung</term>
+    <term ref="stadtasg-keywords-526">Ratsbote</term>
+    <term ref="stadtasg-keywords-283">Vollmacht</term>
+    <term ref="stadtasg-keywords-33">Befehl</term>
+    <term ref="stadtasg-keywords-368">Schultheiss</term>
+    <term ref="stadtasg-keywords-159">Stadtschreiber</term>
+    <term ref="stadtasg-keywords-56">Urkunde</term>
+    <term ref="stadtasg-keywords-557">Sekretsiegel</term>
+    <term ref="stadtasg-keywords-131">Versammlung</term>
+    <term ref="stadtasg-keywords-201">Abt</term>
+    <term ref="stadtasg-keywords-165">Altbürgermeister</term>
+    <term ref="stadtasg-keywords-314">Anwalt</term>
+    <term ref="stadtasg-keywords-183">König</term>
+    <term ref="stadtasg-keywords-347">Majestät</term>
+    <term ref="stadtasg-keywords-473">Eile</term>
+    <term ref="stadtasg-keywords-9">Bote</term>
+    <term ref="stadtasg-keywords-527">Vater</term>
+    <term ref="stadtasg-keywords-217">Antwort</term>
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38" evidence="external">St. Gallen</placeName>                    <date>1549-06-30</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="stadtasg-actors-1203">Joachim von Watt</persName>  <persName ref="stadtasg-actors-795">Heinrich Locher</persName> <persName ref="stadtasg-actors-1368">Lienhard Keller</persName> <persName ref="stadtasg-actors-1369">Ludwig Zimmermann</persName>  <placeName ref="stadtasg-places-53">Baden</placeName>            </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-05-05</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_681_1625.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnsern früntlichen gruoß und alles guots zuovor hoch
+<lb break="no" n="2"/>gelert fromm fürsichtig und wyß sonders getrüwen
+<lb n="3"/>lieben ratsfründ. Eß hatt sich <date when="1549-06-29">gestrigs tags</date>
+<lb n="4"/>uff den abent unversehner sach zuotragen,
+<lb n="5"/>das herr <orgName ref="stadtasg-actors-944">schulthaiß und stattschreiber von
+<lb n="6"/>Soloturn</orgName> mit den nüwen uffgerichten verai
+<lb break="no" n="7"/>nigung briefen alhar kommen sind und be
+<lb break="no" n="8"/>gert, dieweil die <orgName ref="stadtasg-actors-1124">7 ort</orgName> gesiglet habind und
+<lb n="9"/><placeName ref="stadtasg-places-197">Fryburg</placeName> och siglen werde, das wyr gemai
+<lb break="no" n="10"/>ner unser statt insigell auch an die brief
+<lb n="11"/>hengken wellenn. Uff sölichs habenn wyr
+<lb n="12"/>am morgen umb 6 ur ain klinen rath
+<lb n="13"/>gehalten und dannethin nach mittag umb
+<lb n="14"/>12 ur clain und groß rath. Und nach
+<lb n="15"/>dem dann darzwüschen der abt<note>Gemeint ist Abt <persName ref="stadtasg-actors-1271">Diethelm Blarer von Wartensee</persName>.</note> sin in
+<lb break="no" n="16"/>sigell och an die brief gehengkt, ist vil und
+<lb n="17"/>mangerlay gerett und geraten worden
+<lb n="18"/>und zuoletst mit merer hand für das best
+<lb n="19"/>angesehen, nach dem wyr vormals
+<lb n="20"/>zuo ettlichen tagen zuo <placeName ref="stadtasg-places-49">Soloturn</placeName> gehalten
+<lb n="21"/>und sunst mit des künigs<note>Gemeint ist der französische König <persName ref="stadtasg-actors-752">Heinrich II.</persName>.</note> anwelten, och
+<lb n="22"/>her <persName ref="stadtasg-actors-1366">Hansen Wunderlich</persName> und den schulthais
+<lb break="no" n="23"/>sen<note>Gemeint ist wohl Schultheiss <persName ref="stadtasg-actors-1351">Hans Bircher</persName>.</note> zuo <placeName ref="stadtasg-places-69">Lucern</placeName> werben und uns zuo guotem
+<lb n="24"/>tail mercken lassen, wann der <persName ref="stadtasg-actors-752">künig</persName> 
+<lb n="25"/>uns das gebe, wie vornaherr sin vatter
+<lb n="26"/>künig <persName ref="stadtasg-actors-490">Francist</persName> uns geben hab, das wyr
+<pb facs="StadtASG_Missive_681_1626.JPG" n="2"/>
+<lb n="27"/>inn die verainigung och gen wellenn und och
+<lb n="28"/>darzwüschenn zuom dickern mal inn rethen
+<lb n="29"/>geredt worden, wann uns die 400 fran
+<lb break="no" n="30"/>cken gleich nit zuogsagt wurdenn, wel
+<lb break="no" n="31"/>tend wyr uns dannocht von gmainen
+<lb n="32"/>aidtgnossen nit söndern. Daruf wyr
+<lb n="33"/>üch lut ewer instruction gewalt geben,
+<lb n="34"/>weitter mit des <persName ref="stadtasg-actors-752">künigs</persName> anwelten ze
+<lb break="no" n="35"/>handlen etc. Und uff sölichs dieweil
+<lb n="36"/>dann an statt zuo <placeName ref="stadtasg-places-38">sant Gallen</placeName> in bei
+<lb break="no" n="37"/>den briefen gemeldet ist, deßglichen
+<lb n="38"/>der mertail deren orthen, mit denen
+<lb n="39"/>wyr in pündtnus sind, inn die veraini
+<lb break="no" n="40"/>gung gangen, dero sigell an den briefen
+<lb n="41"/>hanget und och wyr in uns selbs kain
+<lb n="42"/>anders können finden, dann das wyr
+<lb n="43"/>nit ussen blyben, sonder zuoletst och
+<lb n="44"/>inn die verainigung gon wurdenn,
+<lb n="45"/>das wyr gleich ietz unser sigell an
+<lb n="46"/>die brief hancktind, als dann och ge
+<lb break="no" n="47"/>schehen ist. Doch so habenn wyr
+<lb n="48"/>dem <orgName ref="stadtasg-actors-944">schulthaissen und stattschreiber
+<lb n="49"/>zuo Soloturn</orgName> lassen anzaigen, was
+<lb n="50"/>uns antwordt worden durch schult
+<lb break="no" n="51"/>haissen <persName ref="stadtasg-actors-1367">Hugen von Lucern</persName> und andern,
+<lb n="52"/>aber gegen inen niemandt genamset,
+<pb facs="StadtASG_Missive_681_1627.JPG" n="3"/>
+<lb n="53"/>och was ir in bevelch habind und mit des <persName ref="stadtasg-actors-752">künigs</persName>
+<lb n="54"/>anwelten handlen werdenn, und also uff
+<lb n="55"/>sölich zuosagen und vertruwen und nit
+<lb n="56"/>anders wellenn wyr siglen. Deß
+<lb break="no" n="57"/>halb ob ir gleich nichzit möchtind erlangen,
+<lb n="58"/>hett uns dannocht für das best wellen
+<lb n="59"/>ansehen, das gelt nit anzuosehen, sonder
+<lb n="60"/>zuo besiglen. Das habenn wyr üch
+<lb n="61"/>also nit wellen verhalten, sonder by
+<lb n="62"/>diserm unserm aignen botten in yl
+<lb n="63"/>zuo berichten, damit ir witter ze
+<lb break="no" n="64"/>handlen wissend. Datum den <origDate when="1549-06-30">letsten
+<lb n="65"/>tag iunii umb 6 ur nach mittag
+<lb n="66"/>anno 1549</origDate>.
+<lb n="67"/><orgName ref="stadtasg-actors-148" role="issuer">Burgermaister clain und
+<lb n="68"/>groß reth der statt zuo
+<lb n="69"/>sant Gallen</orgName>.
+<pb facs="StadtASG_Missive_681_1628.JPG" n="4"/>
+<lb n="70"/>Den hochgelert frommen fürsichtigen und
+<lb n="71"/>wyßen herrn <persName ref="stadtasg-actors-1203" role="recipient">Joachimen von Watt</persName>,
+<lb n="72"/>doctor, unserm alten burgermai
+<lb break="no" n="73"/>ster, <persName ref="stadtasg-actors-795" role="recipient">Hainrichen Locher</persName>, <persName ref="stadtasg-actors-1368" role="recipient">Lienharten
+<lb n="74"/>Keller</persName> und <persName ref="stadtasg-actors-1369" role="recipient">Ludwigen Zimberman</persName>,
+<lb n="75"/>unnsern getrüwen lieben rats
+<lb break="no" n="76"/>fründen und sendtbotten ietz zuo
+<lb n="77"/><placeName ref="stadtasg-places-53">Baden</placeName> in <placeName ref="stadtasg-places-266">Ergöw</placeName>.
+</p>
+        </body>
+    </text>
+</TEI>

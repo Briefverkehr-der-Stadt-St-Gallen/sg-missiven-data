@@ -101,7 +101,7 @@
 <pb facs="StadtASG_Missive_533_1088.JPG" n="2"/>
 <lb n="28"/>Den fürsichtigen wisen <persName ref="stadtasg-actors-1012" role="recipient">Johann Schenncklin</persName> unnserm burger
 <lb break="no" n="29"/>maister und <persName ref="stadtasg-actors-669" role="recipient">Lienhart Mertzen</persName>, des richs vogt, ietz uff dem tag
-<lb n="30"/>zue <origPlace ref="stadtasg-places-53">Baden</origPlace> unnsernn liebenn und guoten fründen.
+<lb n="30"/>zue <placeName ref="stadtasg-places-53">Baden</placeName> unnsernn liebenn und guoten fründen.
 </p>
         </body>
     </text>

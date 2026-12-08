@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00682">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 682</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_682_1629/1632</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Kempten bitten Bürgermeister und Rat zu St. Gallen erneut um Unterstützung bei der Abwicklung des Erbvollzugs ihres Bürgers Jodokus Gretler am Eigentum seines verstorbenen Vetters Georg Kobler. Die Witwe des Verstorbenen erhebe unrechtmässig Anspruch auf das Erbe und verzögere die Abwicklung, indem sie die Angelegenheit vor den kleinen und grossen Rat gezogen habe. Sie bitten um die Festlegung eines Verhandlungstages für beide Parteien, den sie Gretler mitteilen werden.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+<keywords>
+    <term ref="stadtasg-keywords-21">Rechtshilfe</term>
+    <term ref="stadtasg-keywords-5">Erbe</term>
+    <term ref="stadtasg-keywords-307">Erbstreit</term>
+    <term ref="stadtasg-keywords-177">Witwe</term>
+    <term ref="stadtasg-keywords-386">Vetter</term>
+    <term ref="stadtasg-keywords-411">Testament</term>
+    <term ref="stadtasg-keywords-251">Stadtrecht</term>
+    <term ref="stadtasg-keywords-296">Stadtgericht</term>
+    <term ref="stadtasg-keywords-25">Gericht</term>
+    <term ref="stadtasg-keywords-149">Rechtstag</term>
+    <term ref="stadtasg-keywords-59">Frist</term>
+    <term ref="stadtasg-keywords-112">Bürgerrecht</term>
+    <term ref="stadtasg-keywords-316">Obrigkeit</term>
+    <term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+    <term ref="stadtasg-keywords-15">Unterstützung</term>
+    <term ref="stadtasg-keywords-149">Rechtstag</term>
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-533">Bürgermeister und Rat zu Kempten</orgName>                    <date>1549-09-25</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-05-05</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_682_1629.JPG" n="1"/>
+<p>
+<lb n="1"/>Fürsichtig ersam weiß ewer fürsichtig
+<lb n="2"/>weißhait sein unnser freündtlich willig dienst
+<lb n="3"/>zuvor besonnder lieb und gut freundt. Unser
+<lb n="4"/>lieber mitburger <persName ref="stadtasg-actors-1370">Joß Gretler</persName> hatt unns
+<lb n="5"/>zuverstan geben, das er der fürschrifft, der
+<lb n="6"/>wir im verschinner zeitt auff sein diemüettig
+<lb n="7"/>gesinen zu einziechung seines erbfals, der im
+<lb n="8"/>von weilund irem mitburger <persName ref="stadtasg-actors-1371">Gergen Kobler</persName>,
+<lb n="9"/>seinem vetter seligen, zugefallen, an euer fürsichtig weißhait
+<lb n="10"/>mitgethailt zu der pillichait empfindtlich unnd
+<lb n="11"/>wol genossen hab. Derhalben wir uns
+<lb n="12"/>neben ime gegen derselben euer fürsichtig weißhait ganntz
+<lb n="13"/>freündtlich unnd diennstlich bedancken, erpietten
+<lb n="14"/>uns inn dergleichen unnd anndern fellen,
+<lb n="15"/>war inn wir khönden, sollichs umb euer fürsichtig weißhait
+<lb n="16"/>guttwillig zuverdienen, so würdets er,
+<lb n="17"/><persName ref="stadtasg-actors-1370">Gretler</persName>, als euer fürsichtig weißhait aller burger auch nit
+<lb n="18"/>zuovergeßen söllen. Unnd geben euer fürsichtig weißhait
+<lb n="19"/>weitter zuerkennen, das uns vorgenannter
+<lb n="20"/>unnser burger <persName ref="stadtasg-actors-1370">Joß Gretler</persName>verer bericht,
+<lb n="21"/>wie sich zwischen eegemelts seins vetters seligen
+<lb n="22"/>gelaßner witfrawen, im unnd seinen miterben
+<lb n="23"/>von wegen euer fürsichtig weißhait ordnung und statt
+<lb n="24"/>rechtens nach ettwas mißverstands hallte,
+<lb n="25"/>unnd wiewol seins erachtens derselben
+<lb n="26"/>euer fürsichtig weißhait statuta, als nemblich so ainer ir
+<pb facs="StadtASG_Missive_682_1630.JPG" n="2"/>
+<lb n="27"/>mitburger ane elich leibs erben on testiert
+<lb n="28"/>abstierbt, dz seine verlaßne hab unnd güetter
+<lb n="29"/>an seine nechste freündt unnd nit sein weib
+<lb n="30"/>erblich fallen, auch inn monnats frist mit der
+<lb n="31"/>einsatzung execution beschechen soll han, inen
+<lb n="32"/>selbs liquidiert ganntz lauter unnd clar
+<lb n="33"/>unnd kains disputierens bedirffth, hett doch
+<lb n="34"/>die wittib (seins gedenkens) allain die sachen
+<lb n="35"/>zuvorweilen, den hanndel erst für ain klainen
+<lb n="36"/>unnd grossen rath gezogen. Nach dem sich
+<lb n="37"/>aber die sachen eben lang suspendiern und
+<lb n="38"/>verlenngern wölt, hatt er unns
+<lb n="39"/>darauff abermal als sein oberkait umb
+<lb n="40"/>unnser fürderung gepetten, gutter hoffnung
+<lb n="41"/>deren wie vor wider gönnstlich unnd wol
+<lb n="42"/>zugeniessen. Dieweill wir dann
+<lb n="43"/>besonnder lieb unnd gutt freündt den
+<lb n="44"/>obgenannten unnsernn burger <persName ref="stadtasg-actors-1370">Josen
+<lb n="45"/>Gretler</persName> nit annderst vermerckenn,
+<lb n="46"/>dann das er nit mer beger, weder bei euer fürsichtig weißhait
+<lb n="47"/>loblichem stattrechten und altem herkomen
+<lb n="48"/>gehandthapt zu werden, so glanngt
+<lb n="49"/>demnach an euer fürsichtig weißhait abermals unnser
+<lb n="50"/>freündtlich und vleissig pitt, sy wöllen
+<lb n="51"/>zum eehiesten es mit fuogenn sein mag
+<pb facs="StadtASG_Missive_682_1631.JPG" n="3"/>
+<lb n="52"/>den partheyen ain tag ernennen und ver
+<lb break="no" n="53"/>kinden, dann den unnsern bey irn statuten,
+<lb n="54"/>gwonhaiten und altem herkomen handthaben,
+<lb n="55"/>ime zu dem ihenigen, das im vonn gott
+<lb n="56"/>und der pillichait zugehört, verholffen sein,
+<lb n="57"/>damit er on lenngern auffzug mit geringestem
+<lb n="58"/>costen zuo dem seinen komen unnd diser unser
+<lb n="59"/>fürschrifft empfindtlich gnossen zu haben, spiren
+<lb n="60"/>mög. Das wöllen wir neben im zu sampt
+<lb n="61"/>der pillichait freündtlich und guttwillig
+<lb n="62"/>zuverdienen haben, unnd mag euer fürsichtig weißhait
+<lb n="63"/>uns die tagsatzung schrifftlich entdecken,
+<lb n="64"/>wöllen wir sy dem unnsern annzaigen,
+<lb n="65"/>damit er diselben zubesuchen unnd sich
+<lb n="66"/>darnach zu gerichten wisse. Datum
+<lb n="67"/><origDate when="1549-09-25">25 semptembris anno etc. 49no</origDate>.
+<lb n="68"/><orgName ref="stadtasg-actors-533" role="issuer">Burgermaister und rath
+<lb n="69"/>der statt Kempten</orgName>.
+<pb facs="StadtASG_Missive_682_1632.JPG" n="4"/>
+<lb n="70"/>Den fürsichtigen ersamen und weisen
+<lb n="71"/><orgName ref="stadtasg-actors-148" role="recipient">burgermaister und rathe der statt
+<lb n="72"/>Santgallen</orgName> unnsern besonndernn
+<lb n="73"/>liebenn unnd gutten fründen.
+</p>
+        </body>
+    </text>
+</TEI>

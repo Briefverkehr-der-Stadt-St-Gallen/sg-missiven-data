@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00779">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 779</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Zur Sache siehe auch die Missive Nr. <ref target="stasg_missiv_00771">771</ref>.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_779_2067/2070</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Zürich schreiben an Bürgermeister und Rat zu St. Gallen wegen der Schmähschrift des St. Galler Schuhmacherknechts Ulrich Fierer gegen den Sohn des Zürcher Bürgers und Ratsdieners Felix Walder. Fierer sollte sich gemäss eines Schreibens vom 6. Oktober vor einem Zürcher Gericht verantworten. Nun schreiben die Zürcher, dass Walder und sein Sohn bereit wären, vor dem St. Galler Gericht zu erscheinen, damit der Fall möglichst rasch erledigt werde. Die Zürcher bitten die St. Galler um Unterstützung.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-535">Schmähschrift</term>
+ <term ref="stadtasg-keywords-45">Schmähung</term>
+<term ref="stadtasg-keywords-24">Klage</term>
+<term ref="stadtasg-keywords-25">Gericht</term>
+<term ref="stadtasg-keywords-217">Antwort</term>
+<term ref="stadtasg-keywords-124">Knecht</term>
+<term ref="stadtasg-keywords-175">Sohn</term>
+<term ref="stadtasg-keywords-410">Schuhmacher</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-351">Handwerk</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName>                    <date>1558-05-12</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-08</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_779_2067.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig dientst sampt was wir eeren
+<lb n="2"/>liebs unnd guotz vermögent zuovor fromm fürsichtig wyß
+<lb n="3"/>besonnders guot fründt unnd getrüw lieb eydtgnossen.
+<lb n="4"/>Nachdem wir üch inn <date when="1557-10-06">verschinnem iar den sechsten octobris</date>
+<lb n="5"/>uff anrueffen unnsers getrüwen lieben burger und raaths
+<lb n="6"/>diener <persName ref="stadtasg-actors-1502">Felixen Walders</persName> innammen synes <persName ref="stadtasg-actors-1503">suns</persName> zuogeschri
+<lb break="no" n="7"/>ben unnd begert, das ir <persName ref="stadtasg-actors-1504">Uolrichen Fierer</persName>, den schuoch
+<lb break="no" n="8"/>knächt, inn üwer statt dienende, von syner schannd unnd
+<lb n="9"/>trouwgeschrifften wegen, die derselb ussgestossen, dahin
+<lb n="10"/>wysen, das er den unnseren umb das, so er von im uss
+<lb break="no" n="11"/>geben oder an inn zuo sprächen zuo haben vermeinte,
+<lb n="12"/>fürderlich alhie vor unns, synem ordenlichen gricht recht
+<lb break="no" n="13"/>lich besuochen alda im der unnser anntwurt geben welte etc.
+<lb n="14"/>Uff söllich unnser schryben habent wir von üch ein ant
+<lb break="no" n="15"/>wurt empfanngen, deren wir unnd der unnser träffen
+<lb break="no" n="16"/>lich wol benuegig unnd zefriden. Damitt und aber
+<lb n="17"/>unnser bürger von dem schuochknecht diser sachen halb
+<lb n="18"/>zuo gebürlichem usstrag unnd ruowen komme und söllicher
+<lb n="19"/>schmachgschrifften überhept werde, ist obgenannter
+<lb n="20"/>unnser lieber burger sampt synem sun willens, den
+<lb n="21"/><persName ref="stadtasg-actors-1504">Fierer</persName> vor üch der gebür nach rechtlich zuo beclagen, mitt
+<lb n="22"/>bitt, wir welten inen harzuo unnser fürgschrifft, deren sy
+<lb n="23"/>wol zuogeniessen verhofften, günstlich mitheylen, diewyl
+<lb n="24"/>dann wir mängklichen zuo der billigkeit zefürderen sonnders
+<lb n="25"/>geneigt. So lanngt an üch unnser getrüw lieb
+<lb n="26"/>eydtgnossen unnser früntlich bitt, ir wellint den
+<lb n="27"/>unnseren wegen unnd wider den schuochknecht by üch
+<lb n="28"/>fürderlich unnd unverzogen gebürlich recht ergaan lassen
+<lb n="29"/>unnd üch harinn dermaaß erzeigen unnd halten, das
+<lb n="30"/>sy gespüren unnd unns ruemen mögint, diß unnsers für
+<lb break="no" n="31"/>bittlichen schrybens wol genossen unnd inen das zuo guotem
+<lb n="32"/>erschossen habe. Söllichs umb üch unnd die üwern
+<lb n="33"/>inn glychem zuo erwideren unnd zuo beschulden, sinnd wir
+<lb n="34"/>guotwillig. Datum den <origDate when="1558-05-12">XII meygens anno etc. LVIII</origDate>.
+<lb n="35"/><orgName ref="stadtasg-actors-503" role="issuer">Burgermeister und rath
+<lb n="36"/>der statt Zürich</orgName>.
+<pb facs="StadtASG_Missive_779_2068.JPG" n="2"/>
+<pb facs="StadtASG_Missive_779_2069.jpg" n="3"/>
+<pb facs="StadtASG_Missive_779_2070.jpg" n="4"/>
+<lb n="37"/>Den frommen fürsichtigen wysen <orgName ref="stadtasg-actors-148" role="recipient">burger
+<lb break="no" n="38"/>meister unnd rath der statt sannct Gallen</orgName>
+<lb n="39"/>unnsern besonnders guoten fründen unnd getrüwen
+<lb n="40"/>lieben eydtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

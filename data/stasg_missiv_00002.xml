@@ -46,7 +46,7 @@
             <correspDesc>
                 <correspAction type="sent">
                     <persName ref="stadtasg-actors-4">Rudolf Wingarter</persName>
-                    
+                    <placeName ref="stadtasg-places-33">Lichtensteig</placeName>
                     <date>1418-06-06</date>
                 </correspAction>
                 <correspAction type="received">
@@ -71,8 +71,7 @@
         <body>
             <pb facs="StadtASG_Missive_2_3.JPG" n="1"/>
             <p>
-                <lb n="1"/>Min willigen flissig dienst vor lieber burgermaister und rat<note>Gemeint
-                    sind <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName>.</note>. Es <lb n="2"/>hat <persName ref="stadtasg-actors-109">Anna Eterlin</persName> ab der wis für mich braht, wie das <lb n="3"/>si ain rehti
+                <lb n="1"/>Min willigen flissig dienst vor lieber burgermaister und rat. Es <lb n="2"/>hat <persName ref="stadtasg-actors-109">Anna Eterlin</persName> ab der wis für mich braht, wie das <lb n="3"/>si ain rehti
                 elichy swoester gehebt haby, die nie von ir getailt haby, <lb n="4"/>die aber nu
                 laider von todes wegen by üch abgestorben sige. Da bitt ich <lb n="5"/>üch ernstlich
                 von mins herren wegen, dz ir so wol wellent tuon und diser <lb n="6"/>obgenanten

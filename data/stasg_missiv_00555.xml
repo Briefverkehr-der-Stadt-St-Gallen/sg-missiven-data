@@ -42,7 +42,7 @@
             <correspDesc>
                 <correspAction type="sent">
                     <!-- absender kann natuerlich auch mit orgName getaggt sein -->
-                    <orgName ref="stadtasg-actors-534">Eidgenössische Räte</orgName>                    <date>1525-07-06</date>
+                    <orgName ref="stadtasg-actors-534">Eidgenössische Räte</orgName>      <placeName ref="stadtasg-places-53">Baden</placeName>              <date>1525-07-06</date>
                 </correspAction>
                 <correspAction type="received">
                     <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
@@ -80,7 +80,7 @@
 <lb n="13"/>unnd wo ir inn mogent betreffen, das ir inn gefenncklich annemenn unnd
 <lb n="14"/>umb sinen meineyd unnd sölich uncristanlich predigenn nach sinem ver
 <lb break="no" n="15"/>dienenn straffenn. Das wellent wir umb üch unnser getrüw eydgnossen ver
-<lb break="no" n="16"/>dienenn. Datum unnd mit des frommen wysen <persName ref="stadtasg-actors-1148">Uolrich Dürlers</persName>, des rats zuo <placeName ref="stadtasg-places-70">Ury</placeName>
+<lb break="no" n="16"/>dienenn. Datum unnd mit des frommen wysen <persName ref="stadtasg-actors-1148" role="testis">Uolrich Dürlers</persName>, des rats zuo <placeName ref="stadtasg-places-70">Ury</placeName>
 <lb n="17"/>unnser lanndtvogt zuo <placeName ref="stadtasg-places-53">Baden</placeName> insigel in unnser aller namenn besiglet <origDate when="1525-07-06">dornstag
 <lb n="18"/>nach Uolrici anno etc. XXVo</origDate>.
 <lb n="19"/><orgName ref="stadtasg-actors-534" role="issuer">Von stett und landen gemeiner

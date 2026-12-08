@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00766-suppl-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 766 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Beilage zur Missive Nr. <ref target="stasg_missiv_00766">766</ref>.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_766_2013/2014</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Abschrift eines von Rottweil eingegangenen Berichts. Der Freiherr Niklaus von Bollweiler, ehemaliger Hauptmann zu Konstanz, habe im Namen der römisch-königlichen Majestät den Befehl, zwischen Radolfzell und Bohlingen zwanzig Fähnlein Landsknechte anzunehmen und diese zu Horb am Neckar, vier Meilen von Rottweil gelegen, zu mustern. Die Werbung sei bereits im Gang. Man vermute, die Truppen seien für den Einsatz in Ungarn gegen die Türken bestimmt, doch bestehe darüber noch keine Gewissheit.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+   <term ref="stadtasg-keywords-489">Zeitung</term>
+<term ref="stadtasg-keywords-214">Krieg</term>
+<term ref="stadtasg-keywords-324">Freiherr</term>
+<term ref="stadtasg-keywords-502">Landsknecht</term>
+<term ref="stadtasg-keywords-447">Musterung</term>
+<term ref="stadtasg-keywords-183">König</term>
+<term ref="stadtasg-keywords-347">Majestät</term>  
+<term ref="stadtasg-keywords-474">Hauptmann</term>
+<term ref="stadtasg-keywords-487">Bericht</term>              </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503" evidence="external">Bürgermeister und Rat zu Zürich</orgName>                    <date>1557-08-26</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148" evidence="external">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-07</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+<p>
+<pb facs="StadtASG_Missive_766_2013.JPG" n="1"/>
+<lb n="1"/>Uns ist uff <origDate when="1557-08-26">hütt</origDate> datum ein schryben von üwern unnd unnseren gethrüwen
+<lb n="2"/>lieben eydtgnossen von <placeName ref="stadtasg-places-158">Rotwyl</placeName> zuokommen des innhalts, wie sy bericht,
+<lb n="3"/>das herr <persName ref="stadtasg-actors-1379">Niclous Fryherr zuo Bollwyler</persName>, der ettwan houptman zuo
+<lb n="4"/><placeName ref="stadtasg-places-7">Costantz</placeName> gewesen, innammen der römischen küniglichen mayestät<note>Gemeint ist König <persName ref="stadtasg-actors-1185">Ferdinand I.</persName>.</note> zu <placeName ref="stadtasg-places-36">Zell</placeName> unnd <placeName ref="stadtasg-places-501">Bollingen</placeName>
+<lb n="5"/>zwenzig fenndlin lanndtsknecht annemme unnd zuo <placeName ref="stadtasg-places-154">Harb, einer
+<lb n="6"/>statt am Negker</placeName>, vier mil wegs von <placeName ref="stadtasg-places-158">Rotwyl</placeName> gelegen, zuo mustern
+<lb n="7"/>bevelch habe, wie dann der louff der selbigen sich schon erzeiget
+<lb n="8"/>unnd anfacht. Wiewol nun die sag, das dise knecht uff <placeName ref="stadtasg-places-41">Hungern</placeName>
+<lb n="9"/>wider den türcken zugepruchen, die löuff aber hin unnd
+<lb n="10"/>wider dennocht beschwärlich unnd noch zur zyt niemand, wo hinuß
+<lb n="11"/>eigentlich wüssen mag etc., so haben wir üch söllichs gethrüwer
+<lb n="12"/>eydtgnössischer wolmeynung nit wellen verhalten etc.
+<pb facs="StadtASG_Missive_766_2014.JPG" n="2"/>
+
+</p>
+        </body>
+    </text>
+</TEI>

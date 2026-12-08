@@ -55,7 +55,7 @@
                     <date>1444-09-04</date>
                 </correspAction>
                 <correspAction type="received">
-                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>
+                    <orgName ref="stadtasg-actors-148" evidence="external">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>
                 </correspAction>
             </correspDesc>
         </profileDesc>
@@ -83,7 +83,7 @@
                 mit ernst vlißig, ob ir ihtz gewisses <lb n="6"/>davon vernomen haben ald noch
                 hinfür vernemen werdent, dz ir <lb n="7"/>uns denn dz yetz und hienach allweg uff
                 unser costung verschriben <lb n="8"/>wissen. Dz begern wir mit willen umm üch ze
-                beschulden und <lb n="9"/>ze verdienen. Datum ut in littera. <lb n="10"/><orgName ref="stadtasg-actors-511">Magister civium et consules <lb n="11"/>oppidi
+                beschulden und <lb n="9"/>ze verdienen. Datum ut in littera. <lb n="10"/><orgName ref="stadtasg-actors-511" role="issuer">Magister civium et consules <lb n="11"/>oppidi
                     Lindagensis</orgName>. <pb facs="StadtASG_Missive_177_356.JPG" n="2"/>
             </p>
         </body>

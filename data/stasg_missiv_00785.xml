@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00785">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 785</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_785_2091/2092</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Anna Ulin, Witwe von Caspar Schlappritzi, teilt Bürgermeister und Rat zu St. Gallen mit, dass sie das St. Galler Bürgerrecht aufgeben will, da sie in Ravensburg wohnhaft sei und da ihre Verwandten habe. Als Zeugen und Vogt weist sie ihren Bruder, Philipp Ulin, Arzt in Ravensburg, und den dortigen Stadtammann, Anton Mayenberg, der den Brief besiegelt, aus. Sie bittet um eine schriftliche Antwort.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-112">Bürgerrecht</term>
+<term ref="stadtasg-keywords-177">Witwe</term>
+<term ref="stadtasg-keywords-269">Kind</term>
+<term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+<term ref="stadtasg-keywords-270">Vormundschaft</term>
+<term ref="stadtasg-keywords-336">Zeuge</term>
+<term ref="stadtasg-keywords-630">Bruder</term>
+<term ref="stadtasg-keywords-263">Vogt</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1517">Anna Ulin</persName>      <placeName ref="stadtasg-places-77">Ravensburg</placeName>              <date>1558-08-13</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-10-05</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_785_2091.JPG" n="1"/>
+<p>
+<lb n="1"/>Den ernvesten fürsichtigen ersamen unnd weysen herrnn <orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd rathe der
+<lb n="2"/>statt sant Gallen</orgName> meinen günstigen herrn empeuth ich <persName ref="stadtasg-actors-1517" role="issuer">Anna Ulini</persName>, weylundt <persName ref="stadtasg-actors-1518">Caspar
+<lb n="3"/>Schlaprützins</persName> seligen nachgelassne eeliche wittib, diser zeit wonhafft zu <placeName ref="stadtasg-places-77">Ravenspurg</placeName>, mein
+<lb n="4"/>gepurendt willig dienst zuvor unnd darbey zuvernemmen. Nachdem ich von gedachtem
+<lb n="5"/>meinem eelichen lieben hausswürt heer das burgerrecht bey ewer ernvest fürsichtig
+<lb n="6"/>ersam weysshait erlangt unnd bissher gehapt, mich aber diser zeit niergend anderstwo dann
+<lb n="7"/>alhie bey meinen pluotsfreunden unnd verwantten zuerhaltten waiss, so will ich in
+<lb n="8"/>crafft diss meins offnen brieffs neben danckhsagung mir unnd meinen kindern hievor
+<lb n="9"/>unnd bissher bewissner guthaten ewer ernvest fürsichtig ersam weysshait angeregt
+<lb n="10"/>mein burgerrecht für mein person hiemit auffgegeben unnd auffgeschriben, mich
+<lb n="11"/>auch darbey erbotten haben, so ich ewer ernvest fürsichtig ersam weysshait darneben
+<lb n="12"/>unnd darbey, was zuthun schuldig, dasselbig wie sich gepürt, willigclich zuerstatten mit demiet
+<lb break="no" n="13"/>ciger unnd dienstlicher bitt sollich auffgeben dess burgerrechten dermassen von mir gün
+<lb break="no" n="14"/>stigclich anzunemmen unnd mich sampt meinen kindern sonst in günstigem bevelch zu haben.
+<lb n="15"/>Das sollen unnd wöllenn wier umb ewer ernvest fürsichtig ersam weisshait
+<lb n="16"/>gepürender weyse gutwillig unnd unvertrossen zuverdyennen berait sein, ewer ernvest
+<lb n="17"/>fürsichtig ersam weysshait derhalben umb schriftliche antwurt pittende in urkundt
+<lb n="18"/>diss brieffs, der von mein unnd auch dess würdigen unnd hochgelerten herrn <persName ref="stadtasg-actors-1519">Philips
+<lb n="19"/>Ulins</persName>, der medicin doctors unnd burgers zu <placeName ref="stadtasg-places-77">Ravenspurg</placeName>, meins freundtlichen lieben
+<lb n="20"/>bruders, auch erkornnen unnd erbettnen vogts fleissiger bitt wegen mit dess ersamen und
+<lb n="21"/>weysen <persName ref="stadtasg-actors-1520" role="testis">Anthoni Mayenbergs</persName>, der zeit stattammans alhie aigem furgetrucktem innsigel,
+<lb n="22"/>doch ime unnd sein erben in allweg one schaden besigelt unnd geben ist den <origDate when="1558-08-13">dreyzehenden tag
+<lb n="23"/>augusti nach Christi gepurt gezelt fünffzehenhundert fünffzig und acht iare</origDate>.
+<pb facs="StadtASG_Missive_785_2092.JPG" n="2"/>
+<lb n="24"/>Aufkündung deß burgerrechten.
+</p>
+        </body>
+    </text>
+</TEI>

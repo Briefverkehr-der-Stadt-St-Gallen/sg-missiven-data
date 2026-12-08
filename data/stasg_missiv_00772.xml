@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00772">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 772</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00737">737</ref>, <ref target="stasg_missiv_00763">763</ref> und <ref target="stasg_missiv_00830">830</ref>.</p></note></notesStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_772_2039/2042</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Hugo XVI., Graf zu Montfort und Rothenfels, Herr zu Tettnang und Langenargen, schreibt erneut an Bürgermeister und Rat zu St. Gallen bezüglich Schuldrückforderung seines Untertans Niklaus Beck von Immenstadt gegenüber den Erben Schlappritzi, Bürger von St. Gallen.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+    <term ref="stadtasg-keywords-5">Erbe</term>
+<term ref="stadtasg-keywords-148">Schuldforderung</term>
+<term ref="stadtasg-keywords-151">Schuldbrief</term>
+<term ref="stadtasg-keywords-265">Quittung</term>
+<term ref="stadtasg-keywords-123">Untertan</term>
+<term ref="stadtasg-keywords-278">Graf</term>
+<term ref="stadtasg-keywords-321">Schriftlich</term>
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1441">Hugo XVI. von Montfort-Rothenfels</persName>                    <date>1557-12-20</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-08-25</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-08-17</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_772_2039.JPG" n="1"/>
+<p>
+<lb n="1"/><persName ref="stadtasg-actors-1441" role="issuer">Haug grave zu Montfort unnd
+<lb n="2"/>Rotenfels her zu Tetnang und Argen.</persName>
+<lb n="3"/>Unnsern geunstlichen gruos zuvor ersamen
+<lb n="4"/>weisen besonnder lieben unnd guoten nachpuren.
+<lb n="5"/>Ir haben euch zweifels on nachmal zuerinnern,
+<lb n="6"/>das wir euch mermals von wegen unnsers
+<lb n="7"/>underthanen <persName ref="stadtasg-actors-1444">Clausen Beckhen</persName> von <placeName ref="stadtasg-places-271">Ymmenstat</placeName>
+<lb n="8"/>seinr gegen üwern mitbürgern den <persName ref="stadtasg-actors-1442">Schlaprizin</persName>
+<lb n="9"/>säligen, der ansprach halber, darumb sy inn
+<lb n="10"/>gegen etlichen alhie im <placeName ref="stadtasg-places-271">Allgew</placeName> versetzt, schrifftlich
+<lb n="11"/>ersuecht, aber ime bißanher nichts gefolgt,
+<lb n="12"/>unnd wiewol wir von euch, das ime <persName ref="stadtasg-actors-1444">Beckhen</persName>
+<lb n="13"/>von der <persName ref="stadtasg-actors-1442">Schlaprizin</persName> nichts werden möge,
+<lb n="14"/>verstendigt, so sind wir doch kurzverschiner
+<lb n="15"/>tagen bericht, das die <persName ref="stadtasg-actors-1442">Schlapprizin</persName> in <placeName ref="stadtasg-places-273">Italia</placeName>
+<lb n="16"/>etlich schulden, so man inen zethun schuldig, darumb
+<lb n="17"/>dann wir uns anzaiget nach schuldtbrief unnd
+<lb n="18"/>gestelt quitungen, die unerläßst in ewer stat
+<lb n="19"/>ligen, verlassen haben söllen. Im val dem
+<lb n="20"/>also were von beruerts unnsers underthanen
+<lb n="21"/>wegen unnser geunstlich unnd nachpeurlich
+<lb n="22"/>ansynnen, ir welten ime als aim armen
+<lb n="23"/>gsellen umb unsert willen lut uwers iüngst
+<lb n="24"/>gethonen schrifftlichen erpiettens hier innen mit
+<lb n="25"/>den obanggregten schuldtbriefen und quitungen
+<lb n="26"/>auch in ander weg fürdersam unnd dahin ver
+<lb break="no" n="27"/>holffen sein, ob er amselben ort seiner anforder
+<lb break="no" n="28"/>ung und usstandtz als ain versezter man
+<lb n="29"/>einkomen und bezalt werden und sich hiedurch
+<lb n="30"/>der versagung ledigen möchte und euch in dem
+<lb n="31"/>val so guotwillig gegen im erzaigen, damit er
+<lb n="32"/>unsers fürpits fruchtpär genossen zehaben
+<pb facs="StadtASG_Missive_772_2040.JPG" n="2"/>
+<lb n="33"/>speurn unnd befinden möge (dann er
+<lb n="34"/>diser hanndlung nit allain deß versaz
+<lb n="35"/>halber, sonnder in ander weg zu grossten
+<lb n="36"/>costen und schaden komen), begern wir
+<lb n="37"/>umb euch geunstlich unnd nachpeurlich
+<lb n="38"/>zu beschulden. Datum den <origDate when="1557-12-20">XX tag decembris
+<lb n="39"/>anno etc. LVII</origDate>.
+<pb facs="StadtASG_Missive_772_2041.JPG" n="3"/>
+<pb facs="StadtASG_Missive_772_2042.JPG" n="4"/>
+<lb n="40"/>Den ersamen weisen unnsern
+<lb n="41"/>besonndern lieben unnd guoten
+<lb n="42"/>nachpurn und <orgName ref="stadtasg-actors-148" role="recipient">burgermaister
+<lb n="43"/>unnd rat der stat sant Gallen</orgName>
+<lb n="44"/>zeantwurten.
+</p>
+        </body>
+    </text>
+</TEI>

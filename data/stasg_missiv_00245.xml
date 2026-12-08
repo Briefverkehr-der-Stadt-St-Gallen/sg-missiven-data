@@ -64,13 +64,14 @@
             </change>
         </revisionDesc>
 
+        
     </teiHeader>
     <text>
         <body>
             <pb facs="StadtASG_Missive_245_491.JPG" n="1"/>
             <p>
-                <lb n="1"/>Min dienst vor lieben die von <orgName ref="stadtasg-places-38">sant
-                    Gallen</orgName>. Alz ir mir geschriben haben von wegen <persName ref="stadtasg-actors-402">Cuentz Ruetimans</persName>, uwers burgers, <lb n="2"/>wie ich
+                <lb n="1"/>Min dienst vor lieben die von <placeName ref="stadtasg-places-38">sant
+                    Gallen</placeName>. Alz ir mir geschriben haben von wegen <persName ref="stadtasg-actors-402">Cuentz Ruetimans</persName>, uwers burgers, <lb n="2"/>wie ich
                 im ain guet verlait hab und ouch dz er vor mir nit sicher sin soelle uiwer
                 geschrifft mir gesant soelichs mit mer worten inn <lb break="no" n="3"/>halt, die
                 hab ich zue gueter maß verstanden, und lauß üch wissen, dz sich soelich zwaytracht

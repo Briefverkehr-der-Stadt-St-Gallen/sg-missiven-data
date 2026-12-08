@@ -49,7 +49,7 @@
             <correspDesc>
                 <correspAction type="sent">
                     <!-- absender kann natuerlich auch mit orgName getaggt sein -->
-                    <persName ref="stadtasg-actors-1012">Johannes Schenkli</persName>                    <date>1491-01-25</date>
+                    <persName ref="stadtasg-actors-1012">Johannes Schenkli</persName>     <placeName ref="stadtasg-places-7">Konstanz</placeName>               <date>1491-01-25</date>
                 </correspAction>
                 <correspAction type="received">
                     <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
@@ -144,7 +144,7 @@
 <lb n="69"/>niemant wegern und es nachin in ziechen. <persName ref="stadtasg-actors-1024">Hainer
 <lb n="70"/>Stetters</persName> halb werden ir selbs von mir bericht, doch die wyl
 <lb n="71"/>er sich burggrechtz zuo <placeName ref="stadtasg-places-32">Zürch</placeName> beruempt, so ist her <persName ref="stadtasg-actors-1025">Hanrich
-<lb n="72"/>Goeldli</persName>, als ich verstan, ietz hie zuo <placeName ref="stadtasg-places-7">Costentz</placeName>, mag ich, so wil
+<lb n="72"/>Goeldli</persName>, als ich verstan, ietz hie zuo <origPlace ref="stadtasg-places-7">Costentz</origPlace>, mag ich, so wil
 <lb n="73"/>ich mich zuo im fuegen und inn des handels berichten, dar
 <lb n="74"/>mit, ob <persName ref="stadtasg-actors-1024">Hainer Stetter</persName> gen <placeName ref="stadtasg-places-32">Zürch</placeName> keam, dz wir och ver ant
 <lb break="no" n="75"/>wurt wurden. Datum ylentz <origDate when="1491-01-25">zinstag nach Se

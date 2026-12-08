@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00695">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 695</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_695_1685/1688</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bürgermeister und Rat zu Zürich schreiben an Bürgermeister und Rat zu St. Gallen aufgrund einer missglückten Warentransaktion des St. Galler Bürgers Othmar Kunz auf ihrem Markt. Um den Geschäftshergang abschliessend zu beurteilen, wird Othmar Kunz auf den Samstag, 25. April zur Befragung vor den Zürcher grossen Rat geladen. Die Zürcher bitten die St. Galler dafür zu sorgen, das der Vorgeladene den Termin einhält.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+     <term ref="stadtasg-keywords-180">Kaufmann</term>
+<term ref="stadtasg-keywords-486">Vorladung</term>
+<term ref="stadtasg-keywords-141">Befragung</term>
+<term ref="stadtasg-keywords-91">Handel</term>
+<term ref="stadtasg-keywords-143">Markt</term>
+<term ref="stadtasg-keywords-583">Krämer</term>
+    <term ref="stadtasg-keywords-496">Betrug</term>
+    <term ref="stadtasg-keywords-25">Gericht</term>
+    <term ref="stadtasg-keywords-51">Gerichtsverhandlung</term>
+    <term ref="stadtasg-keywords-24">Klage</term>
+    <term ref="stadtasg-keywords-217">Antwort</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-503">Bürgermeister und Rat zu Zürich</orgName>                    <date>1551-04-15</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-14</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_695_1685.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser früntlich willig dienst sampt was wir eeren liebs
+<lb n="2"/>unnd guts vermögent zuvor from fürsichtig wyß in
+<lb break="no" n="3"/>sonders gut fründt unnd getrüw lieb eydtgnossen.
+<lb n="4"/>Was wir üch verschiner zit von wegen üwers burgers
+<lb n="5"/><persName ref="stadtasg-actors-1385">Othmar Cunzen</persName> verkaufften meggins halb geschribenn
+<lb n="6"/>und derselb vor üch geantwort, das ist üch ungezwiflet
+<lb n="7"/>noch wol ingedenck. Als nu wir unnsere kremer, mit
+<lb n="8"/>denen derselb <persName ref="stadtasg-actors-1385">Cunz</persName> zuhandlen ghept, erkonen laßenn,
+<lb n="9"/>wellen die unseren im sines fürgebens, das er inenn mit
+<lb n="10"/>lutheren worten meggin zu kauffen geben, nit gestenndig
+<lb n="11"/>sin, sonders habint sy mit im umb imber gemercktet,
+<lb n="12"/>so werschafft sin sölte, unnd sich also zeentschuldigen unnd
+<lb n="13"/>ußzureden understand. Damit aber weder der üwer
+<lb n="14"/>noch die unsern sich beclagen mögint, das hinderrucks
+<lb n="15"/>inen gehandlet sige, habent wir allein diser sach halb
+<lb n="16"/>eynen verrumpten tag, namlich uff <date when="1551-04-25">sampstag den XXVten
+<lb n="17"/>tag diß laufenden monats aprellens</date>, für uns und unsern
+<lb n="18"/>großen rath angesezt. Söllichen tag wir bemeltem
+<lb n="19"/><persName ref="stadtasg-actors-1385">Othmar Kunzen</persName> hienebent ouch verkündt, also das er
+<lb n="20"/>gefaßt mit siner kundtschaft unnd gewarsame zu früger
+<lb n="21"/>rats zit uff denselben tag erschinen sölle, so wellent wir
+<lb n="22"/>inn gegen den unsern, mit denen er gemercktet, statt unnd
+<lb n="23"/>wolbedachtlich verhören unnd dannenthin der gepür und
+<lb n="24"/>billigkeit nach darinn erkennen und handlen. Deß
+<lb break="no" n="25"/>halb ist an üch unnser früntlich pitt und begeren, ir wellint
+<lb n="26"/>vilgedachten <persName ref="stadtasg-actors-1385">Othmar Kunzen</persName> vermögen und wysen, das
+<lb n="27"/>er obernemptenn tag gewüßlich alhie besuche und vertrethe,
+<lb n="28"/>dann er erschine oder nit, nuzit destminder wirt man
+<lb n="29"/>mit der sach fürfaren und die zuend pringen. Das
+<lb n="30"/>vermerkent uß erhaischung der notdurft von uns frünt
+<lb break="no" n="31"/>licher guter meinung. Datum <origDate when="1551-04-15">mitwuch den XVten apprilis
+<lb n="32"/>anno etc. LI</origDate>.
+<lb n="33"/><orgName ref="stadtasg-actors-503" role="issuer">Burgermeister und rath
+<lb n="34"/>der statt Zürich</orgName>.
+<pb facs="StadtASG_Missive_695_1686.JPG" n="2"/>
+<pb facs="StadtASG_Missive_695_1687.JPG" n="3"/>
+<pb facs="StadtASG_Missive_695_1688.JPG" n="4"/>
+<lb n="35"/>Denn frommen fürsichtigen und wyßenn
+<lb n="36"/><orgName ref="stadtasg-actors-148" role="recipient">burgermeyster und rath der statt zu sant
+<lb n="37"/>Gallen</orgName> unnseren insonders guten fründen
+<lb n="38"/>und getrüwen lieben eydtgnossen.
+</p>
+        </body>
+    </text>
+</TEI>

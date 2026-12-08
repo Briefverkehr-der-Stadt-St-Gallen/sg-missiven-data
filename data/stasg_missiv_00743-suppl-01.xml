@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00743-supp-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 743 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+                <date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Beilage zur französischen <ref target="stasg_missiv_00743">Originalmissive</ref>.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_743_1897/1900</idno>
+                        <!--<idno type="archival">StadtASG/1/6/743-suppl-01</idno>-->
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Bernardin Bochetel, Abbé de Saint-Laurent, französischer Botschafter in Solothurn, bestätigt Bürgermeister und Rat zu St.Gallen, dass er die Informationen über die Schwierigkeiten der St.Galler Kaufleute in Toulouse erhalten habe, und versichert, dass er sich für eine gute Lösung einsetzen werde. Weiter berichtet er über Kampfhandlungen königlich französischer und kaiserlich-habsburgischer Truppen im Piemont. Der königliche Marschall Charles I. de Cossé, comte de Brissac, und Ludovic de Birague erobern zusammen die Festung Vignal kurz vor Beginn des Waffenruhe und wehren erfolgreich einen Gegenangriff ab.</p>            </abstract>
+            <langUsage>
+                <language ident='deu'>Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+<term ref="stadtasg-keywords-214">Krieg</term>
+<term ref="stadtasg-keywords-392">Belagerung</term>
+<term ref="stadtasg-keywords-180">Kaufmann</term>
+<term ref="stadtasg-keywords-129">Zoll</term>
+<term ref="stadtasg-keywords-147">Kaiser</term>
+<term ref="stadtasg-keywords-183">König</term>
+<term ref="stadtasg-keywords-347">Majestät</term>
+<term ref="stadtasg-keywords-345">Zeiger</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- Absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1548">Bernardin Bochetel</persName><placeName ref="stadtasg-places-49">Solothurn</placeName>                    <date>1555-03-18</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>                 <date>2026-11-23</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-11-25</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_743_1897.JPG" n="1" />
+<p>
+<lb n="1" />Großmechtig herren üwer schryben durch zeigerm dis an mich
+<lb n="2" />uff den <date when="1555-03-13">13ten</date> dis gthan hab ich empfangen, sins inhalts
+<lb n="3" />gnuogsamlich verstanden, fürnemlich die unbillichkheytt, so
+<lb n="4" />man zu <placeName ref="stadtasg-places-532">Tolosa</placeName> üwern koufflütten bewyst wider des küngs
+<lb n="5" />wyl und meynung, des ich üch woll versichern mag. Ich
+<lb n="6" />pitte üch aber, mir nüzit anders vertruwen wellen, dan
+<lb n="7" />dz ich mich beflyssen würde, die sach dermassen zegestalten,
+<lb n="8" />das es nach siner <persName ref="stadtasg-actors-752">küniglichen maiestät</persName>, ouch üwer und üwerer kouff
+<lb break="no" n="9" />lütten guotten benügen und gefallen sin würt, guotter hoff
+<lb break="no" n="10" />nung, die sach werde dermassen ußgeübt, dz ir dhein
+<lb n="11" />ursach haben werden, mit siner hochgedachten <persName ref="stadtasg-actors-752">küniglichen maiestät</persName> inn
+<lb n="12" />marchstag zekhomen. Unnd im übrigen söllend ir üch
+<lb n="13" />genzlich versechen, wo ich üch liebs und dienst nach minem
+<lb n="14" />kleynen vermogen bewysen kan, das ich es mit unver
+<lb break="no" n="15" />drossnem gmütt und herzen gern thuon würde etc.
+<lb n="16" />Nüwer zyttungen halb thuon ich üch hiemit zuo wüssen, das
+<lb n="17" />(ii tag vor und ee der anstand zwüschen küniglicher und keyserlicher maiestät
+<lb n="18" />beschlossen seye worden) der <persName ref="stadtasg-actors-1425">herr mareschalc von Bryssac</persName> 
+<lb n="19" />für ein veste genant Wignal<note>Unklar, welcher Ort gemeint ist.</note> gezogen und dieselb mit gewalt
+<lb n="20" />ingenommen und zechen vendlin fuoßfolck erschlagen, das nit
+<lb n="21" />zechen personen davon khomen. Ward er von dem anstand
+<lb n="22" />bericht sampt die keyserschen, aber die geregte keyserschen
+<lb n="23" />wolten derglychen thuon, ob si von dem anstand gar unnd
+<lb n="24" />ganz nütz wüsstend, was ioch inen der obgedacht herr
+<lb n="25" />mareschalc empotte, damit si sich rechen möchten von dem
+<lb n="26" />erlyttnen schaden und schand, so si vor der genanten veste hatten
+<lb n="27" />ertragen, derhalben wider alle billichkheytt und recht
+<lb n="28" />woltend ettwas anders fürnemen (unangsechen dem anstand,
+<lb n="29" />von welichem si on zwyffel durch irem herrn bericht waren)
+<lb n="30" />mitt sovil folcks, so si zuosamen hatten mogen bringen, inn
+<lb break="no" n="31" />willens die unsern in der veste Wignal zuo überfallen.
+<lb n="32" />Aber der houpttman <persName ref="stadtasg-actors-1549">Ludovic de Birague</persName>, der zuo Sanct
+<lb break="no" n="33" />Jac<note>Gemeint ist vermutlich Santhià, Piemont.</note> was im zuosaz mitt wenig volkcks über die, die im
+<pb facs="StadtASG_Missive_743_1898.JPG" n="2" />
+<lb n="34" />zuosaz waren, kham inen (den vyenden) zuogegen, weliche
+<lb n="35" />er on hefftigem widerfechten zerströwt und by zwey
+<lb n="36" />thusendt menschen uff der walstatt blyben, dermassen
+<lb n="37" />das zechen oder zwölff der vyenden vendlin wider in
+<lb n="38" />unserm läger gebracht wurden. Syderhar hand die
+<lb n="39" />keyserschen gespürtt, das der anstand inen eben als nuzlich
+<lb n="40" />und gutt, als der krieg ist. Derhalb glouben ich, si
+<lb n="41" />werden hernach dhein difficultet thuon, dem anstand nach
+<lb break="no" n="42" />zekhomen, so wirtt es ouch iren nuz sin etc. Mich
+<lb n="43" />hiemit üch bevelchende etc. Datum <origPlace ref="stadtasg-places-49">Solenthurn</origPlace> den
+<lb n="44" /><origDate when="1555-03-18">18ten merzens 1555</origDate>.
+<pb facs="StadtASG_Missive_743_1899.JPG" n="3" />
+<pb facs="StadtASG_Missive_743_1900.JPG" n="4" />
+<lb n="45" />Den großmechtigenn
+<lb n="46" />fromen erenvestenn
+<lb n="47" />fürsichtigen wysen
+<lb n="48" />herren <orgName ref="stadtasg-actors-148" role="recipient">burgermeyster
+<lb n="49" />unnd rath der statt sanct
+<lb n="50" />Gallenn</orgName> minen günstigen
+<lb n="51" />liebenn herren und guoten
+<lb n="52" />fründen.
+</p>
+        </body>
+    </text>
+</TEI>

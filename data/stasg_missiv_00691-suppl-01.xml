@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00691-suppl-01">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 691 Beilage 1</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Abschrift. Beilage zur Missive Nr. <ref target="stasg_missiv_00691">691</ref>. Die Auszeichnung wurde zurückgestellt.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="supplement">                    <msIdentifier>
+                        <idno>StadtASG Missive_691_1667/1670</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+<abstract>
+    <p>Bürgermeister und Rat zu Freiburg im Breisgau schreiben an Bürgermeister und Rat zu Konstanz und holen Erkundigungen zu Jakob Berle ein. Berle, ein Weber, der angeblich Konstanzer Bürger sei, soll Brandstiftungen in Kirchzarten begangen haben. Berle habe in Kirchzarten gegen Wolf Menzen die Drohung ausgestossen, ihm einen «roten Hahn» aufs Haus zu setzen. Einige Wochen vor Weihnachten brannten daraufhin Häuser und Scheunen Wolf Menzens und weiterer Bewohner Kirchzartens nieder, alle durch Brandlegung. Verdacht fiel auf den ebenfalls als Weber tätigen Jakob Ströwlin von Immenstadt; er wurde in Freiburger  in Haft genommen. Bei der Befragung gestand Ströwlin, dass Berle, der sich abwechselnd als Bürger von Konstanz, St. Gallen oder Waldshut ausgebe, und dessen Geselle Hans aus dem Thurgau ihn bei Hausen am Rhein mit drei Talern angeworben und in Kirchzarten mit weiteren acht Schilling beauftragt hätten, die Häuser Wolf Menzens und des Vogtes anzuzünden. Berle sei beim Brand von Menzens Haus persönlich dabei gewesen. Berle habe ihm zudem eröffnet, sie seien zu sechst. Ferner habe Berle eine Ehefrau namens Anna aus Konstanz, Tochter eines Kornmessers; seine Mutter wohne im Schlossergässlein in Konstanz. Die ihn derzeit begleitende Frau sei nicht seine Ehefrau, da die rechtmässige Gattin wegen Misshandlung von ihm geflohen sei. Freiburg bittet um schriftliche Antwort mit dem Boten zu Berles bisherigem Verhalten, ob ihm solche Missetaten zuzutrauen seien, ob Hausfrau und Mutter wie angegeben in Konstanz sässig seien und falls Berle nicht dort sei, wo er sich aufhalten könnte.</p>
+</abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+<keywords>
+    <term ref="stadtasg-keywords-62">Brandstiftung</term>
+    <term ref="stadtasg-keywords-58">Drohung</term>
+    <term ref="stadtasg-keywords-559">Verdacht</term>
+    <term ref="stadtasg-keywords-141">Befragung</term>
+    <term ref="stadtasg-keywords-197">Geständnis</term>
+    <term ref="stadtasg-keywords-300">Schaden</term>
+    <term ref="stadtasg-keywords-250">Anfrage</term>
+    <term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+    <term ref="stadtasg-keywords-316">Obrigkeit</term>
+    <term ref="stadtasg-keywords-19">Gefängnis</term>
+    <term ref="stadtasg-keywords-64">Gefangener</term>
+    <term ref="stadtasg-keywords-263">Vogt</term>
+    <term ref="stadtasg-keywords-456">Weber</term>
+    <term ref="stadtasg-keywords-9">Bote</term>
+</keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1378">Bürgermeister und Rat zu Freiburg im Breisgau</orgName>                    <date>1551-01-23</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-56">Bürgermeister und Rat zu Konstanz</orgName>             </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="open">
+                <persName>Alina Mächler</persName>
+                <date>2026-05-13</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_691_1667.JPG" n="1"/>
+<p>
+<lb n="1"/>Unser frundtlich willig dienst zuvor etc. Es hatt umb nechtver
+<lb break="no" n="2"/>schinen sannt Michelis tag ainer, Jacob Borle genannt,
+<lb n="3"/>ain weber, der uwer burger sein solle, alhie in unserer
+<lb n="4"/>statt unnd ouch in unserer oberkait zu Kilchzarten gegen
+<lb n="5"/>unserem angehörigen daselbst Wolffen Mentzen tröw wort
+<lb n="6"/>usgeschlagen, er welle dem selben Wollfe ain rotten hanen
+<lb n="7"/>uff sein huß setzen unnd ain spill ime zuorichten, das
+<lb n="8"/>er die hend ob dem kopff zesamen schlagen muesse. Nun
+<lb n="9"/>hat sich laider seyther bey ettlichen wochen vor wyenechten
+<lb n="10"/>zuogetragen, das dem selben Wollff Menzten und an
+<lb break="no" n="11"/>dern unsern angehorigen zu Kilchzarten ire heuser
+<lb n="12"/>unnd scheunen schadlichen verbronnen, welches
+<lb n="13"/>aller anzayt unnd gelegenhayt nach von ingelegtem
+<lb n="14"/>feuren beschehen. Deßhalben uff ainen der sich
+<lb n="15"/>Jacob Ströwlin von Immenstatt nennet unnd ouch ain
+<lb n="16"/>weber ist, auch desselben hußfrow unnd stieffdochter,
+<lb n="17"/>die sich ain zyttlang daselbst zuo Kilchzarten muessig geend,
+<lb n="18"/>erhalten unnd in der brunst ettwas verdechtig
+<lb n="19"/>erzaigt, der argwon und verdacht gefallen, das sy
+<lb n="20"/>daran schuldig seygend, derwegen in unser verhaff
+<lb break="no" n="21"/>tung und gefenngknuß khommen, in welcher ge
+<lb break="no" n="22"/>dachter Jacob Strowlin, alß wir ime der gepuer nach
+<lb n="23"/>gefragt, bekhendt, das vorgenannter Jacob Borle,
+<lb n="24"/>ewer burger, der sich ainmal von Costanntz, das ander
+<lb n="25"/>mal von sannt Gallen und ettwan von Waldtshutt
+<lb n="26"/>nenne, unnd des selben gsel, Hannß uß dem Tur
+<lb break="no" n="27"/>gow zu Hausen am Rhein uff dem veld zu ime
+<lb n="28"/>khomen, ime drey thaler geben, das er gen Kilchzar
+<lb break="no" n="29"/>ten gon, daselbst iren warten, wellen sie ime anzaygen,
+<pb facs="StadtASG_Missive_691_1668.JPG" n="2"/>
+<lb n="30"/>was er thun sölle. Unnd hernach über ettlich wochenn
+<lb n="31"/>seygen sey zu ime in des vorgedachten Wolff Mentzenn
+<lb n="32"/>hauß kommen, hab ime der Hannß uß dem Thurgow acht
+<lb n="33"/>schilling geben unnd darbey sey bede ime bevolhen, dem
+<lb n="34"/>ietzermelten Wolff Mentzen unnd auch dem vogt ire
+<lb n="35"/>heuser zuverbrennen, es syge auch der gedacht Jacob Borlin
+<lb n="36"/>big ime gewesen, alß er Wolff Mentzen hauß anzundet,
+<lb n="37"/>unnd hab ime darzu geholffen. Er bekhenndt auch, alß er
+<lb n="38"/>Conrat Wagners hauß zu Kilchzarten verbrennen wellen,
+<lb n="39"/>seygen die zwen, Jacob Borlin unnd Hannß uß dem Turgow,
+<lb n="40"/>bey ime gewesen, haben mit einem grossen neper <!--Bohrer-->
+<lb n="41"/>ein loch gegen dem futer geboret unnd ain brinnend
+<lb n="42"/>liecht sampt ainem zundt strickh hinein gestossen, das
+<lb n="43"/>es darvon anganngen unnd verbrennen. Er bekennt auch,
+<lb n="44"/>das der Borle im angezeigt, es seyen iren sechs, die
+<lb n="45"/>also brennen, er sagt ouch weyther, der Borle hab ime
+<lb n="46"/>bevolhen, Wolff Mentzen sein ander hauß ouch zuver
+<lb break="no" n="47"/>brennen, unnd der gmelt Borle hab ain frow,
+<lb n="48"/>sey uß ewer statt, wisse nit annderst, dann sie haisse
+<lb n="49"/>Anna unnd ir vatter sey ein kornmesser gewessen,
+<lb n="50"/>sitze sein Borlins muter noch im schlossergesslin bey
+<lb n="51"/>euch, unnd die frow, so er Borle ietz bey im hab, sey
+<lb n="52"/>nit sein eefrow, dann die vorgmelt sein frow sey von
+<lb n="53"/>im geloffen uß ursachen er hab sey ubelgeschlagen, das
+<lb n="54"/>sey allerley von ime geschwetzt. Wellichs
+<lb n="55"/>alles wir euch im bestem unnd darmit ir euch dar
+<lb break="no" n="56"/>nach zerichten wissen freunndtlicher meynung nit verhalten
+<lb n="57"/>wollen. Mit freundtlicher pitt unnd beger, ir wellet
+<lb n="58"/>unß hiergegen schrifftlich bey disem potten verstenndigenn,
+<pb facs="StadtASG_Missive_691_1669.JPG" n="3"/>
+<lb n="59"/>was wesens unnd wandelß der vilgenannt Jacob
+<lb n="60"/>Borle sich bißher gehalten, ob ime solche mißthatten
+<lb n="61"/>zuvertrewen, ob ouch sein hußfrow unnd mutter,
+<lb n="62"/>wie angezaygt bey euch sesshafftig seyge, unnd so er
+<lb n="63"/>Borle nit bey euch, wo ir vermainen, er sich
+<lb n="64"/>endthalten thue, uns in allweg darnach gegen
+<lb n="65"/>unsern gefanngnen Jacoben Strowlin seiner
+<lb n="66"/>haußfrowen unnd tochter zehalten haben. Das sind
+<lb n="67"/>wir urputtig umb euch hinwide freunndtlich zube
+<lb break="no" n="68"/>schulden. Datum den XXIIIten ienuarii anno etc. LI.
+<lb n="69"/>Burgermaister und rath der
+<lb n="70"/>statt Freyburg im Preißgow.
+<pb facs="StadtASG_Missive_691_1670.JPG" n="4"/>
+</p>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00705">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 705</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+            <notesStmt><note><p>Zur Sache siehe auch die Missiven Nrn. <ref target="stasg_missiv_00709">709</ref> und <ref target="stasg_missiv_00713">713</ref>. Kontext: Weil Magdeburg sich 1548 weigerte, das Augsburger Interim anzuerkennen, zog Georg von Mecklenburg mit der Unterstützung des Kaisers Karl V. gegen Magdeburg. Nach der schweren Niederlage Magdeburger Truppen bei Hillersleben belagerte Georg von Mecklenburg die Stadt vom 22. September 1550 bis zum 5. November 1551.</p></note></notesStmt>            <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_705_1723/1730</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Rat und Zunftmeister zu Magdeburg bitten den Rat zu St. Gallen um einen Kredit, um Schäden nach der vierzehnmonatigen Belagerung zu beheben. Dafür bestimmen sie als Verhandlungsführer Magister Johann Thomas Heusener.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+                    <term ref="stadtasg-keywords-13">Schulden</term>
+<term ref="stadtasg-keywords-221">Rückzahlung</term>
+<term ref="stadtasg-keywords-214">Krieg</term>
+<term ref="stadtasg-keywords-392">Belagerung</term>
+<term ref="stadtasg-keywords-250">Anfrage</term>
+<term ref="stadtasg-keywords-37">Verhandlung</term>
+<term ref="stadtasg-keywords-127">Geld</term>   
+<term ref="stadtasg-keywords-15">Unterstützung</term>
+<term ref="stadtasg-keywords-557">Sekretsiegel</term>             </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-1412">Rat und Zunftmeister zu Magdeburg</orgName><placeName ref="stadtasg-places-486">Magdeburg</placeName>                    <date>1551-12-09</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Noëmi Schöb</persName>
+                <date>2026-07-20</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_705_1723.JPG" n="1"/>
+<p>
+<pb facs="StadtASG_Missive_705_1724.JPG" n="2"/>
+<pb facs="StadtASG_Missive_705_1725.JPG" n="3"/>
+<lb n="1"/>Unser freundtwillige dienste zuvorn
+<lb n="2"/>gestrengen ernthvesten fuersichtigen
+<lb n="3"/>hochweysen hern und bssundern günsti
+<lb break="no" n="4"/>gen guthen freunde. Wes
+<lb n="5"/>sich mith uns des kryges halben alhie
+<lb n="6"/>zuogetragen, das wyr nuhn uber eyn
+<lb n="7"/>ganz iar und zwey monathlangh in
+<lb n="8"/>der belagerunge, auch zuvor ezliche
+<lb n="9"/>iarher in groser beschedigunge ge
+<lb break="no" n="10"/>sessenn, das wyr reuther unnd
+<lb n="11"/>knechte in einer eben anzall haben
+<lb n="12"/>halten müsenn, darauff und auff
+<lb n="13"/>die arthlarey und die lange zeither eyn
+<lb n="14"/>mergklichs und groes gangenn, sulchs werden ungezweyfelth ewer gestrengen
+<lb n="15"/>ernthvesten fuersichtigen hochweysen woll erfahren habenn.
+<lb n="16"/>Wie wyr aber in diesen kriegh geraten,
+<lb n="17"/>sulchs ist unserm lieben godt und
+<lb n="18"/>vihlen frommen christen woll be
+<lb break="no" n="19"/>wust, bis das nuhn enthlich durch
+<lb n="20"/>gnedige vorleyhunge und hilffe des
+<lb n="21"/>almechtigen wyr der belagerunge
+<lb n="22"/>erledigett und das krigesfolgk aus
+<lb n="23"/>den lagern verrugkt, die zu und
+<lb n="24"/>abefuhr wider gefreyeth, auch die tege
+<lb break="no" n="25"/>liche nahrunge und hantierunge
+<lb n="26"/>godt lob wider geforderth, die
+<lb break="no" n="27"/>weyll wyr dan berurts langhweh
+<lb break="no" n="28"/>renden krieges halben vast erschepfft,
+<pb facs="StadtASG_Missive_705_1726.JPG" n="4"/>
+<lb n="29"/>und davon vihlen leuthen in und
+<lb n="30"/>ausser der stadt schwehr und grose
+<lb n="31"/>summen geldts noch hinterstelligs
+<lb n="32"/>und neu dieselbigen nichtt forder
+<lb break="no" n="33"/>ligs zu fryden gestalth wurde,
+<lb n="34"/>weyther verderblicher schade ergehen.
+<lb n="35"/>Als aber iztt in unserm  vormuegen
+<lb n="36"/>nicht ist, dieselbigen dieser zeitt in
+<lb n="37"/>der eyle zustillen und zubezahlenn
+<lb n="38"/>und wyr darzu geldts hoch benotigtt,
+<lb n="39"/>nachdem dan zue ewer gestrengen ernthvesten fuersichtigen hochweysen
+<lb n="40"/>als unsern insonderheitt günstigen
+<lb n="41"/>hern und freunden wyr uns alles
+<lb n="42"/>guthen und günstiger fürderunge
+<lb n="43"/>unzweyfehlich vorsehen und getroesten
+<lb n="44"/>werden, wyr berurder unser hogen
+<lb n="45"/>nottorfft nach verursacht dieselbigs
+<lb n="46"/>hiemith dienstlichen zuersuchen
+<lb n="47"/>unnd haben zu der nottorfft den
+<lb n="48"/>wollgelarten magistrum <persName ref="stadtasg-actors-1413">Johan
+<lb break="no" n="49"/>nem Thomann Hewsener</persName>, der sich
+<lb n="50"/>alhie ehrlich und woll gehalten,
+<lb n="51"/>sich auch bey uns in den ehestandt
+<lb n="52"/>begeben, abegefertigett. Und
+<lb n="53"/>wievoll er zu solchen hendeln hiebe
+<lb break="no" n="54"/>vor nichtt gebrauchtt, so haben wyr
+<lb n="55"/>doch angesehen, das er sich bey uns
+<pb facs="StadtASG_Missive_705_1727.JPG" n="5"/>
+<lb n="56"/>ehrlich unnd woll gehalten und der
+<lb n="57"/>schule arbeith treulichen gewartett
+<lb n="58"/>und das wyr auch dieser zeitt in der
+<lb n="59"/>eyhle hie so nymandts haben auff
+<lb break="no" n="60"/>bringen mugenn, ganz
+<lb n="61"/>dienstlich und fleissigk bittende,
+<lb n="62"/>ewer gestrengen ernthvesten fuersichtigen hochweysen wollen denselben
+<lb n="63"/>gunstigklichen heren unser hoge noeth
+<lb n="64"/>und grosen erlitten schaden christlichen
+<lb n="65"/>behertzigen und uns ezliche thausent
+<lb n="66"/>gulden ezliche iarlangh auff trege
+<lb break="no" n="67"/>liche termine wider zugeben gegen
+<lb n="68"/>gnugksame vorschreybunnge undter
+<lb n="69"/>unser stadt sigell fuerstregkenn,
+<lb n="70"/>wollen wyr und unser nachkohmen
+<lb n="71"/>dieselbigen ewer gestrengen ernthvesten fuersichtigen hochweysen oder
+<lb n="72"/>derselbigen nachkommen wider
+<lb break="no" n="73"/>umb dangkbarlichen enthrichten,
+<lb n="74"/>wollen auch ewer gestrengen ernthvesten fuersichtigen hochweysen aus
+<lb n="75"/>christlicher liebe und hilffe erzeigen
+<lb n="76"/>sehen wyr gerne. Ewer
+<lb n="77"/>gestrengen ernthvesten fuersichtigen hochweysen wollen sich hierauff
+<lb n="78"/>christlichen und gunstigklichen ercle
+<lb break="no" n="79"/>ren und erzeigenn, das wollen
+<lb n="80"/>wyr ungesparts fleisses willigk
+<lb n="81"/>und freundtlich gerne verdynenn,
+<lb n="82"/>das wyr aber nicht verdynen konnen,
+<pb facs="StadtASG_Missive_705_1728.JPG" n="6"/>
+<lb n="83"/>das wirth ungezweyfelth unser aller hey
+<lb break="no" n="84"/>landt Jhesus Christus hie zeithlich
+<lb n="85"/>und dorth ewigklich reichlich erstaten.
+<lb n="86"/>Datum unter unser stadt<note>Gemeint ist <origPlace ref="stadtasg-places-486">Magdeburg</origPlace>.</note> secret <origDate when="1551-12-09">mitte
+<lb break="no" n="87"/>wochens nach Nicolai XIc etc. LIo</origDate>.
+<lb n="88"/><orgName ref="stadtasg-actors-1412" role="issuer">Radtman und innigsmeister
+<lb n="89"/>der altenstadt Magdeburgk</orgName>.
+<pb facs="StadtASG_Missive_705_1729.JPG" n="7"/>
+<pb facs="StadtASG_Missive_705_1730.JPG" n="8"/>
+<lb n="90"/>Den gestrengen ernthvesten fuer
+<lb break="no" n="91"/>sichtigen hochweysen hern des <orgName ref="stadtasg-actors-148" role="recipient">in
+<lb break="no" n="92"/>nern raths der stadtt s. Gallen</orgName>
+<lb n="93"/>unsern bsundern gunstigenn
+<lb n="94"/>guthen freunden.
+</p>
+        </body>
+    </text>
+</TEI>

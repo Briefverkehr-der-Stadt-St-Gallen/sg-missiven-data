@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00696">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 696</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_696_1689/1696</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Laux von Reischach, landesfürstlicher Kommissär und Vogt, und Wolfgang Kanz, Amtmann zu Bregenz, schreiben an Bürgermeister und Rat zu St. Gallen in der Erbsache der Katherina Schulmeister. Als Waisenkind der St. Galler Bürger Heinrich Schulmeister und Anna Bischof kam sie mit drei Jahren ins Kloster Hirschthal, wo sie nach 12 Jahren das Ordensgelübde abgelegt hat. Deshalb stellt sich die Priorin des Konvents auf den Standpunkt, dass dem Kloster dafür eine Vergütung für ihren Unterhalt zustehe. Dem widersetzt sich der vom St. Galler Bürgermeister und Rat bestellte Vogt Jacob Sailer, der als Vormund der Katherina Schulmeister ihr Erbe verwaltet. Sie bitten Bürgermeister und Rat zu St. Gallen dafür zu sorgen, dass der Katherina Schulmeister das Erbe zukomme sowie um eine schriftliche Stellungnahme mit diesem Boten.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+    <term ref="stadtasg-keywords-450">Waise</term>
+    <term ref="stadtasg-keywords-115">Kloster</term>
+    <term ref="stadtasg-keywords-5">Erbe</term>
+    <term ref="stadtasg-keywords-17">Schriftliche Antwort</term>
+    <term ref="stadtasg-keywords-263">Vogt</term>
+    <term ref="stadtasg-keywords-270">Vormundschaft</term>
+    <term ref="stadtasg-keywords-420">Priorin</term>
+    <term ref="stadtasg-keywords-380">Konvent</term>
+    <term ref="stadtasg-keywords-432">Verwaltung</term>
+    <term ref="stadtasg-keywords-279">Herrschaft</term>
+    <term ref="stadtasg-keywords-298">Tochter</term>
+    <term ref="stadtasg-keywords-9">Bote</term>
+    <term ref="stadtasg-keywords-519">Verwandtschaft</term>
+    <term ref="stadtasg-keywords-340">Rechtsstreit</term>
+    <term ref="stadtasg-keywords-520">Bündnis</term>
+    <term ref="stadtasg-keywords-177">Witwe</term>
+    <term ref="stadtasg-keywords-208">Familie</term>
+    <term ref="stadtasg-keywords-183">König</term>
+    <term ref="stadtasg-keywords-347">Majestät</term>
+    <term ref="stadtasg-keywords-612">Schwester</term>
+    <term ref="stadtasg-keywords-495">Hab und Gut</term>
+                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <persName ref="stadtasg-actors-1386">Laux von Reischach</persName><persName ref="stadtasg-actors-1387">Wolfgang Kanz</persName><placeName ref="stadtasg-places-60">Bregenz</placeName>                    <date>1551-05-03</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2023-07-27</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-07-14</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_696_1689.JPG" n="1"/>
+<p>
+<lb n="1"/>Unnser freuntlich unnd gutwillig diennst zuvor vessten
+<lb n="2"/>fürsichten ersamen unnd weysen lieben herrn unnd
+<lb n="3"/>freundt. Unns haben priorin unnd conventfrawen
+<lb n="4"/>des wirdigen <placeName ref="stadtasg-places-480">gotzhauß Hirschtal</placeName> in der herrschafft
+<lb n="5"/><placeName ref="stadtasg-places-60">Bregennz</placeName> unnser amptsverwaltung gelegen, die dann
+<lb n="6"/>in der rhömischen khöniglichen maiestät<note>Gemeint ist König <persName ref="stadtasg-actors-1185">Ferdinand I.</persName>.</note> etc. unnsers allergnedigisten herren
+<lb n="7"/>unnd der herrschafft <placeName ref="stadtasg-places-60">Bregennz</placeName> schutz unnd schirm sein,
+<lb n="8"/>beschwernus weiß angezaigt unnd zuerkhennen geben, wie
+<lb n="9"/>sy unngefarlichen vor zwelff iaren verschinen <persName ref="stadtasg-actors-1388">Katherina Schuol
+<lb break="no" n="10"/>maisterin</persName>, weillund <persName ref="stadtasg-actors-1389">Hainrichen Schullmaisters</persName> und
+<lb n="11"/><persName ref="stadtasg-actors-1390">Anna Bischöffin</persName> seiner eewürtin sellig, ewer ge
+<lb break="no" n="12"/>weßnen bürger unnd bürgerin zu <placeName ref="stadtasg-places-38">sannt Gallen</placeName>
+<lb n="13"/>eeliche tochter, als ainen armen unerzognen waysen,
+<lb n="14"/>die zu derselben zeit nit über drew iar alt gewesst,
+<lb n="15"/>auf hoch unnd trefenlich ansuochen unnd pit durch ir
+<lb n="16"/>schwester <persName ref="stadtasg-actors-1391">Anna Schullmaisterin</persName> sellig unnd weilund
+<lb n="17"/><persName ref="stadtasg-actors-1392">Ciriaxen Hofmans</persName> selligen gelassner wittib an sy
+<lb n="18"/>beschechen, auch in ansechung, das gemelte <persName ref="stadtasg-actors-1388">Katherina
+<lb n="19"/>Schullmaisterin</persName> der yezigen fraw priorin obbemelts
+<lb n="20"/><placeName ref="stadtasg-places-480">gotzhaus Hirßtal</placeName> mit früntschafft verwonnt ist, in
+<lb n="21"/>das <placeName ref="stadtasg-places-480">gotzhaus Hirßtal</placeName> umb gotzwillen als ainen armen
+<lb n="22"/>waysen angenomen unnd bey zwelff iaren in dem
+<lb n="23"/><placeName ref="stadtasg-places-480">gotzhaus Hirßtal</placeName> on ainiche belonung mit essen,
+<lb n="24"/>trinckhen, klaidung unnd aller notturfft unnder
+<lb break="no" n="25"/>hallten unnd zu der gotz eer unnd in al annder erber
+<lb n="26"/>unnd cristenlich weg getrewlichen unnderwißen und
+<lb n="27"/>erzogen haben. Daraus ervolgt, das gemelte
+<lb n="28"/><persName ref="stadtasg-actors-1388">Katherina Schullmaisterin</persName> dermassen ain liebe zu
+<lb n="29"/>dem alten warenn cristenlichen glauben unnd gotz
+<lb break="no" n="30"/>diennst unnd sonnderlichen dem orden des <placeName ref="stadtasg-places-480">gotzhaus
+<lb n="31"/>Hirßtall</placeName> gewunnen unnd überkhumen, das sy sich aus
+<lb n="32"/>aigner bewegnus unnd one ainiche annraitzung
+<lb n="33"/>noch anweißung dahin begeben hat, solchen orden
+<lb n="34"/>mit der hilff gott des almechtigen anzunemen.
+<lb n="35"/>Darauff sich dann verschiner zeit die fraw priorin
+<lb n="36"/>sampt anndern conventfrawen unnd der
+<pb facs="StadtASG_Missive_696_1690.JPG" n="2"/>
+<lb n="37"/>gemelten <persName ref="stadtasg-actors-1388">Schulmaisterin</persName> geen <placeName ref="stadtasg-places-38">sannt Gallen</placeName> verfüegt
+<lb n="38"/>unnd mit euch, herr burgermaister, erstlichen unnd
+<lb n="39"/>nachmals mit <persName ref="stadtasg-actors-1388">Katharina Schulmaisterin</persName> verordneten
+<lb n="40"/>vogt <persName ref="stadtasg-actors-1393">Jacoben Sailler</persName>, burger zu <placeName ref="stadtasg-places-38">sannt Gallen</placeName>, mit
+<lb n="41"/>allem vleis gehanndelt, der <persName ref="stadtasg-actors-1388">Schullmaisterin</persName> ir vätter
+<lb break="no" n="42"/>lich unnd muettlich angefallen erbgut, das sich biß in die
+<lb n="43"/>drewundzwainzig pfund pfening erlauffen soll, in das
+<lb n="44"/><placeName ref="stadtasg-places-480">gotzhaus Hirschtall</placeName> zugeben unnd verfolgen zulassen, damit
+<lb n="45"/>die priorin unnd conventfrawen obbemelts <placeName ref="stadtasg-places-480">gotzhaus
+<lb n="46"/>Hirschtall</placeName> umb die unnderhaltung unnd uncosten, den
+<lb n="47"/>sy in vorangezaigter zeit mit vilgemelter <persName ref="stadtasg-actors-1388">Katharina Schuol
+<lb break="no" n="48"/>maisterin</persName> erlitten haben, widerumb zum tail ergez
+<lb break="no" n="49"/>lichhait empfachen möchten. Deß sich aber vil gedachter
+<lb n="50"/><persName ref="stadtasg-actors-1393">Jacob Sayler</persName> allso, der <persName ref="stadtasg-actors-1388">Schuolmaisterin</persName> verordnetter vogt,
+<lb n="51"/>mit etwaß freffennlichen unnd ungeschickhten reden
+<lb n="52"/>zuthun verwidert unnd sich vernemen lassen, er wel
+<lb n="53"/>sein vogt tochter bei ime zu <placeName ref="stadtasg-places-38">sannt Gallen</placeName> behalten unnd
+<lb n="54"/>gedachter priorin unnd iren convenntfrawen weder
+<lb n="55"/>haller noch pfening von seiner vogttochter erbgut geben
+<lb n="56"/>noch verfolgen lassen. Darauff dann gemelte
+<lb n="57"/>priorin unnd ire mitgesannten conventfrawen
+<lb n="58"/>widerumben von <placeName ref="stadtasg-places-38">sannt Gallen</placeName> abgeschaiden sein unnd
+<lb n="59"/>sich versechen, <persName ref="stadtasg-actors-1388">Katherina Schullmaisterin</persName> were vermugen
+<lb n="60"/>ires vogts <persName ref="stadtasg-actors-1393">Jacoben Saylers</persName> gegebnen antwurt zu <placeName ref="stadtasg-places-38">sannt
+<lb n="61"/>Gallen</placeName> beliben unnd erhallten worden, das aber
+<lb n="62"/>der <persName ref="stadtasg-actors-1388">Schuolmaisterin</persName> kains wegs zuthun gelegen gewesst
+<lb n="63"/>ist, sonnder hat sich die <persName ref="stadtasg-actors-1388">Schulmaisterin</persName> zu der fraw priorin
+<lb n="64"/>unnd irer mitgesannten conventfrawen gethon unnd
+<lb n="65"/>den selben mit waynenden augen anzaigt, sy welle
+<lb n="66"/>kains wegs zu <placeName ref="stadtasg-places-38">sannt Gallen</placeName> beleiben, mit hochfleissigem
+<lb n="67"/>pit, die fraw priorin unnd ire mit convent
+<lb n="68"/>frawen wellen sy widerumb mit inen in das <placeName ref="stadtasg-places-480">gotz
+<lb break="no" n="69"/>haus Hirschtal</placeName> geen lassen. Dasselb hat ir die fraw
+<lb n="70"/>priorin mit sampt irer mitgesannten convent
+<lb n="71"/>frawen nit abschlagen wellen, also isst gedachte
+<lb n="72"/><persName ref="stadtasg-actors-1388">Schulmaisterin</persName> von <placeName ref="stadtasg-places-38">sannt Gallen</placeName> auß aigner bewegnus,
+<pb facs="StadtASG_Missive_696_1691.JPG" n="3"/>
+<lb n="73"/>auch unangesechen obbemelts <persName ref="stadtasg-actors-1393">Jacoben Sayllers</persName> als ires
+<lb n="74"/>vogts verwidern widerumben abgeschaiden unnd in das
+<lb n="75"/><placeName ref="stadtasg-places-480">gotzhaus Hirschtal</placeName> komen unnd sich der loblichen unnd cristen
+<lb break="no" n="76"/>lichen gotzdiennsts mit synngen, leßen unnd irem
+<lb n="77"/>andechtigen gebett in massen, wie die verganngnen iar
+<lb n="78"/>beschechen ist, dermassen so erlich cristennlich  unnd wol
+<lb n="79"/>angenomen unnd unnderfangen, dardurch die fraw priorin
+<lb n="80"/>unnd conventfrawen auff ir, der <persName ref="stadtasg-actors-1388">Schuolmaisterin</persName>,
+<lb n="81"/>unnderthenig unnd annder personnen, hoch und niders
+<lb n="82"/>stannds, hochfleissig ansuchen unnd fürbit für sy beschechen,
+<lb n="83"/>bewegt worden sein, unnd haben sy die <persName ref="stadtasg-actors-1388">Schuolmaisterin</persName>
+<lb n="84"/>in das <placeName ref="stadtasg-places-480">gotzhaus Hirßtal</placeName> unnd desselbigen orden angenomen.
+<lb n="85"/>Darauff sy auch, wie sich gepürt, provesß gethon hat, der
+<lb break="no" n="86"/>halben nunmer vilgemelte <persName ref="stadtasg-actors-1388">Katherina Schuolmaisterin</persName>
+<lb n="87"/>ir zeittliche unnd eerliche underhaltung unnd narung
+<lb n="88"/>ir lebennlanng nit minder dann wie die fraw priorin
+<lb n="89"/>unnd annder convent frawen in angezaigtem <placeName ref="stadtasg-places-480">gotzhaus
+<lb n="90"/>Hirßhtal</placeName> haben wirdet. Dieweil dann gedachte
+<lb n="91"/>fraw priorin unnd conventfrawen, <persName ref="stadtasg-actors-1388">Katherina Schuol
+<lb break="no" n="92"/>maisterin</persName> als dieselb wie vorsteet nun bey dreyen
+<lb n="93"/>iaren alt gewest ist, in ir zucht unnd underhaltung als
+<lb n="94"/>ainen armen waißen angenomen unnd bisher in irem
+<lb n="95"/><placeName ref="stadtasg-places-480">gotzhaus</placeName> allain umb gottes eere willen unnd an irer
+<lb n="96"/>freuntschafften unnd verordneten vogts hilff unnd
+<lb n="97"/>darthun mit aller notturfft unnderhallten unnd sy
+<lb n="98"/>nach alter cristennlicher loblicher ordnung zu der eer
+<lb n="99"/>deß almachtigen gottes unnd seiner hochgelopten mutter
+<lb n="100"/>Maria eerlichen cristennlichen unnd woll unnder
+<lb break="no" n="101"/>wißen unnd erzogenn haben, darauß ervolgt, das sy
+<lb n="102"/>ainen sonndern gutten willen zu der alten, waren
+<lb n="103"/>cristenlichen religon gewunnen unnd den angezaigten
+<lb n="104"/>orden in dem <placeName ref="stadtasg-places-480">gotzhaus Hirschtall</placeName> irem selbst anzaigen
+<lb n="105"/>nach mit cristenlichem unnd begierlichem herzen ange
+<lb break="no" n="106"/>nomen unnd sich darein begeben hat. Got der all
+<lb break="no" n="107"/>mechtig unnd sein werde muter Maria welle sy in
+<lb n="108"/>solchem irem eerlichen und cristenlichen vorhaben nach
+<lb n="109"/>seinem gottlichen willen genedigklichen erhalten.
+<pb facs="StadtASG_Missive_696_1692.JPG" n="4"/>
+<lb n="110"/>Deßhalben die fraw priorin unnd convenntfrawen im
+<lb n="111"/><placeName ref="stadtasg-places-480">Hirschtall</placeName> der getrösten hoffnung sein, dieweil vilge
+<lb break="no" n="112"/>melte <persName ref="stadtasg-actors-1388">Katharina Schuolmaisterin</persName> von kindtheit auff
+<lb n="113"/>on aller irer freuntschafft unnd verordneten vogts hilff
+<lb n="114"/>unnd darthun alls ain armer wayß mer dann zwelff
+<lb n="115"/>iar umb gottes willen mit aller notturfft in dem <placeName ref="stadtasg-places-480">gots
+<lb break="no" n="116"/>haus Hirßhtal</placeName> unnderhalten unnd erzogen worden ist,
+<lb n="117"/>zuo sampt dem, das sy sich diser zeit gar in den orden
+<lb n="118"/>des <placeName ref="stadtasg-places-480">gotzhaus Hirschtal</placeName> begeben, denselben angenomen
+<lb n="119"/>unnd, wie sich gebürt, proveß gethon hat, inen unnd ir,
+<lb n="120"/>der <persName ref="stadtasg-actors-1388">Schulmaisterin</persName> vatterlich unnd mütterlich ererbt
+<lb n="121"/>gut, sovil desselben in ewer statt unnd oberkait
+<lb n="122"/>gelegen ist, billicher weiß in das <placeName ref="stadtasg-places-480">gotzhaus Hirßtall</placeName>
+<lb n="123"/>an allen abganng unnd one menigelichs einred
+<lb n="124"/>unnd verhinderung zugestelt unnd überanntwurt.
+<lb n="125"/>Unnd damit aber die fraw priorin unnd convent
+<lb break="no" n="126"/>frawen solcher der <persName ref="stadtasg-actors-1388">Schuolmaisterin</persName> ererpten guts
+<lb n="127"/>habhafft unnd inen dasselb mit wenigistem costen
+<lb n="128"/>zugestelt werd, haben unns dieselben von ampts wegen
+<lb n="129"/>umb hilff unnd rat mit vleis ersuocht unnd gepetten,
+<lb n="130"/>die wir inen inansechung ires pillichen begerenns
+<lb n="131"/>von ampts wegen mitzutailen schuldig genaigt unnd
+<lb n="132"/>willig sein. Demnach ist von ampts wegen unnser
+<lb n="133"/>ernnstlich ansuchen unnd begeren an euch, für unnser per
+<lb break="no" n="134"/>sonnen freuntlich unnd fleissig bit, ir wellet mit
+<lb n="135"/>ewerem burger <persName ref="stadtasg-actors-1393">Jacoben Sayler</persName>, als vorgemelter <persName ref="stadtasg-actors-1388">Katherina
+<lb n="136"/>Schuolmaisterin</persName> verordneten vogt unnd anndern iren
+<lb n="137"/>freunden, die ir hab unnd gut unnderhanden haben,
+<lb n="138"/>verschaffen unnd dieselben dar zu halten, der priorin
+<lb n="139"/>unnd conventfrawen im <placeName ref="stadtasg-places-480">Hirßtal</placeName> solcher der <persName ref="stadtasg-actors-1388">Schulmaisterin</persName>
+<lb n="140"/>hab unnd gut on ainiche verwaygerung oder einred zu
+<lb break="no" n="141"/>überanntwurten unnd verfolgen zulassen unnd euch
+<lb n="142"/>in solchem der erbainigung, die zwischen dem loblichen
+<lb n="143"/>haus <placeName ref="stadtasg-places-91">Österreich</placeName> unnd gemainer <orgName ref="stadtasg-actors-750">Eidgnosschafft</orgName> auffgericht
+<lb n="144"/>ist, in allweg gemeß halten, als unns dann nit zweifelt,
+<lb n="145"/>ir solchs zuthun genaigt unnd willig seyt, damit die vil
+<pb facs="StadtASG_Missive_696_1693.JPG" n="5"/>
+<lb break="no" n="146"/>gemelten priorin und convenntfrawen im <placeName ref="stadtasg-places-480">Hirßtall</placeName>,
+<lb n="147"/>die dann nit ains grossen vermügenns sein, solche hab
+<lb n="148"/>unnd gut zu yrem unnd ires <placeName ref="stadtasg-places-480">gotzhauß</placeName> nutz unnd notturfft
+<lb n="149"/>geprauchen unnd verwennden mügen, auch hier innen be
+<lb break="no" n="150"/>dennckhen, das sich gemelte <persName ref="stadtasg-actors-1388">Katherina Schuolmaisterin</persName>
+<lb n="151"/>in dem <placeName ref="stadtasg-places-480">gotzhauß Hirschtal</placeName> bißher von kindthait auff
+<lb n="152"/>eerlich, cristenlich unnd wolgehalten unnd sich nach allter
+<lb n="153"/>cristennlicher loblicher ordnung in solchen orden
+<lb n="154"/>begeben unnd gott dem allmechtigen damit ungezweiffelt
+<lb n="155"/>ain guts gefelligs werckh erzaigt unnd bewißen unnd
+<lb n="156"/>mit annemung solches ordennß mit nichten verwürckht
+<lb n="157"/>hat, das sy darumben ireß erbguts berauppt unnd ir
+<lb n="158"/>dasselb wider die pillichhait unnd zu wider obgemelter
+<lb n="159"/>erbainigung vorgehalten werden sölt. Unnd wiewol
+<lb n="160"/>wir unns der billichhait nach von ampts wegen gentzlichen
+<lb n="161"/>zu euch versechen, ir werdt disem unnserm schrifftlichen
+<lb n="162"/>ansuchen unnd beger in alweg volziechung zuthun ver
+<lb break="no" n="163"/>schaffen, so begeren wir doch hierüber bei disem unnserm
+<lb n="164"/>aignen botten ewer schrifftlichen anntwurt unnß in
+<lb n="165"/>alweg darnach wissen zurichten. Das wellen wir in der
+<lb n="166"/>gleichen unnd annderm umb euch unnd die ewerigen be
+<lb break="no" n="167"/>schulden unnd verdiennen, dann wo mit wir euch
+<lb n="168"/>nachpeurlichen unnd freuntlichen willen zu beweisen
+<lb n="169"/>khünden, das sein wir yeder zeit zu thun genaigt unnd
+<lb n="170"/>willig. Datum <origPlace ref="stadtasg-places-60">Bregenntz</origPlace> am <origDate when="1551-05-03">sonntag nach sannt
+<lb n="171"/>Philipp unnd Jacobstag appostoli anno etc. 1551</origDate>.
+<lb n="172"/><persName ref="stadtasg-actors-1386" role="issuer">Laux von Reischach zum Meggberg</persName>,
+<lb n="173"/>rhömischer khöniglicher maiestät vogt, unnd <persName ref="stadtasg-actors-1387" role="issuer">Wolff
+<lb break="no" n="174"/>ganng Kannz</persName>, ir khöniglicher maiestät ampt
+<lb break="no" n="175"/>man der herrschafft <placeName ref="stadtasg-places-60">Bregenntz</placeName>.
+<pb facs="StadtASG_Missive_696_1694.JPG" n="6"/>
+<pb facs="StadtASG_Missive_696_1695.JPG" n="7"/>
+<pb facs="StadtASG_Missive_696_1696.JPG" n="8"/>
+<lb n="176"/>Den vessten fürsichtigen ersamen unnd weißen
+<lb n="177"/><ex>nomen nominandum</ex> <orgName ref="stadtasg-actors-148" role="recipient">burgermaister unnd rath der statt zu
+<lb n="178"/>sannt Gallen</orgName> unnsern lieben herrn unnd
+<lb n="179"/>freunden.
+</p>
+        </body>
+    </text>
+</TEI>

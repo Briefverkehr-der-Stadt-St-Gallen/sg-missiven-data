@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="stasg_missiv_00756">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>StadtASG Missive, Nr. 756</title>            </titleStmt>
+            <publicationStmt>
+                <publisher>Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen</publisher>
+<date>2026</date>
+            </publicationStmt>
+                        <sourceDesc>
+                <msDesc type="missiv">                    <msIdentifier>
+                        <idno>StadtASG Missive_756_1965/1968</idno>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>Papier</support>
+                            </supportDesc>
+                        </objectDesc>
+                    </physDesc>
+                </msDesc>
+                            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>Landammann und Rat zu Appenzell informieren Bürgermeister und Rat zu St. Gallen im Namen des Ehepaars Michael Eugster, Landleute zu Appenzell, über deren Erbansprüche am Besitz des St. Galler Bürgers Hans Hüttschwener, der mit der Frau Eugsters verwandt ist. Hüttschwener sei der Meinung, er habe dem Vater von Eugsters Frau und auch ihr bereits soviel geholfen, dass sie nichts mehr erben solle. Die Appenzeller bitten die St. Galler als Obrigkeit ihres Bürgers um ihre Meinung.</p>            </abstract>
+            <langUsage>
+                <language ident="deu">Deutsch</language>            </langUsage>
+            <textClass>
+                <keywords>
+ <term ref="stadtasg-keywords-5">Erbe</term>
+<term ref="stadtasg-keywords-411">Testament</term>
+<term ref="stadtasg-keywords-495">Hab und Gut</term>
+<term ref="stadtasg-keywords-413">Nichte</term>
+<term ref="stadtasg-keywords-386">Vetter</term>
+<term ref="stadtasg-keywords-316">Obrigkeit</term>                </keywords>
+            </textClass>
+            <correspDesc>
+                <correspAction type="sent">
+                    <!-- absender kann natuerlich auch mit orgName getaggt sein -->
+                    <orgName ref="stadtasg-actors-506">Ammann und Rat zu Appenzell</orgName>                    <date>1556-09-07</date>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="stadtasg-actors-148">Bürgermeister und Rat zu St. Gallen</orgName><placeName ref="stadtasg-places-38">St. Gallen</placeName>                </correspAction>
+            </correspDesc>
+        </profileDesc>
+        <revisionDesc>
+            <!-- eg. open, done, approved -->
+            <change type="transcription" status="approved">
+                <persName>Arman Weidenmann</persName>
+                <date>2021-04-12</date>
+            </change>
+            <change type="tagging" status="done">
+                <persName>Alina Mächler</persName>
+                <date>2026-09-02</date>
+            </change>
+        </revisionDesc>
+
+    </teiHeader>
+    <text>
+        <body>
+            <pb facs="StadtASG_Missive_756_1965.JPG" n="1"/>
+<p>
+<lb n="1"/>Unser früntlich willig diennst unnd was wir erenn
+<lb n="2"/>liebs und guotts vermoegennd zuovor fromen fürsichtigen ersamen
+<lb n="3"/>unnd wisenn besonnders guotten fründ unnd gethrüwen lieben
+<lb n="4"/>nachpurenn. Es sind die erbrenn <persName ref="stadtasg-actors-1493">Michel Oegster</persName> sampt sin
+<lb n="5"/>elichy husfrow, unnsery lanndtlütt, vor unns erschinen
+<lb n="6"/>mit anzoegung, wie dz der ersam <persName ref="stadtasg-actors-1494">Hanns Hütschwener</persName>, burger
+<lb n="7"/>zuo <placeName ref="stadtasg-places-38">sannt Gallen</placeName>, sin hab unnd guot willens zuo ver
+<lb break="no" n="8"/>machenn, wie unnd an welliche end unnd ort es nach
+<lb n="9"/>sinem absterbenn vallenn soelle, unnd aber sin gemelts
+<lb n="10"/><persName ref="stadtasg-actors-1493">Michels</persName> eeliche husfrowenn, deren er als wol ain vetter
+<lb n="11"/>als andrenn, so er das guott willens zuo machen, darvon
+<lb n="12"/>threnngenn welle etlicher ursach, wie er vermaint, das er
+<lb n="13"/>gemelts <persName ref="stadtasg-actors-1493">Michels</persName> frowen vatter und ir sust guotts bewisen
+<lb n="14"/>hab, der halbenn soellennd sy bedy obenn gmelt euch als
+<lb n="15"/>des gennampten <persName ref="stadtasg-actors-1494">Hüttschwenners</persName> ober herenn von unns globliche
+<lb n="16"/>schin brinngenn unnd erzoegenn, wess sy gsinet, sich har inn
+<lb n="17"/>zehalten, mit gannz trungenlicher pitt uns an gelanngt,
+<lb n="18"/>inen der halb ir beder meinig an euch globlich schin
+<lb n="19"/>mit zu thailenn, das sy entlich nüt verwillgen wellend,
+<lb n="20"/>den gennampten <persName ref="stadtasg-actors-1494">Hüttschwenner</persName> dz guott in ander weg
+<lb n="21"/>zuo vermachenn, sonnder wie es gott selbs ornnet und
+<lb n="22"/>was dz recht gibt, zuo erwartten. Unnd vermainend hie
+<lb n="23"/>mit nüt, von andrenn siner eter unnd baesinen gesundert
+<lb n="24"/>zesin, wie wol sy achtennd, sines guotts wenig thailhaftig
+<lb n="25"/>zewerdenn unnd so im gegenn inen (als sy aber ver
+<lb break="no" n="26"/>mainend nüt sin werd) onbezalt uss stand, sieind sy
+<lb n="27"/>nüt gsinet, im das vorzuo habenn, mit hoechster pitt, inen
+<lb n="28"/>ir anntwurt nüt arger mainig zuo vernemen,
+<pb facs="StadtASG_Missive_756_1966.JPG" n="2"/>
+<lb n="29"/>sonder in kain ander weg dem sy, wie vor gmelt,
+<lb n="30"/>von andrenn fründenn nüt gesundert geachtet
+<lb n="31"/>welle sin, hie mitt gott thrüwlich befolt. Datto den
+<lb n="32"/><origDate when="1556-09-07">7 tag herpstmonet anno etc. im 1556isten</origDate>.
+<lb n="33"/><orgName ref="stadtasg-actors-506" role="issuer">Lanndtaman und
+<lb n="34"/>ratt zuo Appennzell</orgName>.
+<pb facs="StadtASG_Missive_756_1967.JPG" n="3"/>
+<pb facs="StadtASG_Missive_756_1968.JPG" n="4"/>
+<lb n="35"/>Den fromen fürsichtigenn ersamen
+<lb n="36"/>unnd wysenn <orgName ref="stadtasg-actors-148" role="recipient">burgermaister und
+<lb n="37"/>ratt der statt sannt Gallen</orgName> unnseren
+<lb n="38"/>guotten frünndenn und gethrüwenn
+<lb n="39"/>lieben nachpuren.
+</p>
+        </body>
+    </text>
+</TEI>
