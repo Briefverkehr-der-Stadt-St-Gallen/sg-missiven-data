@@ -18,12 +18,12 @@
         </availability>
       </publicationStmt>
       <sourceDesc>
-        <p>Datenbankexport vom 2026-12-08 10:02:01 aus </p>
+        <p>Datenbankexport vom 2026-12-08 12:27:42 aus </p>
       </sourceDesc>
     </fileDesc>
     <profileDesc/>
     <revisionDesc>
-      <change when="2026-12-08T10:02:01+01:00">teiHeader was automatically produced from the database 2026-12-08T10:02:01+01:00</change>
+      <change when="2026-12-08T12:27:42+01:00">teiHeader was automatically produced from the database 2026-12-08T12:27:42+01:00</change>
     </revisionDesc>
   </teiHeader>
   <standOff>
@@ -3705,9 +3705,6 @@
           </bibl>
           <bibl>
             <ptr type="histhub" target="https://data.histhub.ch/person/11091212"/>
-          </bibl>
-          <bibl>
-            <ptr type="liechtensteinisches-urkundenbuch" target="https://www.lub.li/personregister.aspx?PId=11086&amp;&amp;PrName=ems&amp;&amp;Prlet="/>
           </bibl>
         </listBibl>
       </person>

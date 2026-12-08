@@ -22,7 +22,7 @@ Arman Weidenmann <br>
 - Hans und Wilma Stutz Stiftung, Herisau
 - [Kulturförderung des Kantons St. Gallen](https://www.sg.ch/kultur/kulturfoerderung.html)
 - [Metrohm-Stiftung, Herisau](https://metrohm-stiftung.ch)
-- [Ortsbürgergemeinde St. Gallen](https://www.ortsbuerger.ch/startseite.html)
+- [Ortsbürgergemeinde St. Gallen](https://www.ortsbuerger.ch)
 - [Ria und Arthur Dietschweiler Stiftung, St. Gallen](https://dietschweiler-stiftung.ch)
 - [Schweizerischer Nationalfonds zur Förderung der wissenschaftlichen Forschung](https://www.snf.ch/de)
 - Steinegg Stiftung, Herisau

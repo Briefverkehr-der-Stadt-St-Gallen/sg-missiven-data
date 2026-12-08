@@ -5,11 +5,11 @@ Jeden Monat zeigen wir ein Highlight aus unserer Edition und vermitteln einen ku
 
 2026
 
-Dezember:
+Dezember: Wein, Macht und Besitz. Wie St.Galler Bürger 1648 mit dem Landvogt stritten
 [[PDF](resources/pdfs/Sonderegger_Profit_und_Politik_mit_Wein_04-12-2026.pdf)]
 Missive Nr. 3815 (in Bearbeitung, Missive ist noch nicht ediert)
 
-November:
+November: Viehseuche oder falsches Gerücht? Ein Brief von 1650 klärt auf
 [[PDF](resources/pdfs/Stadelmann_Viehseuche_oder_falsches_Geruecht_06-11-2026.pdf)]
 [[Missive Nr. 4057](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_04057)]
 
@@ -33,29 +33,29 @@ Juni: Es brennt!
 [[PDF](resources/pdfs/Schoeb_Es_brennt_05-06-2026.pdf)]
 [[Missive Nr. 1040](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_01040)]
 
-Mai: Der Nürnberger Bote, in der Donau ertrunken
+Mai: Der Nürnberger Bote in der Donau ertrunken
 [[PDF](resources/pdfs/Stadelmann_In_der_Donau_ertrunken_01-05-2026.pdf)]
 [[Missive Nr. 4041](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_04041)]
 
-April: Vom Wirtschafts- zum Glaubenskrieg, Kleinkrieg zwischen St. Gallen und dem Appenzellerland Teil 3
+April: Vom Wirtschafts- zum Glaubenskrieg. Kleinkrieg zwischen St.Gallen und dem Appenzellerland Teil 3
 [[PDF](resources/pdfs/Maechler_Vom_Wirtschafts-_zum_Glaubenskrieg_03-04-2026.pdf)]
 [[Missive Nr. 1229](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_01229)]
 
-März: Mit scharfer Zunge und höflicher Feder, Kleinkrieg zwischen St. Gallen und dem Appenzellerland Teil 2
+März: Mit scharfer Zunge und höflicher Feder. Kleinkrieg zwischen St.Gallen und dem Appenzellerland Teil 2
 [[PDF](resources/pdfs/Maechler_Mit_scharfer_Zunge_und_hoeflicher_Feder_06-03-2026.pdf)]
 [[Missive Nr. 1215](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_01215)]
 
-Februar: «Fake News» aus dem 16. Jahrhundert, Kleinkrieg zwischen St. Gallen und dem Appenzellerland Teil 1
+Februar: «Fake News» aus dem 16. Jahrhundert. Kleinkrieg zwischen St.Gallen und dem Appenzellerland Teil 1
 [[PDF](resources/pdfs/Sonderegger_Falschmeldung_und_Kleinkrieg_06-02-2026.pdf)]
 [[Missive Nr. 1225](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_01225)]
 
-Januar: Fasten und Beten gegen das Unheil, Erbeben als Strafe Gottes
+Januar: Fasten und Beten gegen das Unheil. Erbeben als Strafe Gottes
 [[PDF](resources/pdfs/Sonderegger_Erdbeben_als_Strafe_Gottes_02-01-2026.pdf)]
 [[Missive Nr. 4069](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_04069)]
 
 2025
 
-Dezember: Gebrüder Rueger, ein Firmenkonkurs im 16. Jahrhundert
+Dezember: Gebrüder Rueger. Ein Firmenkonkurs im 16. Jahrhundert
 [[PDF](resources/pdfs/Weidenmann_Gebrueder_Rueger_05-12-2025.pdf)]
 [[Missive Nr. 730](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_00730)]
 
@@ -67,7 +67,7 @@ Oktober: Von Stadt zu Stadt mit Empfehlungsschreiben: Schulmeister auf Jobsuche
 [[PDF](resources/pdfs/Maechler_Schulmeister_03-10-2025.pdf)]
 [[Schlagwort Schulmeister](https://missiven.stadtarchiv.ch/schlagworte/stadtasg-keywords-8)]
 
-September: Hieronymus Sailer, ein kosmopolitischer Grosskaufmann
+September: Hieronymus Sailer. Ein kosmopolitischer Grosskaufmann
 [[PDF](resources/pdfs/Weidenmann_Hieronymus_Sailer_05-09-2025.pdf)]
 [[Missiven von Sailer](https://missiven.stadtarchiv.ch/namen/stadtasg-actors-751)]
 
@@ -95,7 +95,7 @@ März: Überlingen «beschmalzen»
 [[PDF](resources/pdfs/Sonderegger_Ueberlingen_beschmalzen_07-03-2025.pdf)]
 [[Missive Nr. 672](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_00672)]
 
-Februar: Bivio - ein Bergdorf mit Bedeutung
+Februar: Bivio. Ein Bergdorf mit Bedeutung
 [[PDF](resources/pdfs/Maechler_Bergdorf_Bivio_07-01-2025.pdf)]
 [[Missive Nr. 350](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_00350)]
 
@@ -105,7 +105,7 @@ Januar: Warum es zu verbotenem Holzverkauf kam
 
 2024
 
-April: Liechtensteiner Vieh für St. Gallen
+April: Liechtensteiner Vieh für St.Gallen
 [[PDF](resources/pdfs/Sonderegger_Liechtensteiner_Vieh_fuer_St.Gallen_05-04-2024.pdf)]
 [[Missive Nr. 145](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_00145)]
 
@@ -125,7 +125,7 @@ August: Wie der klösterliche Weinkeller geplündert wurde
 [[PDF](resources/pdfs/Schoeb_Weinkeller_02-08-2024.pdf)]
 [[Missive Nr. 65](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_00065)]
 
-September: Kunigunde von Altstätten, die aussergewöhnliche Geschichte einer spätmittelalterlichen Frau
+September: Kunigunde von Altstätten. die aussergewöhnliche Geschichte einer spätmittelalterlichen Frau
 [[PDF](resources/pdfs/Maechler_Kunigunde_von_Altstaetten_06-09-2024.pdf)]
 [[Missive Nr. 225](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_00225)]
 
@@ -137,6 +137,6 @@ November: Marodierende Söldner sorgen für Unruhe
 [[PDF](resources/pdfs/Weidenmann_Marodierende_Soeldner_01-11-2024.pdf)]
 [[Missive Nr. 177](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_00177)]
 
-Dezember: Anno 1649: St. Gallen als Helfer in der Not
+Dezember: Anno 1649. St. Gallen als Helfer in der Not
 [[PDF](resources/pdfs/Hagmann_Anno_1649_06-12-2024.pdf)]
 [[Missive Nr. 3870](https://missiven.stadtarchiv.ch/missiven/stasg_missiv_03870)]
